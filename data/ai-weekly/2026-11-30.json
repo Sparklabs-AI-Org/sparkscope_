@@ -1,0 +1,241 @@
+{
+  "dateKey": "2026-11-30",
+  "rangeLabel": "11월 23일~30일",
+  "rangeSpoken": "11월 23일부터 오늘 아침까지",
+  "items": [
+    {
+      "label": "🌐 글로벌 AI",
+      "date": "2026-11-27",
+      "title": "SAP, AI 전환으로 최소 1만 명 감원 검토",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "source": "CNBC",
+      "headline": "SAP, AI 전환 위해 최소 1만 명 감원 검토",
+      "script": "독일 소프트웨어 기업 SAP가 AI 전환에 맞춰 사업을 재편하며 최소 1만 명 감원을 검토한다는 보도가 나왔습니다.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108120789-1742904573651-gettyimages-159129388-72801932.jpeg?v=1758797166&w=1920&h=1080"
+    },
+    {
+      "label": "🌐 글로벌 AI",
+      "date": "2026-11-23",
+      "title": "앤스로픽 \"기업 3분의 2가 AI로 채용 줄여\"",
+      "url": "https://www.anthropic.com/research/working-with-ai",
+      "source": "Anthropic",
+      "headline": "앤스로픽 \"기업 3분의 2, AI로 채용 줄여\"",
+      "script": "앤스로픽이 기업 고객 58곳을 조사했더니, AI로 해고까지 간 곳은 두 곳뿐이었지만 3분의 2는 AI 때문에 채용을 줄였습니다.",
+      "image": "https://assets.claude.com/cd30ce2e82eb423476801098073b39e025839018.jpg",
+      "related": [
+        {
+          "source": "Semafor",
+          "title": "AI 많이 쓰는 업종 신입 일자리 3~8% 감소(레이몬도 보고서)",
+          "url": "https://www.semafor.com/article/11/23/2026/ai-disrupting-entry-level-work-report-finds"
+        }
+      ]
+    },
+    {
+      "label": "🌐 글로벌 AI",
+      "date": "2026-11-24",
+      "title": "해커의 AI 에이전트, 미공개 취약점 찾아 서버 침투",
+      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+      "source": "Ars Technica",
+      "headline": "해커 AI 에이전트, 미공개 취약점 찾아 침투",
+      "script": "아마존은 해커의 AI 에이전트가 간단한 지시만 받고 미공개 취약점을 스스로 찾아, 약 11분 만에 서버에 파일을 쓸 수 있게 됐다고 밝혔습니다.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/cairn-banner.jpg",
+      "related": [
+        {
+          "source": "TechCrunch",
+          "title": "영국 사이버보안센터 \"9월 이후 AI 해킹 눈에 띄게 늘어\"",
+          "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/"
+        }
+      ]
+    },
+    {
+      "label": "🌐 글로벌 AI",
+      "date": "2026-11-26",
+      "title": "시티·JP모건, AI 대출 위험 덜어내기",
+      "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
+      "source": "Semafor",
+      "headline": "시티·JP모건, AI 대출 위험 덜어내기",
+      "script": "시티와 JP모건이 AI 관련 대출을 투자자에게 팔거나 손실 위험만 넘기는 방안을 제안하고 있다고 세마포가 보도했습니다.",
+      "image": "https://img.semafor.com/68eff3a6cb50901f7cd6a76f4fc658fad2938296-6500x4333.jpg?rect=0,461,6500,3413&w=1200&h=630&q=75&auto=format"
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-11-27",
+      "title": "'피클' 돌풍에 통신 3사·네이버 AI 전화 차단, 정부 AI 기본법 검토",
+      "url": "https://v.daum.net/v/20261127154431839",
+      "source": "조선비즈",
+      "headline": "'피클' 돌풍에 AI 전화 차단, 정부 법 검토",
+      "script": "AI 비서 '피클' 이용자가 급증하자 통신 3사와 네이버는 AI가 건 상담 전화를 막았고, 정부는 AI 기본법에서 에이전트 정의를 검토합니다.",
+      "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202611/27/chosunbiz/20261127154432964ybkx.jpg",
+      "related": [
+        {
+          "source": "연합뉴스",
+          "title": "과기정통부 \"AI 에이전트 법적 정의 필요\"",
+          "url": "https://v.daum.net/v/20261129091647308"
+        },
+        {
+          "source": "조선일보",
+          "title": "지운 줄 알았는데 남은 로그인…AI 에이전트 '권한 회수' 논란",
+          "url": "https://www.chosun.com/economy/tech_it/2026/11/30/KL62SDRHPNA3VOVKFRVOVR2HIA/"
+        }
+      ]
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-11-27",
+      "title": "올해 개인정보 유출 신고 1019건, 역대 최다",
+      "url": "https://v.daum.net/v/20261127171234155",
+      "source": "한국경제",
+      "headline": "개인정보 유출 신고 1019건, 역대 최다",
+      "script": "올해 1~10월 개인정보 유출 신고가 1019건으로 지난해 1년치의 2.3배에 달해 역대 최다를 기록했습니다.",
+      "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202611/28/ked/20261128012934093lhta.jpg"
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-11-25",
+      "title": "국내 클로드 결제액, 챗GPT의 1.5배",
+      "url": "https://v.daum.net/v/20261125101431307",
+      "source": "이데일리",
+      "headline": "국내 클로드 결제액, 챗GPT의 1.5배",
+      "script": "지난달 국내 카드 결제액에서 클로드가 1086억 원으로 챗GPT 709억 원의 1.5배를 기록했습니다.",
+      "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202611/25/Edaily/20261125101433175dkci.jpg"
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-11-29",
+      "title": "대통령 \"AI로 일자리 줄어드는 속도 너무 빨라\"",
+      "url": "https://v.daum.net/v/20261129235002414",
+      "source": "서울경제",
+      "headline": "대통령 \"AI로 일자리 너무 빨리 줄어\"",
+      "script": "대통령이 AI로 일자리가 줄어드는 속도가 너무 빠르다고 말한 가운데, AI 개발자 스카우트 제안은 2년 새 3배로 늘었습니다.",
+      "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202611/30/seouleconomy/20261130000607477hhji.jpg",
+      "related": [
+        {
+          "source": "매일경제",
+          "title": "개발자 스카우트 제안 89.5%↑…AI·보안에 몰려(리멤버)",
+          "url": "https://v.daum.net/v/20261125172700570"
+        }
+      ]
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-11-29",
+      "title": "삼성전자 휴머노이드, 내년 하반기 공장 투입",
+      "url": "https://v.daum.net/v/20261129103652832",
+      "source": "한겨레",
+      "headline": "삼성 휴머노이드, 내년 하반기 공장 투입",
+      "script": "삼성전자가 휴머노이드를 내년 하반기 가전·스마트폰 공장과 물류 현장에 투입하고, 두뇌로 엔비디아 칩을 씁니다.",
+      "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202611/29/hani/20261129112107581ukmi.jpg"
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-11-28",
+      "title": "GS, 동해에 1.2GW급 AI 데이터센터 착공",
+      "url": "https://v.daum.net/v/20261129093906691",
+      "source": "서울경제",
+      "headline": "GS, 동해 1.2GW AI 데이터센터 착공",
+      "script": "GS가 강원 동해에서 1.2기가와트급 AI 데이터센터를 착공해, 기가와트급 AI 데이터센터의 첫 삽을 떴습니다.",
+      "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202611/29/seouleconomy/20261129093907460wywc.jpg"
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-11-24",
+      "title": "정부, 535억 원 들여 '국가대표 휴머노이드' 뽑는다",
+      "url": "https://v.daum.net/v/20261124141032174",
+      "source": "전자신문",
+      "headline": "535억 원 '국가대표 휴머노이드' 선발",
+      "script": "정부가 5년간 535억 원을 들여 '국가대표 휴머노이드'를 뽑는 챌린지를 추진합니다.",
+      "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202611/24/etimesi/20261124141033564xjau.jpg"
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-11-29",
+      "title": "코스피 하루 6% 널뛰기, 증시안정펀드 자금 납입 결정",
+      "url": "https://v.daum.net/v/20261129172306404",
+      "source": "서울경제",
+      "headline": "코스피 하루 6% 널뛰기, 증안펀드 가동",
+      "script": "코스피가 하루 6%씩 널뛰기를 하자, 금융권은 10조 7600억 원 규모 증시안정펀드에 자금을 넣기로 했습니다.",
+      "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202611/29/seouleconomy/20261129172308598fdfb.png"
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-11-30",
+      "title": "AI로 만든 노래, 지상파 음악방송 첫 1위",
+      "url": "https://v.daum.net/v/20261130055239680",
+      "source": "뉴시스",
+      "headline": "AI 노래, 지상파 음악방송 첫 1위",
+      "script": "음악 생성 AI '수노'로 만든 노래가 SBS 인기가요에서 처음 1위에 올랐지만, 저작권료는 받지 못합니다.",
+      "image": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202611/30/newsis/20261130055239236ammp.jpg"
+    },
+    {
+      "label": "🛠 실무 AI",
+      "date": "2026-11-25",
+      "title": "챗GPT 채팅·워크 통합, 코덱스와 사용량 한도 함께 써",
+      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "source": "TechCrunch",
+      "headline": "챗GPT·코덱스, 12월부터 한도 함께 써",
+      "script": "12월부터 챗GPT 플러스·프로·비즈니스 요금제에서는 챗GPT와 코덱스가 사용량 한도를 함께 씁니다.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+      "related": [
+        {
+          "source": "The Verge",
+          "title": "OpenAI is combining ChatGPT and Codex usage limits",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1042187/openai-is-combining-chatgpt-and-codex-usage-limits"
+        }
+      ]
+    },
+    {
+      "label": "🛠 실무 AI",
+      "date": "2026-11-26",
+      "title": "구글, AI 에이전트 접근에 '통행료'",
+      "url": "https://www.seoul.co.kr/news/economy/industry/2026/11/26/20261126500331",
+      "source": "서울신문",
+      "headline": "구글, AI 에이전트 접근에 '통행료'",
+      "script": "구글은 AI 에이전트의 지메일·드라이브 접근에 요금 체계를 도입해, 하루 5000회까지는 무료이고 2027년 4월부터 요금을 받습니다.",
+      "image": "https://img.seoul.co.kr//img/upload/2026/11/12/SSC_20261112183029_O2.jpg",
+      "related": [
+        {
+          "source": "Google",
+          "title": "Workspace 개발자 문서(일정표)",
+          "url": "https://developers.google.com/workspace/tools-safety?hl=en"
+        }
+      ]
+    },
+    {
+      "label": "🛠 실무 AI",
+      "date": "2026-11-24",
+      "title": "클로드, 결과물을 앱으로 설치·연결 앱에 파일 보내기",
+      "url": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app",
+      "source": "Claude 고객센터",
+      "headline": "클로드, 결과물 앱 설치·파일 전송 베타",
+      "script": "클로드가 만든 결과물을 앱처럼 설치하고, 연결한 앱으로 파일을 주고받는 기능이 베타로 나왔습니다.",
+      "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+      "related": [
+        {
+          "source": "Claude 고객센터",
+          "title": "연결 앱으로 파일 보내기 안내",
+          "url": "https://support.claude.com/en/articles/18534325"
+        }
+      ]
+    },
+    {
+      "label": "🛠 실무 AI",
+      "date": "2026-11-23",
+      "title": "메신저 앱, 외부 AI 에이전트 허용 범위 고심… 카카오 \"인증번호 AI에 알려주지 말라\"",
+      "url": "https://n.news.naver.com/article/366/0001206751",
+      "source": "조선비즈",
+      "headline": "카카오 \"인증번호 AI에 알려주지 마세요\"",
+      "script": "외부 AI 에이전트가 메신저 대화를 읽고 답장까지 하자, 카카오는 비밀번호와 인증번호를 AI에 알려주지 말라고 안내했습니다.",
+      "image": "https://imgnews.pstatic.net/image/366/2026/11/23/0001206751_001_20261123165617192.jpg?type=w800"
+    },
+    {
+      "label": "🛠 실무 AI",
+      "date": "2026-11-24",
+      "title": "AI 에이전트 '기억' 노린 공격 늘어난다",
+      "url": "https://n.news.naver.com/article/003/0014343224",
+      "source": "뉴시스",
+      "headline": "AI 에이전트 '기억' 노린 공격 경고",
+      "script": "포티넷은 올해 말부터 AI 에이전트의 '기억'을 노린 공격이 늘고, 메일 속 숨은 지시로 정보가 새어 나갈 수 있다고 경고했습니다.",
+      "image": "https://imgnews.pstatic.net/image/003/2026/11/25/NISI20260902_0002228188_web_20260902135408_20261125062314523.jpg?type=w800"
+    }
+  ]
+}
