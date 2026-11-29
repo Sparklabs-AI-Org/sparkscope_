@@ -1,4 +1,5 @@
 import { Pool } from 'pg';
+import { investEndDate, monthsBetween } from './fund-invest-period';
 
 export interface FundItem {
   name: string;
@@ -220,6 +221,75 @@ export async function getSparkLabsFundSummary(): Promise<SparkLabsFundSummary | 
     return { fundCount: funds.length, totalAum: 0, latestVintage, funds };
   } catch (e) {
     console.error('[fund-db] sparklab query failed:', (e as Error).message);
+    return null;
+  }
+}
+
+// ── DIVA 조합 현황: 아직 투자 중일 법한 펀드 목록 (2026-11-27 벤처1본부 회의) ─────────────────────
+// 포폴 후속 투자를 연결할 곳을 찾을 때 본다. 결성 직후 펀드는 큰 건을 하고, 투자기간이 끝나 가는 펀드는
+// 테마만 맞으면 빨리 집행하려 한다(이희윤 상무) → 결성 시기와 투자기간 종료 임박 순으로 볼 수 있어야 한다.
+// 재료는 이준행 매니저가 반기마다 DIVA에서 옮겨 두는 shared_ro.external_funds. 미집행 자금(dry_powder)은 DIVA에 없어
+// 실제 소진율은 모른다 — 투자기간 종료일은 만기일에서 역산한 추정이다(fund-invest-period.ts).
+export interface ExternalFundRow {
+  id: string;
+  gp: string;
+  name: string;
+  formed: string;            // 결성일 yyyy-mm-dd
+  maturity: string | null;   // 만기일
+  aumEok: number | null;     // 결성총액(억 원)
+  purpose: string | null;    // 주목적(채워진 펀드가 적다)
+  sectors: string[];
+  investEnd: string | null;  // 투자기간 종료일(추정)
+}
+export interface ExternalFundList {
+  rows: ExternalFundRow[];
+  /** 표가 마지막으로 갱신된 날(yyyy-mm-dd) — 반기마다 옮기므로 최근 몇 달 결성분은 없을 수 있다 */
+  asOf: string | null;
+}
+
+/**
+ * 결성 2년 반 이내이거나, 추정 투자기간이 아직 남은 펀드. 투자기간은 길어야 5년이라 결성 5년 이내만 읽는다.
+ * DB를 못 보면 null(화면은 이 표만 빼고 그대로 뜬다).
+ */
+export async function getInvestingExternalFunds(today = new Date()): Promise<ExternalFundList | null> {
+  const pool = getFundPool();
+  if (!pool) return null;
+  try {
+    const [res, asOfRes] = await Promise.all([
+      pool.query(
+        `SELECT id::text AS id, investor_name, name,
+                TO_CHAR(formation_date, 'YYYY-MM-DD') AS formed,
+                TO_CHAR(maturity_date, 'YYYY-MM-DD') AS maturity,
+                aum, main_purpose, sector_focus
+         FROM shared_ro.external_funds
+         WHERE formation_date >= (CURRENT_DATE - INTERVAL '5 years')
+         ORDER BY formation_date DESC`,
+      ),
+      pool.query(`SELECT TO_CHAR(MAX(updated_at), 'YYYY-MM-DD') AS as_of FROM shared_ro.external_funds`),
+    ]);
+    const todayStr = today.toISOString().slice(0, 10);
+    const rows: ExternalFundRow[] = [];
+    for (const r of res.rows as { id: string; investor_name: string | null; name: string; formed: string; maturity: string | null; aum: string | null; main_purpose: string | null; sector_focus: string[] | null }[]) {
+      const investEnd = investEndDate(r.formed, r.maturity);
+      const recent = monthsBetween(r.formed, todayStr) < 30;
+      const investing = investEnd != null && investEnd >= todayStr;
+      if (!recent && !investing) continue;
+      const aum = r.aum != null ? parseFloat(r.aum) : NaN;
+      rows.push({
+        id: r.id,
+        gp: (r.investor_name ?? '').replace(/\s+/g, ' ').trim(),
+        name: r.name,
+        formed: r.formed,
+        maturity: r.maturity,
+        aumEok: Number.isFinite(aum) && aum > 0 ? Math.round(aum / 1e8) : null,
+        purpose: r.main_purpose?.trim() || null,
+        sectors: (r.sector_focus ?? []).filter(Boolean),
+        investEnd,
+      });
+    }
+    return { rows, asOf: asOfRes.rows[0]?.as_of ?? null };
+  } catch (e) {
+    console.error('[fund-db] 투자 중 펀드 조회 실패:', (e as Error).message);
     return null;
   }
 }

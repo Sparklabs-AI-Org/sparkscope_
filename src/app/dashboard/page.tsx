@@ -44,7 +44,7 @@ import { getPrecomputedCrisisCauses, getPrecomputedCompetitorInsights, getPrecom
 import { summarizeCrisisCause, summarizeCrisisOverview } from '@/lib/sparkscope/analyzer';
 import { summarizeCompetitorTrend, summarizeOverallTrend, summarizeCategoryPulse } from '@/lib/sparkscope/competitor-insights';
 import { CompetitorPanel, type CompetitorStatView } from '@/components/CompetitorPanel';
-import { getCompetitorFundSummaries, getSparkLabsFundSummary } from '@/lib/sparkscope/fund-db';
+import { getCompetitorFundSummaries, getSparkLabsFundSummary, getInvestingExternalFunds } from '@/lib/sparkscope/fund-db';
 import { safeArticleHref } from '@/lib/sparkscope/article-link';
 import type { SparkLabsFundSummary, CompetitorFundSummary } from '@/lib/sparkscope/fund-db';
 import { RISK_FLAGS } from '@/lib/sparkscope/risk-flags';
@@ -1968,11 +1968,12 @@ async function DealSection({ t, dd, ddHref }: DrillProps) {
 }
 // 맨 위 3줄 요약 — 크론이 만든 AI 요약을 읽기만. 없으면 집계 숫자로 기본 요약(출처 표시를 다르게).
 async function InsightSection({ t, userEmail }: { t: any; userEmail: string | null }) {
-  const [data, f, m, feedback] = await Promise.all([
+  const [data, f, m, feedback, pastFunds] = await Promise.all([
     getDealInsight().catch(() => null),
     getFundStats(90).catch(() => null),
     getMatchStats({ days: 90 }).catch(() => null),
     getFundFeedback(userEmail),
+    getInvestingExternalFunds().catch(() => null),
   ]);
   // 펀드마다 분야가 맞는 우리 포폴(이름·수) — AI 분석 전에도 카드에 보인다.
   const fits: Record<string, FundFit> = {};
@@ -1988,9 +1989,9 @@ async function InsightSection({ t, userEmail }: { t: any; userEmail: string | nu
     if (d && d.total) fallback.push(t('최근 90일 국내 딜 {n}건 — 가장 많은 분야는 {s}({c}건).', { n: d.total, s: t(topSec?.sector ?? '—'), c: topSec?.total ?? 0 }));
     if (d?.investors[0]) fallback.push(t('가장 활발한 하우스는 {h}({n}건 참여).', { h: d.investors[0].name, n: d.investors[0].deals }));
     if (f && f.total) fallback.push(t('펀드 소식 {n}개 — 결성 완료 {c}, GP 선정 {g}, 출자 공고 {a}.', { n: f.total, c: f.byStage.CLOSED, g: f.byStage.GP_SELECTED, a: f.byStage.ANNOUNCED }));
-    if (!fallback.length && !(f?.rows.length)) return null;
+    if (!fallback.length && !(f?.rows.length) && !(pastFunds?.rows.length)) return null;
   }
-  return <DealInsightPanel data={data} fallback={fallback} t={t} funds={f?.rows ?? []} fits={fits} feedback={feedback} />;
+  return <DealInsightPanel data={data} fallback={fallback} t={t} funds={f?.rows ?? []} fits={fits} feedback={feedback} pastFunds={pastFunds} />;
 }
 async function MatchSection({ t, sec, pc, hrefFor }: { t: any; sec?: string; pc?: string; hrefFor: (p: { sec?: string; pc?: string }) => string }) {
   const stats = await getMatchStats({ days: 90, bucket: sec, companyId: pc })

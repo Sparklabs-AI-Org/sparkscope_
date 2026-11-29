@@ -11,6 +11,8 @@ import { krw } from './FundAnalysis';
 import { FundKindTabs } from './FundKindTabs';
 import { FundFeedbackButtons } from './FundFeedbackButtons';
 import type { FundFeedbackState } from '@/lib/sparkscope/fund-kind';
+import { ExternalFundTable } from './ExternalFundTable';
+import type { ExternalFundList } from '@/lib/sparkscope/fund-db';
 
 const FSTAGE: Record<string, { label: string; cls: string; order: number }> = {
   CLOSED: { label: '결성 완료', cls: 'bg-emerald-50 text-emerald-700 border-emerald-200', order: 0 },
@@ -55,7 +57,7 @@ function Cite({ text, sources }: { text: string; sources: InsightSource[] }) {
   })}</>;
 }
 
-export function DealInsightPanel({ data, fallback, t, funds = [], fits = {}, feedback }: {
+export function DealInsightPanel({ data, fallback, t, funds = [], fits = {}, feedback, pastFunds }: {
   data: { insight: DealInsight; computedAt: Date } | null;
   fallback: string[];
   t: T;
@@ -65,6 +67,8 @@ export function DealInsightPanel({ data, fallback, t, funds = [], fits = {}, fee
   fits?: Record<string, FundFit>;
   /** 카드별 O/X(2026-11-27 벤처1본부). 표가 아직 없으면 ready=false라 버튼이 안 나온다. */
   feedback?: FundFeedbackState;
+  /** DIVA 조합 현황에서 읽은 '아직 투자 중일 펀드'(2026-11-27). DB를 못 보면 null이라 표가 안 나온다. */
+  pastFunds?: ExternalFundList | null;
 }) {
   const ai = data?.insight;
   const time = data ? new Date(data.computedAt.getTime() + 9 * 3600e3).toISOString().slice(5, 16).replace('T', ' ') : null;
@@ -84,7 +88,7 @@ export function DealInsightPanel({ data, fallback, t, funds = [], fits = {}, fee
       </div>
       {small && <p className="mb-2 text-[11.5px] text-amber-700">{t('기록이 아직 적어(딜 30건 미만) 초기 신호로만 보세요.')}</p>}
 
-      {funds.length > 0 && (() => {
+      {(funds.length > 0 || (pastFunds?.rows.length ?? 0) > 0) && (() => {
         const sorted = [...funds].sort((a, b) => (FSTAGE[a.stage]?.order ?? 9) - (FSTAGE[b.stage]?.order ?? 9) || b.date.localeCompare(a.date));
         const plays = new Map((ai?.fundPlays ?? []).map(p => [p.fund, p]));
         const fbLabels = { ask: t('이 카드, 이 탭에 맞나요?'), o: t('맞아요'), x: t('생뚱맞아요'), note: t('이유 적기(선택)'), save: t('저장'), saved: t('저장됨'), fail: t('저장 실패') };
@@ -144,11 +148,25 @@ export function DealInsightPanel({ data, fallback, t, funds = [], fits = {}, fee
             </ul>
         );
         const n = (kind: 'CHILD' | 'MOTHER') => sorted.filter(f => f.kind === kind).length;
+        const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+        const pastTable = pastFunds && pastFunds.rows.length > 0 ? (
+          <ExternalFundTable rows={pastFunds.rows} today={today} labels={{
+            title: t('아직 투자 중일 펀드 — DIVA 조합 현황'),
+            asOf: pastFunds.asOf ? t('DIVA 자료 {d} 기준 · 반기마다 갱신', { d: pastFunds.asOf }) : t('반기마다 갱신'),
+            note: t('투자기간 종료일은 추정입니다. DIVA가 공시하지 않아 만기일에서 역산했습니다(투자기간 = 존속기간 − 3년, 최소 3년·최대 5년). 실제 남은 투자 여력은 DIVA에 없습니다. 최근 몇 달 결성분과 신기사 조합은 위 카드(기사)에서 보세요.'),
+            scopeRecent: t('결성 2년 반 이내'), scopeInvesting: t('투자기간 남은 전체(추정)'),
+            sortNew: t('최근 결성 순'), sortEnding: t('투자기간 종료 임박 순'),
+            search: t('운용사·펀드명·분야 검색'), gp: t('운용사(GP)'), fund: t('펀드명'), formed: t('결성'), size: t('결성총액'),
+            investEnd: t('투자기간 종료(추정)'), focus: t('주목적·분야'), eok: t('억'), jo: t('조'),
+            monthsLeft: t('{n}개월 남음'), ended: t('종료 추정'), soon: t('임박'), unknown: t('계산 불가'),
+            more: t('{n}개 더 보기'), empty: t('조건에 맞는 펀드가 없습니다.'), count: t('{n}개'),
+          }} />
+        ) : null;
         return (
           <div className="mb-4">
             <h3 className="mb-2 text-[15px] font-extrabold text-spark-ink">🆕 {t('새로 잡힌 펀드')}</h3>
             <FundKindTabs emptyLabel={t('최근 90일에 잡힌 펀드가 없습니다.')} tabs={[
-              { id: 'CHILD', label: `🎯 ${t('자펀드 — 후속 투자 연결')}`, count: n('CHILD'), body: cards('CHILD'),
+              { id: 'CHILD', label: `🎯 ${t('자펀드 — 후속 투자 연결')}`, count: n('CHILD'), body: cards('CHILD'), footer: pastTable,
                 hint: t('GP가 스타트업에 투자하려고 만든 펀드입니다. 포폴 후속 투자를 연결할 곳을 찾을 때 봅니다. 결성 완료 → GP 선정 → 결성 추진 순.') },
               { id: 'MOTHER', label: `🏦 ${t('모펀드·출자사업 — 큰 돈의 흐름')}`, count: n('MOTHER'), body: cards('MOTHER'),
                 hint: t('자펀드에 돈을 대는 재원입니다. 여기서 출자 공고가 나고 GP가 뽑히면 몇 달 뒤 자펀드가 결성됩니다.') },

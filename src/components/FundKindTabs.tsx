@@ -2,7 +2,7 @@
 // 펀드 카드 묶음을 자펀드 / 모펀드 탭으로 나눠 보여 준다(2026-11-27 벤처1본부 회의). 카드 자체는 서버에서 그려서 넘겨받는다.
 import { useState } from 'react';
 
-type Tab = { id: 'CHILD' | 'MOTHER'; label: string; hint: string; count: number; body: React.ReactNode };
+type Tab = { id: 'CHILD' | 'MOTHER'; label: string; hint: string; count: number; body: React.ReactNode; /** 카드가 없어도 탭 아래에 보이는 것(예: DIVA 펀드 표) */ footer?: React.ReactNode };
 
 export function FundKindTabs({ tabs, emptyLabel }: { tabs: Tab[]; emptyLabel: string }) {
   const first = tabs.find(x => x.count > 0)?.id ?? tabs[0].id;
@@ -20,6 +20,7 @@ export function FundKindTabs({ tabs, emptyLabel }: { tabs: Tab[]; emptyLabel: st
       </div>
       <p className="mb-2 text-[11.5px] text-spark-muted">{tab.hint}</p>
       {tab.count > 0 ? tab.body : <p className="rounded-xl border border-dashed border-spark-border bg-white px-3.5 py-6 text-center text-[12.5px] text-spark-muted">{emptyLabel}</p>}
+      {tab.footer}
     </div>
   );
 }
