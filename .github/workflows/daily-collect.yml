@@ -25,10 +25,14 @@ name: Daily Collect (Schedule)
 # 이제 Vercel 크론(vercel.json, 05:50 KST)이 /api/cron/dispatch로 workflow_dispatch를 걸어
 # 제시각에 시작시킨다(07:00~07:50 완료 → 9시 브리핑). 아래 schedule은 토큰이 빠졌거나 요청이
 # 실패한 날을 위한 예비이고, 이미 수집이 돌았으면 첫 단계(collect-guard)에서 건너뛴다.
+#
+# 2026-12-01: 평일 05:50 시작 수집이 71~103분 걸려 07:02~07:33에 끝났다. 06:40 기사 후보 목록이
+# 그날 수집을 못 보는 문제가 있어 은빛 요청으로 07:00 전에 끝나게 05:00 KST(UTC 20:00) 시작으로 당겼다.
+# 해외 수집도 순서·간격을 유지해 GV 04:30 · 대만 04:50 KST로 함께 당겼다.
 on:
   schedule:
     - cron: '13 21 * * *'  # 예비 — UTC 21:13 = KST 06:13 (실제로는 2~3시간 늦게 돈다)
-  workflow_dispatch:  # Vercel 크론(05:50 KST)이 여기로 시작시킨다 + 수동 트리거
+  workflow_dispatch:  # Vercel 크론(05:00 KST)이 여기로 시작시킨다 + 수동 트리거
 
 jobs:
   collect:
@@ -65,7 +69,7 @@ jobs:
       #   inter-filter.ts가 그 예외를 삼켜 기사를 전부 "필터링 오류"=노이즈로 저장했다.
       #   화면상 해외 기사가 안 늘고 국가 탭(중국/일본/사우디)이 비어 보이던 원인.
       # echo 대신 printf를 쓰는 건 private_key의 \n이 깨지지 않게 하기 위함.
-      # 예비 schedule 실행만 판단한다 — 05:50 dispatch 수집이 이미 돌았으면 건너뛴다.
+      # 예비 schedule 실행만 판단한다 — 05:00 dispatch 수집이 이미 돌았으면 건너뛴다.
       - name: Skip if already collected today (예비 schedule 실행일 때만)
         id: guard
         if: github.event_name == 'schedule'
@@ -101,7 +105,7 @@ jobs:
 
   # 예비 경로 — 토큰(GITHUB_DISPATCH_TOKEN)이 없어 08:30·09:32 Vercel dispatch가 안 되는 날에도 브리핑이 나가게,
   # 예비 schedule 수집이 실제로 돈 월·수·금에는 이어서 브리핑 워크플로를 부른다(월: 수집 직후 · 수·금: 09:30 메일까지 대기).
-  # 05:50 dispatch 수집이 돈 날은 여기서 부르지 않는다(3시간 넘게 기다리게 되므로) — 그날은 Vercel dispatch 담당.
+  # 05:00 dispatch 수집이 돈 날은 여기서 부르지 않는다(3시간 넘게 기다리게 되므로) — 그날은 Vercel dispatch 담당.
   briefing:
     needs: collect
     if: github.event_name == 'schedule' && needs.collect.outputs.ran == 'true' && contains(fromJSON('["1","2","3","4","5"]'), needs.collect.outputs.dow)

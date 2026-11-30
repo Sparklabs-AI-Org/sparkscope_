@@ -1,7 +1,7 @@
 /**
  * 예비 schedule 수집을 돌릴지 판단한다(daily-collect.yml 첫 단계).
  *
- * 수집은 Vercel 크론이 05:50에 workflow_dispatch로 시작시킨다. 원래의 06:13 schedule은
+ * 수집은 Vercel 크론이 05:00에 workflow_dispatch로 시작시킨다. 원래의 06:13 schedule은
  * 토큰이 빠졌거나 요청이 실패한 날을 위한 예비인데, GitHub이 그걸 2~3시간 늦게 실행하므로
  * 대부분의 날엔 이미 수집이 끝났거나 도는 중이다. 그때 또 돌면 같은 수집이 두 번 된다.
  *
