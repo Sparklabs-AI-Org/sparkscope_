@@ -1,0 +1,344 @@
+{
+ "dateKey": "2026-12-02",
+ "program": "daily",
+ "dateLabel": "2026-12-02",
+ "source": "editor",
+ "computedAt": "2026-12-02T09:00:00+09:00",
+ "headlines": [
+  {
+   "kind": "intra",
+   "ref": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBRekhSaE1UaGtGelBiTFdPcUhXT2pnamVuMkxxdU12QzViTXlMN24wVVJhSDhNNnFWVGVBWlh4c0VBY1c1cEE?oc=5",
+   "title": "엑스크루, 러닝 리워드 앱 '페이스풀' 국내 출시",
+   "summary": "엑스크루가 다른 러닝 앱 기록까지 연동해 보상하는 러닝 리워드 앱 '페이스풀'을 국내에 출시했습니다.",
+   "source": "비석세스",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBRekhSaE1UaGtGelBiTFdPcUhXT2pnamVuMkxxdU12QzViTXlMN24wVVJhSDhNNnFWVGVBWlh4c0VBY1c1cEE?oc=5",
+   "label": "💼 포트폴리오사",
+   "brief": "엑스크루가 다른 러닝 앱 기록까지 연동해 보상하는 러닝 리워드 앱 '페이스풀'을 국내에 출시했습니다.",
+   "headline": "엑스크루, 러닝 리워드 앱 '페이스풀' 국내 출시",
+   "bullets": [
+    "엑스크루가 러닝 리워드 앱 '페이스풀'을 지난달 17일 국내 구글플레이와 앱스토어에 동시에 열었습니다. 미국에서는 3월에 본서비스를 시작했습니다.",
+    "달린 거리만큼 앱 안의 리워드 '골드'가 쌓이고, 기프트카드·실물 상품으로 바꾸거나 래플에 응모할 수 있습니다.",
+    "'외부 러닝 보상' 기능으로 다른 러닝 앱에 남긴 기록을 불러와 기록마다 리워드를 받을 수 있습니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://outstanding.kr/featuring20261201",
+   "title": "피처링 대표 인터뷰, 인플루언서 시장 공략 비결",
+   "summary": "피처링 장지훈 대표가 인터뷰에서, 지난해 매출 92% 성장과 흑자 전환을 이끈 인플루언서 마케팅 시장 공략 비결을 소개했습니다.",
+   "source": "아웃스탠딩",
+   "url": "https://outstanding.kr/featuring20261201",
+   "label": "💼 포트폴리오사",
+   "brief": "피처링 장지훈 대표가 인터뷰에서, 지난해 매출 92% 성장과 흑자 전환을 이끈 인플루언서 마케팅 시장 공략 비결을 소개했습니다.",
+   "headline": "피처링 대표 인터뷰, 인플루언서 시장 공략 비결",
+   "bullets": [
+    "아웃스탠딩의 장지훈 피처링 대표 인터뷰 기사입니다.",
+    "피처링의 2025년 매출은 96.6억 원으로 전년보다 92.4% 늘었고, 영업이익 7.5억 원으로 흑자로 돌아섰습니다.",
+    "2024년 매출은 50억 원으로 39.2% 늘었지만 15억 원 적자였습니다. 2023년 시리즈A에 이어 2026년 시리즈B 투자를 유치했습니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kQlMzYjVxQVplN3hfcnU0eEdpUGlmd0x3VHpKQU5HM3Q2aFg5RC1vUUpLODBGZ2E3eTRkTFd3WExwNU9WdnBBazk3amk5aWNJcnhYcV9NYmhfZw?oc=5",
+   "title": "케어닥, 30억 스케일업 팁스 선정",
+   "summary": "케어닥이 30억 원 규모 스케일업 팁스에 선정돼 AI 돌봄 플랫폼을 개발합니다.",
+   "source": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kQlMzYjVxQVplN3hfcnU0eEdpUGlmd0x3VHpKQU5HM3Q2aFg5RC1vUUpLODBGZ2E3eTRkTFd3WExwNU9WdnBBazk3amk5aWNJcnhYcV9NYmhfZw?oc=5",
+   "label": "🎓 알럼나이",
+   "brief": "케어닥이 30억 원 규모 스케일업 팁스에 선정돼 AI 돌봄 플랫폼을 개발합니다.",
+   "headline": "케어닥, 30억 스케일업 팁스 선정",
+   "bullets": [
+    "케어닥이 총 30억 원 규모 중기부 스케일업 팁스 연구개발 사업에 최종 선정됐습니다. 운영사 iM투자파트너스로부터 투자를 받았습니다.",
+    "진료비 영수증·진단서를 AI가 해석해 필요한 돌봄 유형과 수준을 예측하고 간병 신청서까지 자동으로 작성하는 플랫폼을 2029년 10월까지 3년간 개발합니다.",
+    "누적 돌봄 환자 61만 명, 제휴병원 170곳 이상의 운영 데이터를 개발에 활용합니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nMUgwWm9qd2JPTmh1Snk3bTZ1WFdpRlZQUjE5ZEVvSzR2X2pmLVNTRnJmOGdwR0JsU0NfdkQ3dmU2Mjdxc1RUeGhSX3NtVUVPX0NGTlEydkRXXzA?oc=5",
+   "title": "리코 김근호 대표, 충남 환경보전대상",
+   "summary": "리코 김근호 대표가 폐기물 산업 디지털 혁신으로 충청남도 환경보전대상을 받았습니다.",
+   "source": "바이라인네트워크",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nMUgwWm9qd2JPTmh1Snk3bTZ1WFdpRlZQUjE5ZEVvSzR2X2pmLVNTRnJmOGdwR0JsU0NfdkQ3dmU2Mjdxc1RUeGhSX3NtVUVPX0NGTlEydkRXXzA?oc=5",
+   "label": "🎓 알럼나이",
+   "brief": "리코 김근호 대표가 폐기물 산업 디지털 혁신으로 충청남도 환경보전대상을 받았습니다.",
+   "headline": "리코 김근호 대표, 충남 환경보전대상",
+   "bullets": [
+    "리코 김근호 대표가 폐기물 산업의 디지털 혁신과 자원순환 활성화로 지역 환경보전에 기여한 공로로 '충청남도 환경보전대상'을 받았다고 1일 밝혔습니다.",
+    "리코는 사업장 폐기물 관리 서비스 '업박스'로 폐기물 80종의 배출부터 최종 처리까지를 데이터화해, 2025년 말까지 온실가스 148,678tCO₂e를 줄였습니다.",
+    "2018년 충남 예산에서 수거 차량 2대로 시작해 지금은 전국 고객사 6500여 곳, 연매출 400억 원 규모입니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://n.news.naver.com/mnews/article/138/0002250548",
+   "title": "원티드랩, 근속이 좌우하는 매출 구조",
+   "summary": "원티드랩은 입사자가 석 달 안에 그만두면 수수료 80%를 돌려줘, 근속이 수익성을 좌우한다는 분석이 나왔습니다.",
+   "source": "디지털데일리",
+   "url": "https://n.news.naver.com/mnews/article/138/0002250548",
+   "label": "🎓 알럼나이",
+   "brief": "원티드랩은 입사자가 석 달 안에 그만두면 수수료 80%를 돌려줘, 근속이 수익성을 좌우한다는 분석이 나왔습니다.",
+   "headline": "원티드랩, 근속이 좌우하는 매출 구조",
+   "bullets": [
+    "원티드는 입사자 연봉의 7%를 채용 수수료로 받고, 입사자가 3개월 안에 퇴사하면 수수료의 80%를 돌려줍니다.",
+    "9월 말 연결 기준 환불충당부채는 3억 5125만 원으로 올해 들어 약 6.3% 줄었습니다.",
+    "올해 1~3분기 채용 AI 부문이 매출의 60.7%(185억 5200만 원)를 차지했고, 유료직업소개업 부문은 국내외 모두 영업손실이었습니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://n.news.naver.com/mnews/article/374/0000547103",
+   "title": "워런 버핏 별세…향년 96세",
+   "summary": "'오마하의 현인' 워런 버핏 버크셔 해서웨이 명예회장이 현지 시각 1일 96세로 별세했다고 버크셔가 공식 발표했습니다.",
+   "source": "SBS Biz",
+   "url": "https://n.news.naver.com/mnews/article/374/0000547103",
+   "label": "💰 투자·펀드",
+   "brief": "'오마하의 현인' 워런 버핏 버크셔 해서웨이 명예회장이 현지 시각 1일 96세로 별세했다고 버크셔가 공식 발표했습니다.",
+   "headline": "워런 버핏 별세…향년 96세",
+   "bullets": [
+    "버크셔 해서웨이가 12월 1일(현지 시각) 워런 버핏 명예회장이 96세로 평온하게 별세했다고 공식 발표했습니다.",
+    "버핏은 2026년 9월 회장직에서 물러났고, 이사회 의장은 아들 하워드 버핏, 최고경영자는 그레그 에이블입니다.",
+    "버크셔와 유족은 다음 연례 주주총회에서 버핏의 삶을 기릴 예정입니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://www.newspim.com/news/view/20261201001291",
+   "title": "국민성장펀드 블라인드펀드 7.2조 조기 결성",
+   "summary": "국민성장펀드 블라인드펀드가 목표의 두 배에 가까운 7조 2천억 원으로 조기 결성돼 이달부터 투자에 나섭니다.",
+   "source": "뉴스핌",
+   "url": "https://www.newspim.com/news/view/20261201001291",
+   "label": "💰 투자·펀드",
+   "brief": "국민성장펀드 블라인드펀드가 목표의 두 배에 가까운 7조 2천억 원으로 조기 결성돼 이달부터 투자에 나섭니다.",
+   "headline": "국민성장펀드 블라인드펀드 7.2조 조기 결성",
+   "bullets": [
+    "국민성장펀드 정책성(블라인드) 펀드가 11월 말 기준 7조 1762억 원으로 결성돼 올해 목표 3조 8000억 원을 넘었습니다.",
+    "투자 개시 시점이 통상보다 4~5개월 앞당겨져 대부분 이달부터 투자에 나섭니다. 일반펀드 9개, 특정 기능펀드 8개 등 17개입니다.",
+    "국민성장펀드 전체 승인 규모는 11월까지 32조 4000억 원으로 목표 30조 원을 조기 달성했고, 내년 목표는 40조 원입니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://www.bloter.net/news/articleView.html?idxno=679970",
+   "title": "성장금융 AUM 15조 육박, 한벤투 추월",
+   "summary": "성장금융의 모펀드 운용자산이 15조 원에 육박해 한국벤처투자의 모태펀드 조성액을 넘어섰습니다.",
+   "source": "블로터",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=679970",
+   "label": "💰 투자·펀드",
+   "brief": "성장금융의 모펀드 운용자산이 15조 원에 육박해 한국벤처투자의 모태펀드 조성액을 넘어섰습니다.",
+   "headline": "성장금융 AUM 15조 육박, 한벤투 추월",
+   "bullets": [
+    "한국성장금융의 모펀드 운용자산(AUM)이 최근 14조 원을 넘었고, 이르면 연말 15조 원을 넘을 전망입니다(블로터 단독).",
+    "2024년 말 9조 6000억 원, 2025년 말 11조 2000억 원, 올해 6월 12조 2000억 원으로 빠르게 늘었습니다.",
+    "한국벤처투자의 모태펀드 조성액(상반기 말 12조 9760억 원)을 하반기 들어 넘어선 것으로 풀이됩니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://n.news.naver.com/article/015/0005360255",
+   "title": "11월 스타트업 투자액 올해 최저",
+   "summary": "11월 스타트업 투자액은 3,827억 원으로 올해 최저였고, 1000억 원 이상 메가딜은 없었습니다.",
+   "source": "한국경제",
+   "url": "https://n.news.naver.com/article/015/0005360255",
+   "label": "💰 투자·펀드",
+   "brief": "11월 스타트업 투자액은 3,827억 원으로 올해 최저였고, 1000억 원 이상 메가딜은 없었습니다.",
+   "headline": "11월 스타트업 투자액 올해 최저",
+   "bullets": [
+    "더브이씨에 따르면 11월 국내 스타트업 투자는 86건, 3827억 원으로 올해 월간 최저였습니다.",
+    "1000억 원 이상 투자는 한 건도 없었고, 100억 원 이상 투자도 12건으로 올해 가장 적었습니다.",
+    "올해 누적 투자액은 12조 5405억 원으로 전년 같은 기간보다 85% 많습니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://www.sedaily.com/article/20121264",
+   "title": "총리 주도 국가창업시대위 9일 출범",
+   "summary": "총리가 위원장인 국가창업시대전략위원회가 9일 컴업 현장에서 출범해 범정부 창업대책을 발표합니다.",
+   "source": "서울경제",
+   "url": "https://www.sedaily.com/article/20121264",
+   "label": "🌐 스타트업 업계 동향",
+   "brief": "총리가 위원장인 국가창업시대전략위원회가 9일 컴업 현장에서 출범해 범정부 창업대책을 발표합니다.",
+   "headline": "총리 주도 국가창업시대위 9일 출범",
+   "bullets": [
+    "한성숙 국무총리가 위원장을 맡는 '국가창업시대전략위원회'가 9일 코엑스 컴업 2026 현장에서 첫 회의를 엽니다(서울경제 단독).",
+    "첫 회의에서 딥테크 창업 지원 등을 담은 범정부 창업 종합대책을 발표할 예정입니다.",
+    "국무조정실은 창업전략과를 새로 만들어 위원회 출범을 준비하고 있습니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX25qYmtReVk0QmJudUczTko3YVRJM2E4dmJzbzZ4RXp3TVZ6NXRfUFdmYzR4N0k4UVJDdlE4UFBVaFRvYzJsNE9wTFZaMVU0cmE0WXZaVHJoa2RsOTRTRXREaFNqb0Z6d1h5Zk1qRmpqRW1xckR6QzE3TnAwVWhPc2hBblFNSVhvT2NPSEQ4SXlfSFh0TEt6UE1DWXJsQUttZkYxc9IBpAFBVV95cUxPX25qYmtReVk0QmJudUczTko3YVRJM2E4dmJzbzZ4RXp3TVZ6NXRfUFdmYzR4N0k4UVJDdlE4UFBVaFRvYzJsNE9wTFZaMVU0cmE0WXZaVHJoa2RsOTRTRXREaFNqb0Z6d1h5Zk1qRmpqRW1xckR6QzE3TnAwVWhPc2hBblFNSVhvT2NPSEQ4SXlfSFh0TEt6UE1DWXJsQUttZkYxcw?oc=5",
+   "title": "매출 1000억 벤처, 처음 1000곳 돌파",
+   "summary": "매출 1000억 원이 넘는 벤처기업이 올해 1,031곳으로 처음 1000곳을 넘었습니다.",
+   "source": "조선비즈",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX25qYmtReVk0QmJudUczTko3YVRJM2E4dmJzbzZ4RXp3TVZ6NXRfUFdmYzR4N0k4UVJDdlE4UFBVaFRvYzJsNE9wTFZaMVU0cmE0WXZaVHJoa2RsOTRTRXREaFNqb0Z6d1h5Zk1qRmpqRW1xckR6QzE3TnAwVWhPc2hBblFNSVhvT2NPSEQ4SXlfSFh0TEt6UE1DWXJsQUttZkYxc9IBpAFBVV95cUxPX25qYmtReVk0QmJudUczTko3YVRJM2E4dmJzbzZ4RXp3TVZ6NXRfUFdmYzR4N0k4UVJDdlE4UFBVaFRvYzJsNE9wTFZaMVU0cmE0WXZaVHJoa2RsOTRTRXREaFNqb0Z6d1h5Zk1qRmpqRW1xckR6QzE3TnAwVWhPc2hBblFNSVhvT2NPSEQ4SXlfSFh0TEt6UE1DWXJsQUttZkYxcw?oc=5",
+   "label": "🌐 스타트업 업계 동향",
+   "brief": "매출 1000억 원이 넘는 벤처기업이 올해 1,031곳으로 처음 1000곳을 넘었습니다.",
+   "headline": "매출 1000억 벤처, 처음 1000곳 돌파",
+   "bullets": [
+    "지난해 실적 기준 연매출 1000억 원 이상 '벤처천억기업'이 1031곳으로 처음 1000곳을 넘었습니다. 1조 원 이상도 31곳입니다.",
+    "이들의 총매출은 280조 원으로 삼성(357조 원), 현대차(285조 원)에 이어 세 번째 규모입니다.",
+    "고용 인원은 37만 2000여 명으로 삼성(28만 4000여 명)보다 많습니다. 중기부가 1일 '2026 벤처주간' 개막식에서 발표했습니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://n.news.naver.com/mnews/article/022/0004179724",
+   "title": "코스닥 상폐 기준에 수익성 반영",
+   "summary": "내년 코스닥 상폐 기준에 수익성이 반영돼, 시총 300억 미만 기업의 20~30%가 상폐를 면할 전망입니다.",
+   "source": "세계일보",
+   "url": "https://n.news.naver.com/mnews/article/022/0004179724",
+   "label": "🌐 스타트업 업계 동향",
+   "brief": "내년 코스닥 상폐 기준에 수익성이 반영돼, 시총 300억 미만 기업의 20~30%가 상폐를 면할 전망입니다.",
+   "headline": "코스닥 상폐 기준에 수익성 반영",
+   "bullets": [
+    "한국거래소는 시총이 기준에 못 미쳐도 세전계속사업이익이 코스닥 10억 원(유가증권시장 30억 원) 이상이면 관리종목 지정을 면제하는 개정안을 지난달 29일 발표했습니다.",
+    "중기부 집계로 시총 200억 원 미만 코스닥 기업 중 20% 초반대, 200억~300억 원 기업 중 30% 초반대가 이익 요건을 충족합니다.",
+    "시총 미달 관리종목 52개사 중 이익 요건을 채운 곳은 12개사뿐인데, 요건 미달 기업 주가까지 급등해 주의가 필요하다는 지적입니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://n.news.naver.com/mnews/article/421/0009321005",
+   "title": "창업기획자 10년, 다음은 벤처 스튜디오",
+   "summary": "창업기획자 제도 10주년을 맞아 중기부가 3일 '벤처 스튜디오 활성화 방안'을 발표합니다.",
+   "source": "뉴스1",
+   "url": "https://n.news.naver.com/mnews/article/421/0009321005",
+   "label": "🌐 스타트업 업계 동향",
+   "brief": "창업기획자 제도 10주년을 맞아 중기부가 3일 '벤처 스튜디오 활성화 방안'을 발표합니다.",
+   "headline": "창업기획자 10년, 다음은 벤처 스튜디오",
+   "bullets": [
+    "중기부가 주최하는 '창업기획자 제도화 10주년' 행사가 3일 서울 광진구 파이팩토리에서 열리고, '2027년 벤처 스튜디오 활성화 방안'이 발표됩니다.",
+    "실제 투자한 액셀러레이터는 2017년 25곳에서 2025년 295곳으로, 연간 투자액은 69억 원에서 1조 117억 원으로 늘었습니다.",
+    "중기부는 10월 AC가 지분 50% 이상을 투자해 공동 설립한 기업도 창업기업으로 인정하기로 했습니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://n.news.naver.com/article/009/0005771786",
+   "title": "YC 창업자 6명 중 1명은 박사",
+   "summary": "와이콤비네이터 올여름 선발 창업자 6명 중 1명이 박사로 역대 최고였고, 하드테크 비중도 20%로 늘었습니다.",
+   "source": "매일경제",
+   "url": "https://n.news.naver.com/article/009/0005771786",
+   "label": "🌐 스타트업 업계 동향",
+   "brief": "와이콤비네이터 올여름 선발 창업자 6명 중 1명이 박사로 역대 최고였고, 하드테크 비중도 20%로 늘었습니다.",
+   "headline": "YC 창업자 6명 중 1명은 박사",
+   "bullets": [
+    "올여름 와이콤비네이터 선발 창업자 6명 중 1명(16.7%)이 박사 학위 소지자로, 과거보다 가장 높은 수준입니다.",
+    "반도체·로봇 같은 하드테크 기업 비중이 8%에서 20%로 늘었고, 창업 제안 목록 16개 분야 중 8개가 하드웨어 분야였습니다.",
+    "카르타에 따르면 올해 1~3분기 하드웨어 스타트업 투자 유치액은 340억 달러로 전년 같은 기간의 2배를 넘었습니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://www.irobotnews.com/news/articleView.html?idxno=49875",
+   "title": "휴머노이드 스타트업 투자 120억 달러",
+   "summary": "올해 글로벌 휴머노이드 스타트업 투자액이 약 120억 달러로 지난해의 두 배를 넘었습니다.",
+   "source": "로봇신문",
+   "url": "https://www.irobotnews.com/news/articleView.html?idxno=49875",
+   "label": "🌐 스타트업 업계 동향",
+   "brief": "올해 글로벌 휴머노이드 스타트업 투자액이 약 120억 달러로 지난해의 두 배를 넘었습니다.",
+   "headline": "휴머노이드 스타트업 투자 120억 달러",
+   "bullets": [
+    "포천이 딜룸 자료를 인용해, 올해 휴머노이드 로봇 스타트업 벤처 투자액이 약 120억 달러로 지난해 연간 기록의 두 배를 넘었다고 보도했습니다.",
+    "투자 확대에도 실제 물리 환경에서 로봇을 학습시킬 데이터는 여전히 부족하다는 지적이 나왔습니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://n.news.naver.com/mnews/article/015/0005360747",
+   "title": "AWS \"AI 에이전트가 새 슈퍼유저\"",
+   "summary": "AWS가 리인벤트에서 AI 에이전트를 '새 슈퍼유저'로 규정하며, 업무 절반을 AI에 맡기고 개발자 한 명이 'SW 공장'을 돌리는 시대를 내다봤습니다.",
+   "source": "한국경제·연합뉴스·조선일보",
+   "url": "https://n.news.naver.com/mnews/article/015/0005360747",
+   "label": "🤖 AI 소식",
+   "brief": "AWS가 리인벤트에서 AI 에이전트를 '새 슈퍼유저'로 규정하며, 업무 절반을 AI에 맡기고 개발자 한 명이 'SW 공장'을 돌리는 시대를 내다봤습니다.",
+   "headline": "AWS \"AI 에이전트가 새 슈퍼유저\"",
+   "bullets": [
+    "맷 가먼 AWS CEO가 리인벤트 2026 기조연설에서 \"AI 에이전트는 우리 서비스의 새로운 슈퍼유저\"라고 말했습니다.",
+    "AWS 지가르 타카르 부사장은 일상 업무의 최소 절반을 AI에 맡기고, 사람은 판단이 필요한 고위험 업무에 집중하게 될 것이라고 전망했습니다.",
+    "마크 브루커 부사장은 AI 코딩 에이전트와 함께 올해 30만 줄 넘는 코드를 썼다며, 개발자 한 명이 여러 에이전트로 '소프트웨어 공장'을 돌리는 방식을 제시했습니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://n.news.naver.com/article/003/0014357385",
+   "title": "구글, 오픈라우터서 앤스로픽 첫 추월",
+   "summary": "개발자용 AI 플랫폼 오픈라우터에서 구글의 지출 점유율이 올해 처음 앤스로픽을 앞섰습니다.",
+   "source": "뉴시스",
+   "url": "https://n.news.naver.com/article/003/0014357385",
+   "label": "🤖 AI 소식",
+   "brief": "개발자용 AI 플랫폼 오픈라우터에서 구글의 지출 점유율이 올해 처음 앤스로픽을 앞섰습니다.",
+   "headline": "구글, 오픈라우터서 앤스로픽 첫 추월",
+   "bullets": [
+    "AI 모델 플랫폼 오픈라우터에서 지난달 29일 구글이 구글·앤스로픽 모델 지출액의 51.5%를 차지해 올해 처음 앤스로픽(48.5%)을 앞섰습니다.",
+    "구글의 점유율은 일주일 새 10%포인트 넘게 올랐고, 앞서 오픈AI도 추월했습니다.",
+    "오픈라우터 측은 제미나이 모델의 복잡한 코딩 처리 능력을 가장 큰 이유로 꼽았습니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://n.news.naver.com/article/031/0001080258",
+   "title": "엔비디아·스페이스X, 우주 데이터센터",
+   "summary": "엔비디아가 스페이스X와 함께 만든 우주 데이터센터용 시스템 '카이버 갤럭시'를 공개했습니다.",
+   "source": "아이뉴스24",
+   "url": "https://n.news.naver.com/article/031/0001080258",
+   "label": "🤖 AI 소식",
+   "brief": "엔비디아가 스페이스X와 함께 만든 우주 데이터센터용 시스템 '카이버 갤럭시'를 공개했습니다.",
+   "headline": "엔비디아·스페이스X, 우주 데이터센터",
+   "bullets": [
+    "엔비디아가 GTC 2026에서 스페이스X와 함께 설계한 우주 데이터센터용 시스템 '카이버 갤럭시'를 공개했습니다.",
+    "베라 루빈 NVL72를 우주용으로 바꾼 것으로, 루빈 GPU 72개와 베라 CPU 36개가 들어가고 크기는 지상용의 3분의 1입니다.",
+    "스페이스X 위성에 실려 지구 저궤도에 배치되며, 전력은 태양광으로 공급합니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://n.news.naver.com/article/014/0005612651",
+   "title": "AI 속도조절론, 국내 기업엔 추격 기회",
+   "summary": "앤스로픽·오픈AI의 속도조절론이 국내 AI 기업에는 추격 기회가 될 수 있다는 분석이 나왔습니다.",
+   "source": "파이낸셜뉴스",
+   "url": "https://n.news.naver.com/article/014/0005612651",
+   "label": "🤖 AI 소식",
+   "brief": "앤스로픽·오픈AI의 속도조절론이 국내 AI 기업에는 추격 기회가 될 수 있다는 분석이 나왔습니다.",
+   "headline": "AI 속도조절론, 국내 기업엔 추격 기회",
+   "bullets": [
+    "앤스로픽이 차세대 모델 사전학습을 최소 6주 미루고, 오픈AI도 초지능 개발에서 인간의 통제권을 강조하면서 속도조절론이 다시 불붙었습니다.",
+    "과기정통부에 따르면 글로벌 최상위 모델과 국내 독자 AI 모델의 최고 성능 점수 차이는 1월 19점에서 8월 16점으로 줄었습니다.",
+    "SK텔레콤·LG AI연구원·업스테이지 컨소시엄은 내년 1월 독자 AI 파운데이션 모델 3차 평가를 앞두고 있습니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://n.news.naver.com/article/138/0002250584",
+   "title": "CEO 90% \"AI 효과\"…손익 확인은 14%",
+   "summary": "CEO 90%가 AI 효과를 봤다고 답했지만, 손익 영향을 정의해 둔 기업은 14%에 그쳤습니다.",
+   "source": "디지털데일리",
+   "url": "https://n.news.naver.com/article/138/0002250584",
+   "label": "🤖 AI 소식",
+   "brief": "CEO 90%가 AI 효과를 봤다고 답했지만, 손익 영향을 정의해 둔 기업은 14%에 그쳤습니다.",
+   "headline": "CEO 90% \"AI 효과\"…손익 확인은 14%",
+   "bullets": [
+    "베스핀글로벌 '2027 AX 전략' 리포트에 따르면 CEO의 약 90%가 AI로 비용 절감이나 매출 증가 효과를 봤다고 답했습니다.",
+    "하지만 AI 프로젝트가 손익계산서에 미치는 영향을 정의해 둔 기업은 14%였습니다.",
+    "BCG 조사에서 AI의 손익 영향을 직접 측정하는 기업은 12%, 아예 측정하지 않는 기업은 15%였습니다."
+   ]
+  },
+  {
+   "kind": "intra",
+   "ref": "https://n.news.naver.com/article/366/0001208638",
+   "title": "오픈AI, 몸값 낮춰도 투자 유치 난항",
+   "summary": "오픈AI가 기업가치를 낮추고도 200억 달러 투자 유치에 난항을 겪고 있다고 FT가 보도했습니다.",
+   "source": "조선비즈",
+   "url": "https://n.news.naver.com/article/366/0001208638",
+   "label": "🤖 AI 소식",
+   "brief": "오픈AI가 기업가치를 낮추고도 200억 달러 투자 유치에 난항을 겪고 있다고 FT가 보도했습니다.",
+   "headline": "오픈AI, 몸값 낮춰도 투자 유치 난항",
+   "bullets": [
+    "FT에 따르면 오픈AI가 200억 달러 규모 투자 라운드 마무리에 어려움을 겪고 있습니다.",
+    "9월에는 기업가치 1조 4000억 달러에 300억 달러 조달을 노렸지만, 기업가치를 1조 2500억 달러로 낮추고 목표액도 줄였습니다.",
+    "지난달 앤스로픽이 기대보다 낮은 1조 5000억 달러 기업가치로 상장한 것이 부담이 됐다는 분석입니다."
+   ]
+  }
+ ]
+}
