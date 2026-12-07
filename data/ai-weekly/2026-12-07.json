@@ -1,0 +1,167 @@
+{
+  "dateKey": "2026-12-07",
+  "rangeLabel": "11월 30일~12월 7일",
+  "rangeSpoken": "11월 30일부터 오늘 아침까지",
+  "items": [
+    {
+      "label": "🌐 글로벌 AI",
+      "date": "2026-11-30",
+      "title": "앤스로픽 사전학습 연기·오픈AI 초지능 한도 제안",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "TechCrunch",
+      "headline": "앤스로픽·오픈AI, 같은 날 \"AI 속도 조절\"",
+      "script": "앤스로픽은 차세대 모델 학습을 최소 6주 미루고, 오픈AI는 초지능에 한도를 두자고 했습니다. 선두가 늦추는 사이, 후발 주자와 AI 안전 스타트업엔 기회입니다.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675"
+    },
+    {
+      "label": "🌐 글로벌 AI",
+      "date": "2026-12-03",
+      "title": "빅테크 8곳, 양자내성암호 전환 촉구 공동성명",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+      "source": "가디언",
+      "headline": "빅테크 8곳 \"양자내성암호로 서둘러 전환\"",
+      "script": "AI가 기존 암호를 위협한다는 미국 정부 경고에, 애플·구글·오픈AI 등 8곳이 양자내성암호로 서둘러 옮기자고 했습니다. 금융·보안 포트폴리오사는 전환 일정을 점검할 때입니다.",
+      "image": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b948e73518f870d255260ee007c294bd"
+    },
+    {
+      "label": "🌐 글로벌 AI",
+      "date": "2026-12-05",
+      "title": "오픈AI 현금 소진 450억 달러, \"매출이 최우선 지표\"",
+      "url": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo",
+      "source": "TNW",
+      "headline": "오픈AI, 현금 소진 450억 달러… \"이용자 수보다 매출\"",
+      "script": "오픈AI의 올해 현금 소진이 계획보다 약 80% 많은 450억 달러로 예상되자, 브록먼 사장은 이용자 수보다 매출을 앞세웠습니다. 투자 심사도 매출 속도를 더 따지게 됩니다.",
+      "image": "https://media.thenextweb.com/2026/10/openai-logo-smartphone-red-screen.jpg"
+    },
+    {
+      "label": "🌐 글로벌 AI",
+      "date": "2026-12-02",
+      "title": "제프 딘의 디스커버리 루프, 시드 12억 달러",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "source": "TechCrunch",
+      "headline": "제프 딘의 AI 스타트업, 시드 12억 달러",
+      "script": "구글 수석과학자 출신 제프 딘의 스타트업 디스커버리 루프가 12억 달러 시드를 받았습니다. 제품도 매출도 없이 조 단위, 돈은 최정상 AI 팀에 몰립니다.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014"
+    },
+    {
+      "label": "🌐 글로벌 AI",
+      "date": "2026-12-01",
+      "title": "파산한 캐릭터AI, 이용자 데이터 1천만 달러에 매각",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+      "source": "TechCrunch",
+      "headline": "파산한 캐릭터AI, 이용자 데이터 1천만 달러에 매각",
+      "script": "파산한 캐릭터AI가 10대 210만 명을 포함한 미국 계정 2,100만 개 데이터를 1천만 달러에 팔게 됐습니다. 소비자 AI가 무너지면 이용자 데이터가 어디로 가는지도 봐야 합니다.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/Screenshot-2025-04-22-at-1.24.23PM.png?resize=1200,672"
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-12-04",
+      "title": "앤스로픽, GS 동해 AI 데이터센터 임차 추진",
+      "url": "https://n.news.naver.com/mnews/article/366/0001209320",
+      "source": "조선비즈",
+      "headline": "앤스로픽, GS 동해 AI 데이터센터 임차 추진",
+      "script": "앤스로픽이 GS가 강원 동해에 짓는 2.4기가와트 AI 데이터센터 임차를 추진합니다. 글로벌 AI 기업의 국내 투자가 늘면 전력·냉각 스타트업에 기회가 생깁니다.",
+      "image": "https://imgnews.pstatic.net/image/037/2026/12/04/0000039261_001_20261204114312911.jpg?type=w800"
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-12-07",
+      "title": "\"모두의 AI\" 15일 출시, 정부 AI 에이전트 마켓 개장",
+      "url": "https://n.news.naver.com/article/030/0003493527",
+      "source": "전자신문",
+      "headline": "\"모두의 AI\" 15일 출시, 에이전트 마켓 개장",
+      "script": "SK텔레콤·카카오·KT의 '모두의 AI'가 15일 나오고, 정부 AI 에이전트 마켓도 문을 열었습니다. 스타트업의 새 유통 채널이라 입점을 검토해 볼 만합니다.",
+      "image": "https://imgnews.pstatic.net/image/030/2026/12/05/0003493527_001_20261206185927997.png?type=w800"
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-12-03",
+      "title": "오픈AI 닷츠 국내 쇼핑몰 연결, 쿠팡·네이버는 차단",
+      "url": "https://n.news.naver.com/mnews/article/030/0003492678",
+      "source": "전자신문",
+      "headline": "AI가 쇼핑까지… 닷츠는 연결, 쿠팡·네이버는 차단",
+      "script": "오픈AI 에이전트 '닷츠'가 무신사·컬리 등 국내 8곳과 연결됐지만, 쿠팡과 네이버는 외부 AI 접근을 막았습니다. 커머스 포트폴리오사도 문을 열지 정할 때입니다.",
+      "image": "https://imgnews.pstatic.net/image/030/2026/12/03/0003492678_001_20261203231619416.jpg?type=w800"
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-12-07",
+      "title": "11월 스타트업 투자 올해 최저, 메가딜 0건",
+      "url": "https://n.news.naver.com/mnews/article/421/0009329578",
+      "source": "뉴스1",
+      "headline": "11월 스타트업 투자 올해 최저, 메가딜 0건",
+      "script": "11월 국내 스타트업 투자는 3,827억 원으로 올해 월간 최저였고, 1천억 원 이상 메가딜은 없었습니다. 제프 딘의 시드와 달리, 돈이 소수 AI 팀에만 몰립니다.",
+      "image": "https://imgnews.pstatic.net/image/421/2026/12/07/0009329578_001_20261207061506680.jpg?type=w800"
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-12-07",
+      "title": "삼성 AI 안경 10일 출시, 메타 뮤즈도 한국행",
+      "url": "https://n.news.naver.com/mnews/article/421/0009329604",
+      "source": "뉴스1",
+      "headline": "삼성 AI 안경 10일 출시, 메타 \"뮤즈\"도 한국행",
+      "script": "삼성전자가 구글·젠틀몬스터와 만든 AI 안경을 10일 내놓고, 메타 AI 에이전트 '뮤즈'도 이르면 이달 한국에 옵니다. 그 위에서 돌아갈 서비스 스타트업에 기회가 큽니다.",
+      "image": "https://imgnews.pstatic.net/image/421/2026/12/07/0009329604_001_20261207070024939.jpg?type=w800"
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-12-06",
+      "title": "대학생, 내년부터 생성형 AI 유료 구독 무료",
+      "url": "https://www.donga.com/news/Society/article/all/20261206/135152042/2",
+      "source": "동아일보",
+      "headline": "대학생, 내년부터 AI 유료 구독 무료",
+      "script": "내년 3월부터 정부와 대학이 400억 원을 나눠 내, 대학생은 생성형 AI 유료 서비스를 무료로 씁니다. 신입·인턴의 AI 활용 수준도 올라갈 것입니다.",
+      "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/07/135152686.1.jpg"
+    },
+    {
+      "label": "🇰🇷 국내 AI·업계 동향",
+      "date": "2026-12-01",
+      "title": "CEO 90% \"AI 효과\", 손익 영향 정의는 14%",
+      "url": "https://n.news.naver.com/article/138/0002250584",
+      "source": "디지털데일리",
+      "headline": "CEO 90% \"AI 효과\"… 손익 반영은 14%",
+      "script": "글로벌 조사에서 CEO 90%가 AI 효과를 봤다고 했지만, 손익 영향을 정의해 둔 기업은 14%였습니다. AI 성과를 숫자로 보여 주는 B2B 스타트업이 유리해집니다.",
+      "image": "https://imgnews.pstatic.net/image/138/2026/12/01/0002250584_001_20261201173009806.png?type=w800"
+    },
+    {
+      "label": "🛠 실무 AI",
+      "date": "2026-12-02",
+      "title": "구글 제미나이 4 라이브 번역, 구글 미트에",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "source": "구글",
+      "headline": "구글 미트에 실시간 통역 들어온다",
+      "script": "구글이 70개 넘는 언어를 실시간 통역하는 '제미나이 4 라이브 번역'을 내놨고, 구글 미트에도 들어갑니다. 해외 투자자와의 화상 미팅에 써 볼 만합니다.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png"
+    },
+    {
+      "label": "🛠 실무 AI",
+      "date": "2026-12-02",
+      "title": "AI 해킹 에이전트, 클라우드 인증키 노려",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch",
+      "headline": "AI 해킹 에이전트, 인증키를 노린다",
+      "script": "퍼플렉시티는 AI 해킹 에이전트가 2주 동안 자사 클라우드 인증키를 노렸다고 밝혔고, 다른 두 회사는 실제로 뚫렸습니다. AI 도구에 연결한 키는 공유 문서에 두지 말고, 안 쓰는 키는 바로 지우세요.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801"
+    },
+    {
+      "label": "🛠 실무 AI",
+      "date": "2026-12-01",
+      "title": "클로드 새 \"프로젝트\", 팀·엔터프라이즈 베타",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "source": "앤스로픽",
+      "headline": "클로드, 일을 나눠 동시에 하는 \"프로젝트\"",
+      "script": "클로드 팀·엔터프라이즈 요금제에, 일을 여러 갈래로 나눠 동시에 처리하는 새 '프로젝트'가 베타로 나왔습니다. 투자 검토, 프로그램 운영, 홍보 자료처럼 갈래가 많은 일이라면 어느 본부든 써 볼 만합니다.",
+      "image": "https://assets.claude.com/b949699a9f8d65c228fce157ea6d88a7d954c297.png?rect=6%2C0%2C2388%2C1254&w=2388&h=1254&fit=crop"
+    },
+    {
+      "label": "🛠 실무 AI",
+      "date": "2026-12-01",
+      "title": "구글 검색 활동, AI 학습 끄는 설정",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "source": "구글",
+      "headline": "구글 검색 기록, AI 학습 끄는 설정 나온다",
+      "script": "구글이 검색 기록은 남기되 검색·지도·쇼핑 활동이 AI 학습에 쓰이지 않게 끄는 설정을 내놓습니다. 투자 검토 회사를 자주 검색하는 만큼, 나오면 꺼 두길 권합니다.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png"
+    }
+  ]
+}
