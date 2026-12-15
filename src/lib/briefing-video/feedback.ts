@@ -26,6 +26,16 @@ export interface Feedback extends Viewer {
 
 export const feedbackKey = (dateKey: string, url: string, email: string) => `${dateKey}|${hash(url)}|${hash(email)}`;
 
+/**
+ * 방송일 from~to(양 끝 포함)의 key 범위. 끝은 「다음 날|」 미만으로 잡는다.
+ * 예전 `lt: '<to>|~'`는 DB 정렬 규칙이 '|'·'~' 같은 기호를 건너뛰고 비교해 마지막 날 행이 통째로 빠졌다(2026-12 커피 집계에서 확인).
+ */
+function keyRange(from: string, to: string): { gte: string; lt: string } {
+  const next = new Date(`${to}T00:00:00Z`);
+  next.setUTCDate(next.getUTCDate() + 1);
+  return { gte: `${from}|`, lt: `${next.toISOString().slice(0, 10)}|` };
+}
+
 /** 메일 토큰이 있으면 그 구독자, 없으면 회사 계정으로 로그인한 사람(/api/briefing/view와 같은 기준). 모르면 null. */
 export async function viewerIdentity(token?: string): Promise<Viewer | null> {
   const select = { email: true, name: true, department: true } as const;
@@ -90,7 +100,7 @@ export async function recommendationCount(dateKey: string, email: string): Promi
 /** 기간(방송일 기준)에 들어온 추천, 최근 것부터. */
 export async function recommendationsIn(from: string, to: string): Promise<Recommendation[]> {
   const rows = await prisma.dashboardInsight.findMany({
-    where: { kind: RECOMMEND_KIND, key: { gte: `${from}|`, lt: `${to}|~` } },
+    where: { kind: RECOMMEND_KIND, key: keyRange(from, to) },
     select: { value: true },
   });
   return rows
@@ -110,7 +120,7 @@ export interface FeedbackArticle {
 /** 기간(방송일 기준)의 사람별·기사별 집계. 사람은 의견 → 사유 → 참여 기사 수 순으로 세운다(버튼만 많이 누른 사람보다 의견을 앞에). */
 export async function feedbackStats(from: string, to: string): Promise<{ people: FeedbackPerson[]; articles: FeedbackArticle[] }> {
   const rows = await prisma.dashboardInsight.findMany({
-    where: { kind: KIND, key: { gte: `${from}|`, lt: `${to}|~` } },
+    where: { kind: KIND, key: keyRange(from, to) },
     select: { value: true },
   });
   const people = new Map<string, FeedbackPerson>();
