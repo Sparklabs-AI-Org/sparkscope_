@@ -41,6 +41,8 @@ interface Fact {
   fund: string | null; gps: string[]; sizeEok: number | null; stage: 'CLOSED' | 'GP_SELECTED' | 'ANNOUNCED'; stageQuote: string | null;
   kind: 'CHILD' | 'MOTHER'; purposes: string[]; managers: string[]; lps: string[]; program: string | null;
   vehicle: 'NEWTECH' | 'VC' | null; investYears: number | null; investQuote: string | null; url: string; outlet: string; date: string; title: string;
+  /** 사람이 기사를 읽고 공시에 있는 비슷한 시기 조합과 다른 펀드(해외 결성 등)라고 확인한 것 */
+  distinct?: boolean;
 }
 
 const regAsOf = arg('registry-asof'), kvicAsOf = arg('kvic-asof');
@@ -215,7 +217,7 @@ for (const x of left) {
   const gp = new Set(x.gps.map(houseKey));
   // 등록부 기준일 전에 나온 벤처투자조합이면 공시에 있어야 한다. 비슷한 시기 같은 하우스 조합이 있으면 이름만 다르게 적힌 것일 수 있어 새로 만들지 않는다.
   if (unsure.has(fundKey(x.fund))) continue;
-  const twin = vehicleOf(x) !== 'NEWTECH' && formed < regAsOf ? funds.find((f, i) => f.origins[0] === 'REGISTRY' && [...(houses[i] ?? [])].some(g => gp.has(g)) && Math.abs(gap(f.formed, formed)) <= 180 && (x.sizeEok == null || f.sizeEok == null || Math.abs(f.sizeEok - x.sizeEok) <= x.sizeEok * 0.1)) : undefined;
+  const twin = !x.distinct && vehicleOf(x) !== 'NEWTECH' && formed < regAsOf ? funds.find((f, i) => f.origins[0] === 'REGISTRY' && [...(houses[i] ?? [])].some(g => gp.has(g)) && Math.abs(gap(f.formed, formed)) <= 180 && (x.sizeEok == null || f.sizeEok == null || Math.abs(f.sizeEok - x.sizeEok) <= x.sizeEok * 0.1)) : undefined;
   if (twin) { unsure.add(fundKey(x.fund)); dropped.push(`${x.fund} / ${x.gps.join(',')} / ${x.sizeEok ?? '-'}억 / ${x.date}\t? ${twin.name} / ${twin.sizeEok}억 / ${twin.formed}`); continue; }
   const f = base({ id: idOf('n', x.fund), name: x.fund, gps: x.gps, vehicle: vehicleOf(x), formed, formedKind: when ? 'STATED' : 'REPORTED', sizeEok: x.sizeEok, origins: ['NEWS'] });
   attach(f, x); byKey.set(fundKey(f.name), funds.length); houses.push(gp); funds.push(f); created++;

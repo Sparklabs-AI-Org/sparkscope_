@@ -19,7 +19,7 @@ export interface RadarQuery {
   includeHidden?: boolean;
 }
 /**
- * SOURCE 기사 원문·공시 / CALL 한국벤처투자 출자 공고의 분야별 주목적 / NAME 펀드 이름 / OPEN 공고에 그 조건의 제한이 없음 / UNKNOWN 주목적을 모름.
+ * SOURCE 기사 원문·공시 / CALL 출자 공고의 분야별 주목적 / NAME 펀드 이름 / OPEN 공고에 그 조건의 제한이 없음 / UNKNOWN 주목적을 모름.
  * 조건이 여럿이면 가장 약한 근거를 따른다.
  */
 export type MatchBasis = 'SOURCE' | 'CALL' | 'NAME' | 'OPEN' | 'UNKNOWN';

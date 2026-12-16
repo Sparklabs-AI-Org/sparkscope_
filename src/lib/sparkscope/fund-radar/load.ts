@@ -9,6 +9,7 @@ import dealsJson from '../../../../data/fund-radar/deals.json';
 import endedJson from '../../../../data/fund-radar/ended.json';
 import metaJson from '../../../../data/fund-radar/meta.json';
 import callsJson from '../../../../data/fund-radar/kvic-calls.json';
+import otherCallsJson from '../../../../data/fund-radar/other-calls.json';
 import { getInvestingExternalFunds, isFundDbConfigured } from '../fund-db';
 import { getFundKindOverrides, inferFundKind } from '../fund-kind';
 import { investEndDate, monthsBetween } from '../fund-invest-period';
@@ -20,7 +21,9 @@ import type { CallPurpose, Evidence, NoticeRef, RadarDeal, RadarFeedback, RadarF
 const SNAPSHOT = fundsJson as unknown as RadarFund[];
 const SNAPSHOT_DEALS = dealsJson as unknown as RadarDeal[];
 const ENDED = new Set(endedJson as string[]);
-const CALLS = callsJson as unknown as { calls: Record<string, Omit<CallPurpose, 'result' | 'matchedBy'>>; funds: Record<string, { call: string; by: string[]; result: NoticeRef }> };
+type CallFile = { calls: Record<string, Omit<CallPurpose, 'result' | 'matchedBy' | 'issuer'> & { issuer?: string }>; funds: Record<string, { call: string; by: string[]; result: NoticeRef }> };
+/** 한국벤처투자 공고가 먼저다 — 그 밖의 출자기관은 여기에 없는 펀드만 채운다 */
+const CALL_FILES = [callsJson, otherCallsJson] as unknown as CallFile[];
 const DAY = 86_400_000;
 const kstDay = (d: Date) => new Date(d.getTime() + 9 * 3600e3).toISOString().slice(0, 10);
 const uniqBy = <T,>(xs: T[], k: (x: T) => string) => { const s = new Set<string>(); return xs.filter(x => !s.has(k(x)) && !!s.add(k(x))); };
@@ -147,14 +150,20 @@ async function slabFunds(today: Date): Promise<{ funds: RadarFund[]; asOf: strin
   };
 }
 
-/** 한국벤처투자 선정 결과로 찾은 출자 분야. 조합 정식 명칭으로만 찾는다 */
+/** 선정 결과로 찾은 출자 분야. 조합 정식 명칭으로만 찾는다 */
 function callOf(f: RadarFund): CallPurpose | null {
-  const hit = CALLS.funds[fundKey(f.name)], call = hit && CALLS.calls[hit.call];
-  return call ? { ...call, result: hit.result, matchedBy: hit.by } : null;
+  for (const file of CALL_FILES) {
+    const hit = file.funds[fundKey(f.name)], call = hit && file.calls[hit.call];
+    if (call) return { ...call, issuer: call.issuer ?? '한국벤처투자', result: hit.result, matchedBy: hit.by };
+  }
+  return null;
 }
 /** 출자사업명이 빈 칸이면 선정 결과로 채운다. 지역 모펀드 등 모태 자조합 목록에 없는 것은 출자자를 단정하지 않고 사업명만 적는다 */
 function withProgram(lps: RadarFund['lps'], c: CallPurpose): RadarFund['lps'] {
-  const program = `${c.result.title.replace(/\s*선정\s*결과.*$/, '')} · ${c.field}`, src = { label: '한국벤처투자 선정 결과', url: c.result.url, asOf: c.result.date };
+  // 다른 출자기관은 분야 이름에 사업명이 들어 있고, 선정 결과 제목이 기사 제목일 수도 있다
+  const program = c.issuer !== '한국벤처투자' ? `${c.issuer} · ${c.field}` : `${c.result.title.replace(/\s*선정\s*결과.*$/, '')} · ${c.field}`;
+  const src = { label: c.result.outlet ?? `${c.issuer} 선정 결과`, url: c.result.url, asOf: c.result.date };
+  if (c.issuer !== '한국벤처투자') return lps.some(l => l.program) ? lps : [...lps, { name: '출자사업 선정', program, src }];
   const i = lps.findIndex(l => /모태\s*펀드|한국벤처투자/.test(l.name));
   if (i < 0) return lps.some(l => l.name === '출자사업 선정') ? lps : [...lps, { name: '출자사업 선정', program, src }];
   return lps[i]!.program ? lps : lps.map((l, j) => (j === i ? { ...l, program, src } : l));

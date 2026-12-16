@@ -73,23 +73,23 @@ function Tags({ row, t }: { row: RadarRow; t: Translate }) {
   return (
     <div className="flex flex-wrap gap-1">
       {all(row.tags).map(x => <span key={x} className="rounded-md bg-violet-50 px-1.5 py-0.5 text-[11px] font-semibold text-violet-800">{t(x)}</span>)}
-      {call.map(x => <span key={x} title={t('한국벤처투자 출자 공고의 분야별 주목적에서 읽은 값입니다.')} className="rounded-md bg-teal-50 px-1.5 py-0.5 text-[11px] font-semibold text-teal-800">{t(x)} · {t('공고 기준')}</span>)}
+      {call.map(x => <span key={x} title={t('출자 공고의 분야별 주목적에서 읽은 값입니다.')} className="rounded-md bg-teal-50 px-1.5 py-0.5 text-[11px] font-semibold text-teal-800">{t(x)} · {t('공고 기준')}</span>)}
       {all(row.nameTags).filter(x => !call.includes(x)).map(x => <span key={x} title={t('펀드 이름에서만 읽은 값이라 원문 확인이 필요합니다.')} className="rounded-md border border-dashed border-spark-border px-1.5 py-0.5 text-[11px] text-spark-muted">{t(x)} · {t('이름 추정')}</span>)}
     </div>
   );
 }
 
-/** 한국벤처투자 출자 공고에 적힌 분야별 주목적 — 이 펀드만의 원문이 아니라는 것을 같이 적는다 */
+/** 출자 공고에 적힌 분야별 주목적 — 이 펀드만의 원문이 아니라는 것을 같이 적는다 */
 function CallBlock({ c, full, t }: { c: CallPurpose; full: boolean; t: Translate }) {
   const link = 'whitespace-nowrap text-[11px] font-semibold text-spark-purple hover:underline';
   return (
     <div className="mt-2.5 border-l-2 border-teal-600/40 pl-3">
-      <p className="text-[12px] text-spark-ink-soft"><b className="font-semibold text-teal-800">{t('공고 기준 주목적')}</b> · {t('한국벤처투자 출자 분야')} <b className="font-semibold">{c.field}</b></p>
+      <p className="text-[12px] text-spark-ink-soft"><b className="font-semibold text-teal-800">{t('공고 기준 주목적')}</b> · {t('{issuer} 출자 분야', { issuer: t(c.issuer) })} <b className="font-semibold">{c.field}</b></p>
       <p className={`mt-0.5 text-[13px] leading-relaxed text-spark-ink ${full ? '' : 'line-clamp-3'}`}>“{c.quote}”</p>
       {c.open && <p className="mt-0.5 text-[12px] text-amber-700">{t('운용사나 출자자가 투자 대상을 정하는 분야라 공고만으로는 실제 주목적을 알 수 없습니다. GP에 확인이 필요합니다.')}</p>}
       <p className="mt-0.5 flex flex-wrap gap-x-3 text-[11px] text-spark-muted">
-        <a href={c.call.url} target="_blank" rel="noopener noreferrer" title={c.call.title} className={link}>{t('출자 공고')} {dot(c.call.date)} ↗</a>
-        <a href={c.result.url} target="_blank" rel="noopener noreferrer" title={c.result.title} className={link}>{t('선정 결과')} {dot(c.result.date)} ↗</a>
+        <a href={c.call.url} target="_blank" rel="noopener noreferrer" title={c.call.title} className={link}>{c.call.outlet ? t('출자 공고 보도({outlet})', { outlet: c.call.outlet }) : t('출자 공고')} {dot(c.call.date)} ↗</a>
+        <a href={c.result.url} target="_blank" rel="noopener noreferrer" title={c.result.title} className={link}>{c.result.outlet ? t('선정 결과 보도({outlet})', { outlet: c.result.outlet }) : t('선정 결과')} {dot(c.result.date)} ↗</a>
         {full && <span>{t('선정 결과에는 펀드 이름이 없어 다음으로 대조했습니다')}: {c.matchedBy.map(x => t(x)).join(', ')}</span>}
       </p>
     </div>

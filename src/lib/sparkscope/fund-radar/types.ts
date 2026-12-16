@@ -83,13 +83,15 @@ export const FEEDBACK_REASONS = ['MOTHER', 'NOT_CLOSED', 'SPENT', 'WRONG_PURPOSE
 export type FeedbackReason = (typeof FEEDBACK_REASONS)[number];
 export const HIDING_REASONS: readonly FeedbackReason[] = ['MOTHER', 'NOT_CLOSED', 'SPENT'];
 
-/** 공고문 하나를 가리키는 말(제목·주소·게시일) */
-export interface NoticeRef { title: string; url: string; date: string }
+/** 공고문 하나를 가리키는 말(제목·주소·게시일). outlet이 있으면 공고 원문이 아니라 그 매체의 보도로 확인한 것이다 */
+export interface NoticeRef { title: string; url: string; date: string; outlet?: string }
 /**
- * 공고 기준 주목적 — 한국벤처투자 선정 결과(모태펀드·지역 펀드 등)에서 이 펀드의 출자 분야를 찾고, 그 분야의 출자계획 공고에 적힌 주목적을 옮긴 것.
+ * 공고 기준 주목적 — 출자기관(한국벤처투자·한국성장금융·KIF 등)의 선정 결과에서 이 펀드의 출자 분야를 찾고, 그 분야의 출자계획 공고에 적힌 주목적을 옮긴 것.
  * 이 펀드만의 문장이 아니라 '분야' 단위 조건이라 기사 원문(purposes)과 섞지 않는다.
  */
 export interface CallPurpose {
+  /** 출자사업을 낸 기관 */
+  issuer: string;
   field: string;
   /** 공고 문장 그대로. 각주·세부 설명을 뺀 자리는 …로 적는다 */
   quote: string;
