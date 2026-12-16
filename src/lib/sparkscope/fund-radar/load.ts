@@ -13,7 +13,7 @@ import { getFundKindOverrides, inferFundKind } from '../fund-kind';
 import { investEndDate, monthsBetween } from '../fund-invest-period';
 import { isGenericName } from '../fund-stats';
 import { effectOf, readFeedback } from './feedback';
-import { emptyTags, fundKey, houseKey, mergeTags, minusTags, MOTHER_FUND_NAME, officialTags, readTags, spellKey, statedTime } from './text';
+import { emptyTags, fundKey, houseKey, isMotherFund, mergeTags, minusTags, MOTHER_FUND_NAME, notYetFormed, officialTags, readTags, sizeInQuotes, spellKey, statedTime } from './text';
 import type { Evidence, RadarDeal, RadarFeedback, RadarFund, RadarMeta, RadarRow } from './types';
 
 const SNAPSHOT = fundsJson as unknown as RadarFund[];
@@ -86,13 +86,13 @@ async function dailyFunds(since: Date): Promise<RadarFund[] | null> {
     const out: RadarFund[] = [];
     for (const r of rows) {
       const gps = r.gps.map(g => g.investor.name);
-      const name = r.fundName ?? r.programName;
+      // 사업명만 있는 펀드는 대시보드와 같이 "GP · 사업명"으로 적는다 — 사업명만 쓰면 모펀드처럼 보이고, 같은 사업의 다른 펀드와 합쳐진다.
+      const name = r.fundName ?? (r.programName && gps.length ? `${gps.join('·')} · ${r.programName}` : null);
       const when = r.closedAt ?? r.announcedAt;
-      const stage = r.stage as RadarFund['stage'];
       if (!name || !when || gps.length === 0) continue;
       const kind = kinds.get(r.id) ?? inferFundKind({ fundName: r.fundName, programName: r.programName, stage: r.stage, gps });
       if (ENDED.has(fundKey(name))) continue; // 회고 기사에 나온, 이미 투자기간이 끝난 조합
-      if (kind !== 'CHILD' || MOTHER_FUND_NAME.test(r.fundName ?? '')) continue;
+      if (kind !== 'CHILD' || MOTHER_FUND_NAME.test(r.fundName ?? '') || (!r.fundName && /모펀드$/.test((r.programName ?? '').trim()))) continue;
       const purposes: Evidence[] = [], articles: Evidence[] = [], managers: RadarFund['managers'] = [];
       let vehicle: RadarFund['vehicle'] = 'OTHER', investPeriod: RadarFund['investPeriod'] = null;
       for (const s of r.sources) {
@@ -106,14 +106,18 @@ async function dailyFunds(since: Date): Promise<RadarFund[] | null> {
         if (typeof x.investPeriodYears === 'number' && typeof x.investPeriodQuote === 'string') investPeriod = { years: x.investPeriodYears, src: ev(x.investPeriodQuote) };
       }
       const src0 = articles[0];
+      // 추출기가 "연내 결성한다"를 결성 완료로 저장한 적이 있다. 근거 문장이 모두 결성 전이라고 말하면 결성 완료로 보지 않는다.
+      const quotes = articles.map(a => a.quote);
+      const stage: RadarFund['stage'] = r.stage === 'CLOSED' && quotes.length > 0 && quotes.every(notYetFormed) ? 'GP_SELECTED' : (r.stage as RadarFund['stage']);
       // 추출기는 보도일을 결성일로 저장한다. 근거 문장에 예전 시기가 적혀 있으면 그쪽을 따른다.
       const said = stage === 'CLOSED' && src0?.date ? statedTime(src0.quote, name, src0.date) : null;
       if (said === 'OLD') continue;
-      const eok = (v: bigint | null) => (v != null ? Math.round(Number(v) / 1e7) / 10 : null);
+      // 근거 문장에 금액이 있는데 저장된 규모와 맞는 것이 없으면(예: 101억을 1,011억으로) 규모를 비운다.
+      const eok = (v: bigint | null) => { const n = v != null ? Math.round(Number(v) / 1e7) / 10 : null; return n != null && sizeInQuotes(quotes, n) === false ? null : n; };
       out.push(retag({
         id: `d_${r.id}`, name, gps, vehicle, stage,
         formed: said ?? kstDay(when), formedKind: said ? 'STATED' : 'REPORTED', maturity: null,
-        sizeEok: stage === 'CLOSED' ? eok(r.closedSizeKrw) : null, targetEok: stage === 'CLOSED' ? null : eok(r.targetSizeKrw), investPeriod, managers,
+        sizeEok: stage === 'CLOSED' ? eok(r.closedSizeKrw) : null, targetEok: stage === 'CLOSED' ? null : eok(r.targetSizeKrw ?? r.closedSizeKrw), investPeriod, managers,
         lps: src0 ? r.lps.filter(l => !isGenericName(l.investor.name)).map(l => ({ name: l.investor.name, program: r.programName, src: src0 })) : [],
         purposes: uniqBy(purposes, p => p.quote), tags: emptyTags(), nameTags: emptyTags(), officialLabels: [],
         origins: ['DAILY'], sources: [], articles,
@@ -131,8 +135,8 @@ async function slabFunds(today: Date): Promise<{ funds: RadarFund[]; asOf: strin
   if (!list) return null;
   return {
     asOf: list.asOf,
-    funds: list.rows.filter(r => !MOTHER_FUND_NAME.test(r.name)).map(r => retag({
-      id: `s_${fundKey(r.name)}`, name: r.name, gps: r.gp ? [r.gp] : [], vehicle: 'VC', stage: 'CLOSED',
+    funds: list.rows.filter(r => !isMotherFund(r.name, r.gp ? [r.gp] : [], r.purpose ? [r.purpose] : [])).map(r => retag({
+      id: `s_${fundKey(r.name)}`, name: r.name.replace(/\s*\*+$/, ''), gps: r.gp ? [r.gp] : [], vehicle: 'VC', stage: 'CLOSED',
       formed: r.formed, formedKind: 'FORMED', maturity: r.maturity, sizeEok: r.aumEok, investPeriod: null,
       managers: [], lps: [], purposes: [], tags: emptyTags(), nameTags: emptyTags(),
       officialLabels: [r.purpose, ...r.sectors].filter((x): x is string => !!x && x !== '해당없음'),

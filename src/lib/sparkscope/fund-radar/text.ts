@@ -116,3 +116,24 @@ export function statedTime(quote: string, name: string, article: string): string
   if (/지난달/.test(s)) { const d = new Date(`${article.slice(0, 7)}-01T00:00:00Z`); return new Date(d.getTime() - 86_400_000).toISOString().slice(0, 10); }
   return null;
 }
+
+/** 스타트업에 직접 투자하지 않는 조합인가 — 공시의 '재간접펀드' 구분이 먼저, 없으면 이름과 운용사로 본다 */
+export function isMotherFund(name: string, gps: string[], officialLabels: string[] = []): boolean {
+  return officialLabels.includes('재간접펀드') || MOTHER_FUND_NAME.test(name) || (gps.length === 1 && /^\(?주?\)?\s*한국벤처투자/.test(gps[0]!));
+}
+
+/** "연내 결성한다"처럼 아직 결성 전이라고 적힌 문장인가. 결성을 마쳤다는 말이 같이 있으면 아니다. */
+export function notYetFormed(quote: string): boolean {
+  const done = /결성(?:했|됐|된|한(?!다))|(?:결성|조성|클로징)을?\s*(?:모두\s*|최종\s*)?(?:마쳤|마무리했|마무리하고|완료)|최종\s*결성하고|출범했/.test(quote);
+  return !done && /결성(?:한다|할|에\s*(?:나서|나선|속도))|(?:결성|조성|클로징)을?\s*(?:추진|목표|예정|계획|앞두)|연내[^.]{0,40}(?:결성|클로징)/.test(quote);
+}
+
+/** 문장에 적힌 금액(억 원) 가운데 이 규모와 맞는 것이 있는가. 금액이 안 적혀 있으면 null */
+export function sizeInQuotes(quotes: string[], eok: number): boolean | null {
+  const xs: number[] = [];
+  for (const m of quotes.join(' ').replace(/,/g, '').matchAll(/(?:(\d+(?:\.\d+)?)\s*조\s*)?(?:(\d+(?:\.\d+)?)\s*(천|백)?\s*억)?/g)) {
+    const v = Number(m[1] ?? 0) * 10000 + Number(m[2] ?? 0) * (m[3] === '천' ? 1000 : m[3] === '백' ? 100 : 1);
+    if (v > 0) xs.push(v);
+  }
+  return xs.length === 0 ? null : xs.some(v => Math.abs(v - eok) <= eok * 0.05);
+}
