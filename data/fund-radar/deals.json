@@ -1,0 +1,7350 @@
+[
+{
+"company": "딥엑스",
+"round": null,
+"amountText": "1100억원",
+"date": "May 9, 202",
+"investors": [
+"타임폴리오 자산운용",
+"스카이레이크 에쿼티파트너스",
+"BNW인베스트먼트",
+"아주IB"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 기존 주주인 타임폴리오 자산운용을 비롯해 ▲스카이레이크 에쿼티파트너스 ▲BNW인베스트먼트 ▲아주IB 등 사모펀드 기관들이 참여했다.",
+"url": "https://www.cio.com/article/3521259/ai-%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B8%B0%EC%97%85-%EB%94%A5%EC%97%91%EC%8A%A4-1100%EC%96%B5%EC%9B%90-%ED%88%AC%EC%9E%90-%EC%9C%A0%EC%B9%98%C2%B7%C2%B7%C2%B7-%EC%A7%84%EB%8C%80%EC%A0%9C-%EC%A0%84.html",
+"outlet": "CIO",
+"date": "May 9, 202",
+"title": "AI 반도체 기업 딥엑스, 1100억원 투자 유치··· 진대제 전 장관 사모펀드 스카이레이크 참여"
+}
+},
+{
+"company": "올리브랩스",
+"round": "SEED",
+"amountText": null,
+"date": "2026-12-15",
+"investors": [
+"카카오벤처스",
+"베이스벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "올리브랩스(OliveLabs, 대표 이광호)가 카카오벤처스와 베이스벤처스로부터 시드 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1137142/",
+"outlet": "벤처스퀘어",
+"date": "2026-12-15",
+"title": "올리브랩스, 국제물류 실무자의 판단까지 AI로 구현…카카오벤처스·베이스벤처스 시드 투자 유치"
+}
+},
+{
+"company": "디엔아이원파트너스",
+"round": null,
+"amountText": null,
+"date": "2026-12-15",
+"investors": [
+"클러스트벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "디엔아이원파트너스(대표 김동환)는 중소벤처기업부 등록 액셀러레이터인 클러스트벤처스(CLUSTVENTURES, 대표 손진원)로부터 초기 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1137540/",
+"outlet": "벤처스퀘어",
+"date": "2026-12-15",
+"title": "디엔아이원파트너스, 부동산 개발의 시행착오를 데이터로 줄인다…클러스트벤처스서 초기 투자 유치"
+}
+},
+{
+"company": "키노라이츠",
+"round": "B",
+"amountText": null,
+"date": "2026-12-14",
+"investors": [
+"카카오벤처스",
+"케이넷투자파트너스",
+"코로프라넥스트코리아",
+"에스투엘파트너스",
+"유니온투자파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "키노라이츠가 카카오벤처스, 케이넷투자파트너스, 코로프라넥스트코리아 등으로부터 시리즈B 투자를 유치하고 국내 OTT 기업 왓챠의 인수 절차를 마무리했다.",
+"url": "https://www.venturesquare.net/1136957/",
+"outlet": "벤처스퀘어",
+"date": "2026-12-14",
+"title": "키노라이츠, 콘텐츠 검색에서 OTT 운영까지…시리즈B 투자 유치·왓챠 인수 마무리"
+}
+},
+{
+"company": "에임인텔리전스",
+"round": "A",
+"amountText": "873만 달러",
+"date": "2026-12-13",
+"investors": [
+"삼성벤처투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "국내 기업 에임인텔리전스(AIM Intelligence)도 삼성벤처투자 주도로 873만 달러 규모 시리즈 A 투자를 유치하며 글로벌 시장 공략에 속도를 내고 있다.",
+"url": "https://startuprecipe.co.kr/archives/5844590",
+"outlet": "스타트업레시피",
+"date": "2026-12-13",
+"title": "[이번주글로벌] 블루오리진 첫 외부 투자‧AI 에이전트 검색 엑사 5억 달러 유치"
+}
+},
+{
+"company": "시놀",
+"round": "PRE_A",
+"amountText": null,
+"date": "2026-12-10",
+"investors": [
+"큐네스티",
+"엔엑스브이피",
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "시놀(대표 김민지)은 큐네스티(옛 한국사회투자), 엔엑스브이피(NXVP), 씨엔티테크로부터 프리A(Pre-A) 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1135567/",
+"outlet": "벤처스퀘어",
+"date": "2026-12-10",
+"title": "시놀, 5060 세대의 관계를 새로운 시장으로…큐네스티·NXVP·씨엔티테크서 프리A 투자 유치"
+}
+},
+{
+"company": "로커스",
+"round": null,
+"amountText": "100억원",
+"date": "2026-12-03",
+"investors": [
+"디에스자산운용",
+"IBK투자증권",
+"지앤텍벤처투자",
+"아이디벤처스",
+"SBI인베스트먼트",
+"IBK벤처투자",
+"바로벤처스",
+"넥스트지인베스트먼트",
+"가이아벤처파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 디에스자산운용, IBK투자증권, 지앤텍벤처투자, 아이디벤처스, SBI인베스트먼트, IBK벤처투자, 바로벤처스, 넥스트지인베스트먼트, 가이아벤처파트너스 등 총 9개 투자사가 참여했다.",
+"url": "https://www.venturesquare.net/1133639/",
+"outlet": "벤처스퀘어",
+"date": "2026-12-03",
+"title": "로커스, 100억원 투자 유치…작품 데이터 기반 AI 애니메이션 제작 기술에 승부수"
+}
+},
+{
+"company": "채널코퍼레이션",
+"round": null,
+"amountText": "300억원",
+"date": "2026-12-03",
+"investors": [
+"에이티넘인베스트먼트",
+"크래프톤",
+"키움인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "채널코퍼레이션(대표 최시원)은 에이티넘인베스트먼트와 크래프톤, 키움인베스트먼트로부터 300억원의 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1133781/",
+"outlet": "벤처스퀘어",
+"date": "2026-12-03",
+"title": "채널코퍼레이션, ARR 500억원 돌파에 300억원 투자 유치…상담 AI에서 비즈니스 AI로"
+}
+},
+{
+"company": "노타",
+"round": "STRATEGIC",
+"amountText": "334억 원",
+"date": "2026-12-01",
+"investors": [
+"SBVA",
+"SK네트웍스",
+"인터레이스자산운용"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 추론 효율화 기업 노타(대표 채명수)가 SBVA(에스비브이에이), SK네트웍스, 인터레이스자산운용이 참여하는 총 334억 원 규모의 전략적 투자 유치를 발표했다.",
+"url": "https://www.venturesquare.net/1133175/",
+"outlet": "벤처스퀘어",
+"date": "2026-12-01",
+"title": "노타, SBVA·SK네트웍스 등서 334억 원 전략적 투자 유치…글로벌 AI 추론 생태계 연결"
+}
+},
+{
+"company": "아르토에이아이",
+"round": "SEED",
+"amountText": null,
+"date": "2026-12-01",
+"investors": [
+"매쉬업벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "초기 스타트업 전문 투자사 매쉬업벤처스가 산업 현장용 온디바이스 음성 AI 개발 기업 아르토에이아이(대표 김정호)에 시드 투자를 진행했다고 발표했다.",
+"url": "https://www.venturesquare.net/1132851/",
+"outlet": "벤처스퀘어",
+"date": "2026-12-01",
+"title": "매쉬업벤처스, 아르토에이아이에 시드 투자…항공·방산 정비 현장에 온디바이스 음성 AI"
+}
+},
+{
+"company": "덴탈로보틱스",
+"round": null,
+"amountText": null,
+"date": "2026-11-30",
+"investors": [
+"DHP"
+],
+"origin": "NEWS",
+"src": {
+"quote": "프로그램 기간 중 DHP는 피지컬 AI 기반 자율주행 치과 석션 로봇을 개발하는 덴탈로보틱스 등 4개사에 약 7억원을 직접 투자했다.",
+"url": "https://www.venturesquare.net/1132505/",
+"outlet": "벤처스퀘어",
+"date": "2026-11-30",
+"title": "DHP, 디지털 헬스케어 초기기업 11곳 육성…투자유치 27억원으로 목표치 9배 달성"
+}
+},
+{
+"company": "웨어러블에이아이",
+"round": "PRE_A",
+"amountText": "30억원",
+"date": "2026-11-24",
+"investors": [
+"쿼드벤처스",
+"롯데벤처스",
+"신용보증기금"
+],
+"origin": "NEWS",
+"src": {
+"quote": "웨어러블에이아이는 쿼드벤처스와 롯데벤처스, 신용보증기금으로부터 30억원 규모의 프리A(Pre-A) 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1131180/",
+"outlet": "벤처스퀘어",
+"date": "2026-11-24",
+"title": "웨어러블에이아이, 30억원 투자 유치…조선소·공항·국방 특수차량 자율주행 시장 공략"
+}
+},
+{
+"company": "메디인테크",
+"round": "C",
+"amountText": "338억원",
+"date": "2026-11-17",
+"investors": [
+"에이티넘인베스트먼트",
+"KB인베스트먼트",
+"스마일게이트인베스트먼트",
+"에스엘인베스트먼트",
+"아이씨에프(넥스트랜스)",
+"우신벤처투자",
+"케이투인베스트먼트파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "스마일게이트인베스트먼트, 에스엘인베스트먼트, 아이씨에프(넥스트랜스), 우신벤처투자 등 기존 투자사들이 후속 투자에 참여했으며, 케이투인베스트먼트파트너스도 신규 투자자로 합류했다.",
+"url": "https://www.venturesquare.net/1129131/",
+"outlet": "벤처스퀘어",
+"date": "2026-11-17",
+"title": "메디인테크, 시리즈C서 338억원 확보…AI 로봇내시경 기술로 수술로봇 시장 진출"
+}
+},
+{
+"company": "메디컬에이아이",
+"round": "PRE_IPO",
+"amountText": null,
+"date": "2026-11-14",
+"investors": [
+"IMM인베스트먼트",
+"프리미어파트너스",
+"LB인베스트먼트",
+"유진투자증권",
+"IBK기업은행"
+],
+"origin": "NEWS",
+"src": {
+"quote": "기존 투자사 프리미어파트너스가 다시 참여했고 LB인베스트먼트와 유진투자증권, IBK기업은행 등이 새로 합류했다.",
+"url": "https://startuprecipe.co.kr/archives/5841423",
+"outlet": "스타트업레시피",
+"date": "2026-11-14",
+"title": "[이번주투자] 메디컬에이아이 프리IPO…AI‧바이오에 대형 자금"
+}
+},
+{
+"company": "숨빗AI",
+"round": "A",
+"amountText": "120억원",
+"date": "2026-11-14",
+"investors": [
+"SV인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "숨빗AI는 SV인베스트먼트가 주도한 120억원 규모 시리즈A를 마쳤다.",
+"url": "https://startuprecipe.co.kr/archives/5841423",
+"outlet": "스타트업레시피",
+"date": "2026-11-14",
+"title": "[이번주투자] 메디컬에이아이 프리IPO…AI‧바이오에 대형 자금"
+}
+},
+{
+"company": "모티프테크놀로지스",
+"round": null,
+"amountText": null,
+"date": "2026-11-14",
+"investors": [
+"엔비디아"
+],
+"origin": "NEWS",
+"src": {
+"quote": "◇ 엔비디아 국내 AI 기업 투자 =엔비디아(NVIDIA)는 모티프테크놀로지스와 포인트투테크놀로지, 업스테이지와 리얼월드에 투자했다.",
+"url": "https://startuprecipe.co.kr/archives/5841423",
+"outlet": "스타트업레시피",
+"date": "2026-11-14",
+"title": "[이번주투자] 메디컬에이아이 프리IPO…AI‧바이오에 대형 자금"
+}
+},
+{
+"company": "포인트투테크놀로지",
+"round": null,
+"amountText": null,
+"date": "2026-11-14",
+"investors": [
+"엔비디아"
+],
+"origin": "NEWS",
+"src": {
+"quote": "◇ 엔비디아 국내 AI 기업 투자 =엔비디아(NVIDIA)는 모티프테크놀로지스와 포인트투테크놀로지, 업스테이지와 리얼월드에 투자했다.",
+"url": "https://startuprecipe.co.kr/archives/5841423",
+"outlet": "스타트업레시피",
+"date": "2026-11-14",
+"title": "[이번주투자] 메디컬에이아이 프리IPO…AI‧바이오에 대형 자금"
+}
+},
+{
+"company": "업스테이지",
+"round": null,
+"amountText": null,
+"date": "2026-11-14",
+"investors": [
+"엔비디아"
+],
+"origin": "NEWS",
+"src": {
+"quote": "◇ 엔비디아 국내 AI 기업 투자 =엔비디아(NVIDIA)는 모티프테크놀로지스와 포인트투테크놀로지, 업스테이지와 리얼월드에 투자했다.",
+"url": "https://startuprecipe.co.kr/archives/5841423",
+"outlet": "스타트업레시피",
+"date": "2026-11-14",
+"title": "[이번주투자] 메디컬에이아이 프리IPO…AI‧바이오에 대형 자금"
+}
+},
+{
+"company": "리얼월드",
+"round": null,
+"amountText": null,
+"date": "2026-11-14",
+"investors": [
+"엔비디아"
+],
+"origin": "NEWS",
+"src": {
+"quote": "◇ 엔비디아 국내 AI 기업 투자 =엔비디아(NVIDIA)는 모티프테크놀로지스와 포인트투테크놀로지, 업스테이지와 리얼월드에 투자했다.",
+"url": "https://startuprecipe.co.kr/archives/5841423",
+"outlet": "스타트업레시피",
+"date": "2026-11-14",
+"title": "[이번주투자] 메디컬에이아이 프리IPO…AI‧바이오에 대형 자금"
+}
+},
+{
+"company": "라이플렉스사이언스",
+"round": null,
+"amountText": "70억원",
+"date": "2026-11-13",
+"investors": [
+"한국산업은행",
+"메디톡스벤처투자",
+"뮤렉스파트너스",
+"미래과학기술지주",
+"미리어드파트너스",
+"쿼드자산운용",
+"한국과학기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 한국산업은행을 비롯해 메디톡스벤처투자, 뮤렉스파트너스, 미래과학기술지주, 미리어드파트너스, 쿼드자산운용, 한국과학기술지주 등 7개 투자사가 참여했다.",
+"url": "https://www.venturesquare.net/1128470/",
+"outlet": "벤처스퀘어",
+"date": "2026-11-13",
+"title": "라이플렉스사이언스, 70억원 투자 유치…골관절염 RNA 치료제 임상 준비 속도"
+}
+},
+{
+"company": "플락코퍼레이션",
+"round": null,
+"amountText": null,
+"date": "2026-11-12",
+"investors": [
+"엠와이소셜컴퍼니",
+"MYSC"
+],
+"origin": "NEWS",
+"src": {
+"quote": "인스타툰 크리에이터 IP 플랫폼 기업 플락코퍼레이션(대표 이은지)은 엠와이소셜컴퍼니(MYSC)로부터 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1128030/",
+"outlet": "벤처스퀘어",
+"date": "2026-11-12",
+"title": "플락코퍼레이션, MYSC 투자 유치…인스타툰 창작자의 ‘첫 수익’부터 캐릭터 IP 사업화까지"
+}
+},
+{
+"company": "에이아이박스",
+"round": null,
+"amountText": null,
+"date": "2026-11-12",
+"investors": [
+"엠와이소셜컴퍼니",
+"MYSC"
+],
+"origin": "NEWS",
+"src": {
+"quote": "나노·바이오 기술 기반 농업 신소재 및 스마트팜 솔루션 기업 에이아이박스(대표 박정현)는 엠와이소셜컴퍼니(MYSC)로부터 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1128008/",
+"outlet": "벤처스퀘어",
+"date": "2026-11-12",
+"title": "에이아이박스, MYSC 투자 유치…성주 농가 500곳 경험으로 애그테크 사업 확장"
+}
+},
+{
+"company": "비욘드메디슨",
+"round": null,
+"amountText": null,
+"date": "2026-11-12",
+"investors": [
+"연세대학교 본교"
+],
+"origin": "NEWS",
+"src": {
+"quote": "디지털 헬스케어 기업 비욘드메디슨(대표 김대현)은 지난 10월 연세대학교 본교로부터 후속 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1128002/",
+"outlet": "벤처스퀘어",
+"date": "2026-11-12",
+"title": "비욘드메디슨, 연세대 본교서 후속 투자 유치…턱관절 디지털치료기기 상용화 확대"
+}
+},
+{
+"company": "프로티나",
+"round": null,
+"amountText": "30억",
+"date": "2026-11-05",
+"investors": [
+"교보증권"
+],
+"origin": "NEWS",
+"src": {
+"quote": "교보증권 공동운용 초격차펀드, 프로티나에 30억 투자…AI 바이오로 영역 확대",
+"url": "https://sateconomy.co.kr/news/view/1065590649098968",
+"outlet": "sateconomy.co.kr",
+"date": "2026-11-05",
+"title": "교보증권 공동운용 초격차펀드, 프로티나에 30억 투자…AI 바이오로 영역 확대"
+}
+},
+{
+"company": "테르밋",
+"round": "SEED",
+"amountText": null,
+"date": "2026-11-04",
+"investors": [
+"매쉬업벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "초기 스타트업 전문 투자사 매쉬업벤처스(Mashup Ventures)는 AI 커머스 테크 스타트업 테르밋(Thermit, 대표 김지성)에 시드 투자를 진행했다.",
+"url": "https://www.venturesquare.net/1125512/",
+"outlet": "벤처스퀘어",
+"date": "2026-11-04",
+"title": "매쉬업벤처스, AI 커머스 스타트업 테르밋에 시드 투자…’크리에이지’로 판매 콘텐츠 제작 자동화"
+}
+},
+{
+"company": "무빈",
+"round": "A",
+"amountText": "100억원",
+"date": "2026-11-03",
+"investors": [
+"IMM인베스트먼트",
+"IBK기업은행",
+"보이저벤처스",
+"에이티넘인베스트먼트",
+"네이버 D2SF",
+"슈미트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 IMM인베스트먼트가 리드 투자사로 참여했으며 IBK기업은행과 보이저벤처스가 신규 투자자로 합류했다.",
+"url": "https://www.venturesquare.net/1125108/",
+"outlet": "벤처스퀘어",
+"date": "2026-11-03",
+"title": "무빈, 시리즈 A 100억원 투자 유치…로봇 학습용 모션 데이터 기술 확장"
+}
+},
+{
+"company": "아이즈엔터테인먼트",
+"round": null,
+"amountText": "200억원",
+"date": "2026-10-31",
+"investors": [
+"카카오게임즈",
+"크래프톤"
+],
+"origin": "NEWS",
+"src": {
+"quote": "◇ 엔터 · 드론 · 소재 기업 100 억원대 투자 잇따라 =남궁훈 전 카카오 대표가 이끄는 아이즈엔터테인먼트는 카카오게임즈와 크래프톤으로부터 100억원씩 모두 200억원을 받았다.",
+"url": "https://startuprecipe.co.kr/archives/5839772",
+"outlet": "스타트업레시피",
+"date": "2026-10-31",
+"title": "[이번주투자] 엔터·드론·소재 잇따른 투자…퓨리오사 8천억대 시리즈D 마감"
+}
+},
+{
+"company": "아모지",
+"round": null,
+"amountText": "2,000만 달러(264억원)",
+"date": "2026-10-31",
+"investors": [
+"한국수출입은행"
+],
+"origin": "NEWS",
+"src": {
+"quote": "암모니아 기반 발전기술 기업 아모지는 한국수출입은행으로부터 2,000만 달러(264억원)를 직접 투자받는다.",
+"url": "https://startuprecipe.co.kr/archives/5839772",
+"outlet": "스타트업레시피",
+"date": "2026-10-31",
+"title": "[이번주투자] 엔터·드론·소재 잇따른 투자…퓨리오사 8천억대 시리즈D 마감"
+}
+},
+{
+"company": "프리뉴",
+"round": "D_PLUS",
+"amountText": "166억원",
+"date": "2026-10-31",
+"investors": [
+"IBK기업은행"
+],
+"origin": "NEWS",
+"src": {
+"quote": "드론 설계·제조기업 프리뉴는 IBK기업은행 주도로 166억원 규모 시리즈D 투자를 마무리했다.",
+"url": "https://startuprecipe.co.kr/archives/5839772",
+"outlet": "스타트업레시피",
+"date": "2026-10-31",
+"title": "[이번주투자] 엔터·드론·소재 잇따른 투자…퓨리오사 8천억대 시리즈D 마감"
+}
+},
+{
+"company": "소노케어랩",
+"round": "SEED",
+"amountText": null,
+"date": "2026-10-29",
+"investors": [
+"블루포인트파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "초음파 기반 뇌질환 의료기기 스타트업 소노케어랩(대표 박진형)이 딥테크 액셀러레이터 블루포인트파트너스로부터 시드투자를 유치했다.",
+"url": "https://www.venturesquare.net/1124160/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-29",
+"title": "소노케어랩, 블루포인트서 시드투자 유치…초음파로 뇌 노폐물 배출 조절하는 의료기기 개발"
+}
+},
+{
+"company": "웨이브피아",
+"round": null,
+"amountText": "약 107억원",
+"date": "2026-10-28",
+"investors": [
+"메이슨캐피탈",
+"창인기술투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "메이슨캐피탈이 창인기술투자와 공동운용 프로젝트 펀드를 결성해 웨이브피아에 약 107억원을 투자했다.",
+"url": "https://dealsite.co.kr/articles/171567",
+"outlet": "딜사이트",
+"date": "2026-10-28",
+"title": "메이슨캐피탈, 반도체기업 ‘웨이브피아’에 107억 투자 - 딜사이트"
+}
+},
+{
+"company": "네이션에이",
+"round": "A",
+"amountText": "85억원",
+"date": "2026-10-22",
+"investors": [
+"하나증권",
+"KDB산업은행",
+"현대투자파트너스",
+"일신창업투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "KDB산업은행과 현대투자파트너스, 일신창업투자 등은 신규 투자자로 합류했다.",
+"url": "https://www.venturesquare.net/1121809/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-22",
+"title": "네이션에이, 85억원 시리즈A 투자 유치…AI 영상 제작 플랫폼 통합·글로벌 확장 추진"
+}
+},
+{
+"company": "트레이스위브",
+"round": "SEED",
+"amountText": "30억원",
+"date": "2026-10-21",
+"investors": [
+"네이버 D2SF",
+"미래에셋캐피탈"
+],
+"origin": "NEWS",
+"src": {
+"quote": "네이버 D2SF는 온디바이스 AI 스타트업 트레이스위브(TraceWeave, 대표 박재영)에 신규 투자했다고 21일 밝혔다.",
+"url": "https://www.venturesquare.net/1121716/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-21",
+"title": "네이버 D2SF, 온디바이스 AI 스타트업 트레이스위브에 투자…시드 라운드 30억원 유치"
+}
+},
+{
+"company": "더휴식",
+"round": "PRE_IPO",
+"amountText": "650억원",
+"date": "2026-10-20",
+"investors": [
+"TS인베스트먼트",
+"VIP자산운용"
+],
+"origin": "NEWS",
+"src": {
+"quote": "더휴식(The Hyoosik, 공동대표 신현욱·김준하)은 TS인베스트먼트와 VIP자산운용으로부터 650억원 규모의 프리IPO(Pre-IPO) 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1121295/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-20",
+"title": "더휴식, 650억원 프리IPO 투자 유치…3·4성급 호텔 시장 확대"
+}
+},
+{
+"company": "데브디",
+"round": null,
+"amountText": null,
+"date": "2026-10-19",
+"investors": [
+"엠와이소셜컴퍼니",
+"MYSC"
+],
+"origin": "NEWS",
+"src": {
+"quote": "핀테크·프롭테크 스타트업 데브디(대표 김기태)는 임팩트 투자사 엠와이소셜컴퍼니(MYSC)로부터 후속 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1121168/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-19",
+"title": "데브디, MYSC 후속 투자 유치…월세 카드결제 ‘집업페이’ 상업용 임대료 시장 확대"
+}
+},
+{
+"company": "휴로틱스",
+"round": "A",
+"amountText": "250억원",
+"date": "2026-10-15",
+"investors": [
+"에이티넘인베스트먼트",
+"스톤브릿지벤처스",
+"중소기업은행",
+"아주IB투자",
+"원익투자파트너스",
+"미래에셋벤처투자",
+"대웅",
+"네이버",
+"롯데"
+],
+"origin": "NEWS",
+"src": {
+"quote": "기존 투자사인 스톤브릿지벤처스, 중소기업은행, 아주IB투자, 원익투자파트너스 등이 후속 투자에 참여했다.",
+"url": "https://www.venturesquare.net/1120296/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-15",
+"title": "휴로틱스, 250억원 시리즈A 투자 유치…대웅·네이버·롯데 합류로 웨어러블 로봇 사업 확대"
+}
+},
+{
+"company": "오큐티",
+"round": "PRE_A",
+"amountText": "140억원",
+"date": "2026-10-15",
+"investors": [
+"DSC인베스트먼트",
+"카카오벤처스",
+"블루포인트파트너스",
+"뮤렉스파트너스",
+"스톤브릿지벤처스",
+"슈미트",
+"제트벤처캐피탈(ZVC)",
+"글로벌 이노베이션 랩스(GIL)"
+],
+"origin": "NEWS",
+"src": {
+"quote": "기존 투자자인 카카오벤처스와 블루포인트파트너스가 후속 투자에 참여했으며, 뮤렉스파트너스와 스톤브릿지벤처스, 슈미트, 제트벤처캐피탈(ZVC), 글로벌 이노베이션 랩스(GIL)가 신규 투자자로 합류했다.",
+"url": "https://www.venturesquare.net/1119995/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-15",
+"title": "오큐티, 140억원 프리 시리즈A 투자 유치…오류내성 양자컴퓨터 상용화 속도"
+}
+},
+{
+"company": "플로트바이오",
+"round": null,
+"amountText": "약 2억원",
+"date": "2026-10-15",
+"investors": [
+"엠와이소셜컴퍼니",
+"MYSC"
+],
+"origin": "NEWS",
+"src": {
+"quote": "바이오 진단 스타트업 플로트바이오는 엠와이소셜컴퍼니(MYSC)로부터 약 2억원 규모의 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1120234/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-15",
+"title": "플로트바이오, MYSC서 2억원 투자 유치…소변으로 방광암 선별하는 진단키트 개발"
+}
+},
+{
+"company": "믹스룸",
+"round": "SEED",
+"amountText": null,
+"date": "2026-10-15",
+"investors": [
+"엠와이소셜컴퍼니",
+"MYSC"
+],
+"origin": "NEWS",
+"src": {
+"quote": "뮤직테크 스타트업 믹스룸(대표 손한솔)은 엠와이소셜컴퍼니(MYSC)로부터 시드 투자를 유치했다고 15일 밝혔다.",
+"url": "https://www.venturesquare.net/1120130/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-15",
+"title": "믹스룸, MYSC 시드 투자 유치…AI·클라우드 기반 음악 제작 플랫폼 개발한다"
+}
+},
+{
+"company": "모티프드라이브",
+"round": null,
+"amountText": "65억원",
+"date": "2026-10-14",
+"investors": [
+"MYSC",
+"토니인베스트먼트",
+"케이런벤처스",
+"BSK인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 MYSC와 토니인베스트먼트, 케이런벤처스, BSK인베스트먼트 등이 참여했다.",
+"url": "https://www.venturesquare.net/1119889/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-14",
+"title": "모티프드라이브, MYSC 등서 65억원 투자 유치…추론형 AI 결합한 자율주행 기술 개발"
+}
+},
+{
+"company": "알엑스",
+"round": null,
+"amountText": "100억원",
+"date": "2026-10-14",
+"investors": [
+"KDB산업은행",
+"스마일게이트인베스트먼트",
+"키움인베스트먼트",
+"컴퍼니케이파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "KDB산업은행과 스마일게이트인베스트먼트, 키움인베스트먼트가 신규 투자자로 참여했으며 기존 투자사인 컴퍼니케이파트너스도 추가 투자를 집행했다.",
+"url": "https://www.venturesquare.net/1119736/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-14",
+"title": "알엑스, 산업은행 등서 100억원 투자 유치…산업용 열공급 SMR ‘RX-50’ 개발 속도"
+}
+},
+{
+"company": "디멧",
+"round": null,
+"amountText": null,
+"date": "2026-10-13",
+"investors": [
+"경기창조경제혁신센터"
+],
+"origin": "NEWS",
+"src": {
+"quote": "경기창조경제혁신센터는 ‘창업-BuS’ 프로그램을 통해 디멧을 발굴하고 투자했다.",
+"url": "https://www.venturesquare.net/1119486/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-13",
+"title": "디멧, 창문에서 전기 만드는 반투명 태양전지 개발…경기창조경제혁신센터 투자 유치"
+}
+},
+{
+"company": "세진사",
+"round": "BRIDGE",
+"amountText": null,
+"date": "2026-10-12",
+"investors": [
+"서울대학교기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "차량관리 애플리케이션 ‘세진사(세차에 진심인 사람들)’를 운영하는 세진사(대표 윤용빈)는 서울대학교기술지주로부터 브릿지 투자를 유치하고 중소벤처기업부의 민간투자주도형 기술창업지원 프로그램인 팁스(TIPS)에 최종 선정됐다고 12일 밝혔다.",
+"url": "https://www.venturesquare.net/1119089/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-12",
+"title": "세진사, 서울대기술지주 투자 유치·팁스 선정…세차 데이터로 AI 차량관리 개발"
+}
+},
+{
+"company": "몬스터라이엇",
+"round": "A",
+"amountText": "약 7억원",
+"date": "2026-10-12",
+"investors": [
+"유니온투자파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "웹툰 IP 스튜디오 몬스터라이엇(대표 고진호)은 유니온투자파트너스로부터 약 7억원 규모의 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1118974/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-12",
+"title": "몬스터라이엇, 유니온투자파트너스서 7억원 유치…액션판타지 웹툰 IP 100개 확보 도전"
+}
+},
+{
+"company": "CCK솔루션",
+"round": null,
+"amountText": null,
+"date": "2026-10-08",
+"investors": [
+"리벨리온"
+],
+"origin": "NEWS",
+"src": {
+"quote": "엔터프라이즈 AI 전환(AX) 기업 CCK솔루션(대표 조현수)은 AI 반도체 기업 리벨리온으로부터 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1118559/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-08",
+"title": "CCK솔루션, 리벨리온 투자 유치…국산 NPU에 회계·문서 AI 결합해 공공·금융 공략"
+}
+},
+{
+"company": "관악연구소",
+"round": null,
+"amountText": "3억원",
+"date": "2026-10-02",
+"investors": [
+"서울대학교기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "금융 의사결정 AI 기업 관악연구소(대표 승현찬)는 서울대학교기술지주로부터 3억원 규모의 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1117536/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-02",
+"title": "관악연구소, 금융권 ‘누구부터 관리할지’ AI가 제안한다…서울대기술지주 3억원 투자"
+}
+},
+{
+"company": "디지트론",
+"round": "PRE_IPO",
+"amountText": "100억원",
+"date": "2026-10-01",
+"investors": [
+"SBI인베스트먼트",
+"IBK벤처투자",
+"뉴메인캐피탈",
+"코너스톤투자파트너스",
+"베스티안파트너스",
+"에이치엔벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 SBI인베스트먼트, IBK벤처투자, 뉴메인캐피탈, 코너스톤투자파트너스, 베스티안파트너스, 에이치엔벤처스 등 6개 기관투자자가 참여했다.",
+"url": "https://www.venturesquare.net/1117159/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-01",
+"title": "디지트론, 방산 수주잔고 1000억원 쌓았다…100억원 Pre-IPO 유치"
+}
+},
+{
+"company": "신선고",
+"round": "PRE_A",
+"amountText": null,
+"date": "2026-10-01",
+"investors": [
+"엠와이소셜컴퍼니",
+"MYSC"
+],
+"origin": "NEWS",
+"src": {
+"quote": "맞춤형 냉각 인프라 스타트업 신선고(대표 이성훈)는 임팩트 투자사 엠와이소셜컴퍼니(MYSC) 등으로부터 Pre-A 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1117480/",
+"outlet": "벤처스퀘어",
+"date": "2026-10-01",
+"title": "신선고, 필요한 곳만 골라 냉각한다…MYSC서 Pre-A 투자 유치"
+}
+},
+{
+"company": "킵코퍼레이션",
+"round": null,
+"amountText": null,
+"date": "2026-09-30",
+"investors": [
+"부산창조경제혁신센터"
+],
+"origin": "NEWS",
+"src": {
+"quote": "킵코퍼레이션은 이번 사업 운영사인 부산창조경제혁신센터로부터 투자를 유치했으며 이를 기반으로 LIPS II에 선정됐다.",
+"url": "https://www.venturesquare.net/1116891/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-30",
+"title": "킵코퍼레이션, 의료관광 플랫폼 ‘이뿌다’ 키운다…LIPS II 시드립스 선정"
+}
+},
+{
+"company": "바이스트라타",
+"round": null,
+"amountText": null,
+"date": "2026-09-28",
+"investors": [
+"서울대학교기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "서울대학교기술지주는 로봇과 자율주행 등 실시간 AI 구동을 위한 크로스플랫폼 소프트웨어를 개발하는 바이스트라타(공동대표 김형규·박한길)에 신규 투자했다.",
+"url": "https://www.venturesquare.net/1116329/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-28",
+"title": "서울대기술지주, 엔비디아 밖에서도 로봇 AI 돌린다…바이스트라타 투자"
+}
+},
+{
+"company": "마케마케",
+"round": "PRE_A",
+"amountText": "30억원",
+"date": "2026-09-23",
+"investors": [
+"시그나이트",
+"아모레퍼시픽",
+"이그나이트XL",
+"블루포인트파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 시그나이트와 아모레퍼시픽, 이그나이트XL이 신규 투자자로 참여했다.",
+"url": "https://www.venturesquare.net/1115942/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-23",
+"title": "마케마케, 남미에 ‘수질 대응 뷰티’ 5만개 수출…30억원 프리A 유치"
+}
+},
+{
+"company": "케이바이오게이트웨이",
+"round": "SEED",
+"amountText": "12억원",
+"date": "2026-09-22",
+"investors": [
+"기술보증기금",
+"블루포인트파트너스",
+"와이앤아처"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드는 기술보증기금이 리드했으며 블루포인트파트너스와 와이앤아처 등이 참여했다.",
+"url": "https://www.venturesquare.net/1115810/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-22",
+"title": "케이바이오게이트웨이, 다이어트 유산균으로 12억원 시드 유치…글로벌 임상·인허가 추진"
+}
+},
+{
+"company": "빌드코퍼레이션",
+"round": null,
+"amountText": null,
+"date": "2026-09-22",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "스타트업 투자 및 액셀러레이터 기업 씨엔티테크(대표 전화성)는 종합건설기계 거래 플랫폼 ‘빌더(VUILDER)’를 운영하는 빌드코퍼레이션(대표 이준호)에 투자했다.",
+"url": "https://www.venturesquare.net/1115857/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-22",
+"title": "씨엔티테크, 건설기계 정산 90일→14일로 줄인 빌드코퍼레이션에 투자"
+}
+},
+{
+"company": "인핸스",
+"round": "C",
+"amountText": "512억원",
+"date": "2026-09-17",
+"investors": [
+"IMM인베스트먼트",
+"스틱벤처스",
+"L&S벤처캐피탈",
+"AOA캐피탈파트너스",
+"KT인베스트먼트",
+"현대기술투자",
+"포스코기술투자",
+"LG CNS",
+"롯데벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "IMM인베스트먼트와 스틱벤처스가 신규 주주로 합류했으며 L&S벤처캐피탈, AOA캐피탈파트너스, KT인베스트먼트, 현대기술투자 등 기존 투자자들도 후속 투자에 참여했다.",
+"url": "https://www.venturesquare.net/1114540/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-17",
+"title": "인핸스, 512억원 시리즈C 유치…고객사였던 LG·포스코·롯데 계열사 주주로"
+}
+},
+{
+"company": "센디",
+"round": "BRIDGE",
+"amountText": "30억 원",
+"date": "2026-09-16",
+"investors": [
+"현대투자파트너스",
+"콜즈다이나믹스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "센디는 현대투자파트너스와 콜즈다이나믹스로부터 30억 원 규모의 시리즈B 브릿지 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1114042/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-16",
+"title": "화주·차주 매칭 넘어 운송관리 SaaS로…센디, 30억 브릿지 투자 유치"
+}
+},
+{
+"company": "코로로직",
+"round": "SEED",
+"amountText": null,
+"date": "2026-09-15",
+"investors": [
+"카카오벤처스",
+"서울대기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "코로로직은 카카오벤처스와 서울대기술지주로부터 시드 투자를 받았다.",
+"url": "https://www.venturesquare.net/1113760/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-15",
+"title": "X선 촬영량과 영상 품질의 딜레마…코로로직, 심혈관 AI로 시드 투자"
+}
+},
+{
+"company": "골든브레인케어",
+"round": "SEED",
+"amountText": null,
+"date": "2026-09-15",
+"investors": [
+"시리즈벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "시리즈벤처스가 AI 기반 언어재활 플랫폼 ‘브레인프렌즈’를 개발하는 골든브레인케어에 시드 투자했다.",
+"url": "https://www.venturesquare.net/1113804/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-15",
+"title": "치료실 밖 언어재활 잇는다…시리즈벤처스, 골든브레인케어에 시드 투자"
+}
+},
+{
+"company": "담가라",
+"round": null,
+"amountText": null,
+"date": "2026-09-14",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "투자 전문 액셀러레이터 씨엔티테크는 AI 멀티모델 기반 영상 제작 플랫폼 ‘스토리싱크 프로(STORYSYNC Pro)’ 개발사 담가라에 고유계정으로 투자했다.",
+"url": "https://www.venturesquare.net/1113456/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-14",
+"title": "시나리오부터 편집까지 한 흐름으로…씨엔티테크, AI 영상 스타트업 담가라 투자"
+}
+},
+{
+"company": "리아드코퍼레이션",
+"round": "BRIDGE",
+"amountText": null,
+"date": "2026-09-11",
+"investors": [
+"사제파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "글로벌 여행 AI 솔루션 기업 리아드코퍼레이션은 미국 실리콘밸리 기반 벤처캐피털 사제파트너스(Sazze Partners)로부터 시드 브릿지 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1112557/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-11",
+"title": "예약 조회·변경·취소까지 AI가 처리…리아드코퍼레이션, 사제파트너스 투자 유치"
+}
+},
+{
+"company": "위드닥터스",
+"round": "SEED",
+"amountText": null,
+"date": "2026-09-08",
+"investors": [
+"시리즈벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "위드닥터스가 시리즈벤처스로부터 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1111833/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-08",
+"title": "성장관리 데이터를 AI로…시리즈벤처스, 위드닥터스에 시드 투자"
+}
+},
+{
+"company": "에이버튼",
+"round": null,
+"amountText": null,
+"date": "2026-09-04",
+"investors": [
+"크릿벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "벤처캐피탈 크릿벤처스는 게임 개발사 에이버튼에 후속 투자했다.",
+"url": "https://www.venturesquare.net/1110962/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-04",
+"title": "양대 앱마켓 정상 오른 ‘제우스’…에이버튼, 크릿벤처스 후속 투자 유치"
+}
+},
+{
+"company": "뉴헤리티지",
+"round": null,
+"amountText": null,
+"date": "2026-09-04",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "씨엔티테크가 브랜드·수출·소재 기술을 함께 추진하는 뉴헤리티지에 투자했다.",
+"url": "https://www.venturesquare.net/1110918/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-04",
+"title": "반찬 김을 스낵·웰니스·친환경 소재로…씨엔티테크, 뉴헤리티지 투자"
+}
+},
+{
+"company": "인텔리시아",
+"round": "PRE_A",
+"amountText": "34억원",
+"date": "2026-09-02",
+"investors": [
+"카카오벤처스",
+"뮤렉스파트너스",
+"캡스톤파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자는 카카오벤처스가 주도하고 뮤렉스파트너스와 캡스톤파트너스가 공동으로 참여했다.",
+"url": "https://www.venturesquare.net/1110380/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-02",
+"title": "수개월 걸리던 소비자조사를 몇 시간으로…인텔리시아, 34억원 프리A 유치"
+}
+},
+{
+"company": "벗뷰리풀",
+"round": "PRE_A",
+"amountText": null,
+"date": "2026-09-01",
+"investors": [
+"라구나인베스트먼트",
+"크릿벤처스",
+"키움인베스트먼트",
+"제트벤처캐피탈(ZVC)",
+"그란데클립 김봉진 의장"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자는 라구나인베스트먼트가 주도했으며 크릿벤처스, 키움인베스트먼트, 제트벤처캐피탈(ZVC), 그란데클립 김봉진 의장 등이 참여했다.",
+"url": "https://www.venturesquare.net/1109923/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-01",
+"title": "‘미투데이·밴드’ 만든 박수만, AI 소셜로 다시 도전…벗뷰리풀 프리A 유치"
+}
+},
+{
+"company": "튜링",
+"round": "B",
+"amountText": "70억원",
+"date": "2026-09-01",
+"investors": [
+"산업은행",
+"킹고투자파트너스",
+"컴퍼니케이파트너스",
+"코오롱인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 산업은행과 킹고투자파트너스, 컴퍼니케이파트너스가 신규 투자사로 참여했다.",
+"url": "https://www.venturesquare.net/1109893/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-01",
+"title": "이공계 넘어 ‘모든 대학생의 AI’로…튜링, 70억원 시리즈B 유치"
+}
+},
+{
+"company": "킴테크닉스",
+"round": null,
+"amountText": null,
+"date": "2026-09-01",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "씨엔티테크는 유·무기 하이브리드 나노복합소재 기반 첨단 기능성 소재 기업 킴테크닉스에 투자를 집행했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1109930/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-01",
+"title": "원하는 굴절률·유전율·열전도 ‘설계’한다…킴테크닉스, 씨엔티테크 투자 유치"
+}
+},
+{
+"company": "스페이스랩",
+"round": "SEED",
+"amountText": null,
+"date": "2026-09-01",
+"investors": [
+"블루포인트파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "우주 추진 솔루션 기업 스페이스랩이 딥테크 액셀러레이터 블루포인트파트너스로부터 시드 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1110174/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-01",
+"title": "위성도 ‘5년 내 폐기’ 시대…스페이스랩, 저독성 추력기로 시드 투자 유치"
+}
+},
+{
+"company": "메가존클라우드",
+"round": "PRE_IPO",
+"amountText": null,
+"date": "2026-09-01",
+"investors": [
+"네오위즈파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "메가존클라우드가 기업공개(IPO)를 앞두고 네오위즈그룹의 투자 전문 자회사 네오위즈파트너스로부터 프리IPO 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1109977/",
+"outlet": "벤처스퀘어",
+"date": "2026-09-01",
+"title": "상장 앞둔 메가존클라우드, 네오위즈파트너스서 프리IPO 투자 유치"
+}
+},
+{
+"company": "한국디지털플랫폼",
+"round": null,
+"amountText": null,
+"date": "2026-08-28",
+"investors": [
+"크릿벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "벤처캐피탈 크릿벤처스는 오리지널 TCG ‘스태커배틀(Stacker Battle)’을 개발한 한국디지털플랫폼에 투자했다.",
+"url": "https://www.venturesquare.net/1109260/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-28",
+"title": "유명 IP 없이 공인 매장 27곳…크릿벤처스, ‘스태커배틀’ 개발사 투자"
+}
+},
+{
+"company": "라이너",
+"round": "C",
+"amountText": "500억원",
+"date": "2026-08-25",
+"investors": [
+"LB인베스트먼트",
+"에이티넘인베스트먼트",
+"CJ인베스트먼트",
+"KDB산업은행",
+"헬리오스프라이빗에쿼티",
+"KB증권",
+"대신증권",
+"스틱벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "기존 주주인 에이티넘인베스트먼트와 CJ인베스트먼트가 후속 투자에 참여했으며 KDB산업은행, 헬리오스프라이빗에쿼티, KB증권, 대신증권, 스틱벤처스가 새로운 투자자로 합류했다.",
+"url": "https://www.venturesquare.net/1108479/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-25",
+"title": "1,400만 이용자에서 사우디 AX까지…라이너, 500억원 시리즈C 유치"
+}
+},
+{
+"company": "머신플로우",
+"round": "SEED",
+"amountText": null,
+"date": "2026-08-25",
+"investors": [
+"LG전자",
+"블루포인트파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 코딩 스타트업 머신플로우는 LG전자와 딥테크 액셀러레이터 블루포인트파트너스로부터 시드 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1108310/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-25",
+"title": "코드를 만드는 AI에서 개발을 설계하는 AI로…머신플로우, 시드 투자 유치"
+}
+},
+{
+"company": "필리데이",
+"round": null,
+"amountText": null,
+"date": "2026-08-25",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "액셀러레이터 씨엔티테크는 2026년 스포츠 액셀러레이팅 프로그램을 통해 발굴한 안티에이징·디지털 헬스케어 기업 필리데이에 투자했고, 투자 규모는 공개하지 않았다.",
+"url": "https://www.venturesquare.net/1108346/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-25",
+"title": "의사가 설계하고 AI로 개인화하는 안티에이징 통합 솔루션…씨엔티테크, ‘필리데이’ 투자"
+}
+},
+{
+"company": "브링크",
+"round": null,
+"amountText": null,
+"date": "2026-08-25",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "액셀러레이터 씨엔티테크는 2026년 스포츠 액셀러레이팅 프로그램을 통해 발굴한 AI 기반 개인 맞춤형 웰니스 영양음료 플랫폼 기업 브링크에 투자했다.",
+"url": "https://www.venturesquare.net/1108385/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-25",
+"title": "운동 목표에 맞춰 0.1㎖씩 제조…씨엔티테크, AI 음료 플랫폼 브링크 투자"
+}
+},
+{
+"company": "아토머",
+"round": "SEED",
+"amountText": null,
+"date": "2026-08-24",
+"investors": [
+"LG전자",
+"블루포인트파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "기능성 소재 스타트업 아토머가 LG전자와 딥테크 액셀러레이터 블루포인트파트너스로부터 시드투자를 유치했다고 24일 발표했다.",
+"url": "https://www.venturesquare.net/1107892/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-24",
+"title": "설비 대신 설계에 집중…‘소재 팹리스’ 아토머, LG전자·블루포인트 투자 유치"
+}
+},
+{
+"company": "프리키친랩",
+"round": "SEED",
+"amountText": null,
+"date": "2026-08-20",
+"investors": [
+"LG전자",
+"블루포인트파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "F&B 자동화·로보틱스 솔루션 스타트업 프리키친랩은 LG전자와 딥테크 액셀러레이터 블루포인트파트너스로부터 시드투자를 유치했다고 20일 발표했다.",
+"url": "https://www.venturesquare.net/1107463/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-20",
+"title": "볶음기·세척기·면삶기 한 화면에서…프리키친랩, LG전자·블루포인트 시드투자"
+}
+},
+{
+"company": "인트",
+"round": null,
+"amountText": null,
+"date": "2026-08-20",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "투자 전문 액셀러레이터 씨엔티테크는 AI 평가·운영 솔루션을 개발하는 인트에 투자했다.",
+"url": "https://www.venturesquare.net/1107310/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-20",
+"title": "업무가 바뀌면 AI도 흔들린다…씨엔티테크, 평가·복구 자동화 ‘인트’ 투자"
+}
+},
+{
+"company": "리브라헬스",
+"round": "SEED",
+"amountText": null,
+"date": "2026-08-20",
+"investors": [
+"더벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "더벤처스가 여성 운동선수의 월경주기를 고려한 영양제 브랜드 리브라헬스에 시드 투자했다.",
+"url": "https://www.venturesquare.net/1107531/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-20",
+"title": "월경주기 맞춘 여성 선수 영양제…더벤처스, 리브라헬스 시드 투자"
+}
+},
+{
+"company": "엑스텐스튜디오",
+"round": null,
+"amountText": null,
+"date": "2026-08-19",
+"investors": [
+"크릿벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "크릿벤처스가 글로벌 웹툰 제작·유통사 엑스텐스튜디오에 투자했다.",
+"url": "https://www.venturesquare.net/1106847/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-19",
+"title": "1억2000만회 웹툰 작가가 세운 IP 스튜디오…크릿벤처스, 엑스텐스튜디오 투자"
+}
+},
+{
+"company": "딥파인",
+"round": "B",
+"amountText": "100억원",
+"date": "2026-08-18",
+"investors": [
+"효성벤처스",
+"포스코기술투자",
+"LIG D&A-IBKC"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 효성벤처스와 포스코기술투자, LIG D&A-IBKC 등이 참여했다.",
+"url": "https://www.venturesquare.net/1106541/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-18",
+"title": "딥파인, 100억원 시리즈B 유치…현장별 AI 구축을 반복 매출 플랫폼으로 전환한다"
+}
+},
+{
+"company": "솔라스틱",
+"round": "PRE_A",
+"amountText": null,
+"date": "2026-08-18",
+"investors": [
+"스톤브릿지벤처스",
+"IBK기업은행"
+],
+"origin": "NEWS",
+"src": {
+"quote": "경량 태양광 기업 솔라스틱은 스톤브릿지벤처스와 IBK기업은행으로부터 Pre-A 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1106761/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-18",
+"title": "노후 공장 지붕부터 차량 곡면까지…솔라스틱, Pre-A 투자 유치"
+}
+},
+{
+"company": "오블리뷰",
+"round": "SEED",
+"amountText": null,
+"date": "2026-08-18",
+"investors": [
+"더벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "글로벌 초기 투자 전문 벤처캐피털 더벤처스는 기능성 애슬레저 웨어 브랜드 몰든(MALDEN)을 운영하는 오블리뷰에 시드 투자를 집행했다.",
+"url": "https://www.venturesquare.net/1106544/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-18",
+"title": "소재부터 직접 개발한 몰든, 누적 매출 90억원…더벤처스 ‘오블리뷰’에 시드 투자"
+}
+},
+{
+"company": "그래파이",
+"round": "A",
+"amountText": "170억원",
+"date": "2026-08-13",
+"investors": [
+"케이투인베스트먼트파트너스",
+"에이벤처스",
+"지유투자",
+"쿼드벤처스",
+"키움인베스트먼트",
+"위벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "에이벤처스와 지유투자가 신규 투자자로 합류했으며 2024년 9월 프리 시리즈A에 참여한 쿼드벤처스, 키움인베스트먼트, 위벤처스도 후속 투자했다.",
+"url": "https://www.venturesquare.net/1105642/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-13",
+"title": "그래프·벡터·관계형 DB 한 엔진에…그래파이, 170억원 시리즈A"
+}
+},
+{
+"company": "어썸레이",
+"round": null,
+"amountText": "75억원",
+"date": "2026-08-12",
+"investors": [
+"S&S인베스트먼트",
+"원익투자파트너스·한화투자증권 공동운용 펀드",
+"리인베스트먼트",
+"L&S벤처캐피탈",
+"케이넷투자파트너스",
+"유니온투자파트너스",
+"어센도벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 S&S인베스트먼트와 원익투자파트너스·한화투자증권 공동운용 펀드, 리인베스트먼트, L&S벤처캐피탈, 케이넷투자파트너스, 유니온투자파트너스, 어센도벤처스 등이 참여했다.",
+"url": "https://www.venturesquare.net/1105532/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-12",
+"title": "빛은 통과시키고 먼지는 막는다…어썸레이, CNT 펠리클로 75억원 유치"
+}
+},
+{
+"company": "벙커키즈",
+"round": null,
+"amountText": "150억원",
+"date": "2026-08-11",
+"investors": [
+"코오롱인베스트먼트",
+"카카오벤처스",
+"미래에셋캐피탈",
+"위벤처스",
+"BSK인베스트먼트",
+"뮤렉스인베스트먼트",
+"크릿벤처스",
+"삼천리인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 코오롱인베스트먼트와 카카오벤처스, 미래에셋캐피탈, 위벤처스, BSK인베스트먼트, 뮤렉스인베스트먼트, 크릿벤처스, 삼천리인베스트먼트가 참여했다.",
+"url": "https://www.venturesquare.net/1105230/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-11",
+"title": "AI 캐릭터 유료 이용자 하루 217분 체류…벙커키즈, 150억원 투자 유치"
+}
+},
+{
+"company": "잇뉴",
+"round": "SEED",
+"amountText": "1억원",
+"date": "2026-08-11",
+"investors": [
+"제주특별자치도",
+"제주창조경제혁신센터"
+],
+"origin": "NEWS",
+"src": {
+"quote": "제주첨단과학기술단지 입주기업 잇뉴가 제주특별자치도와 제주창조경제혁신센터가 추진하는 시드머니 투자사업에 선정돼 1억원을 유치했다.",
+"url": "https://www.venturesquare.net/1105335/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-11",
+"title": "제주 당일배송 데이터로 수요·경로 예측…잇뉴, 시드투자 1억원 유치"
+}
+},
+{
+"company": "스틸컷",
+"round": null,
+"amountText": null,
+"date": "2026-08-11",
+"investors": [
+"매쉬업벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "투자를 주도한 박은우 매쉬업벤처스 부사장은 “주요국의 AI 규제가 시행되면서 콘텐츠 진위를 확인하려는 수요가 증가하고 있다”며 “딥페이크 방지 처리가 장기적으로 디지털 이미지의 기본 기능이 될 가능성과 이를 구현할 팀의 역량을 높게 평가했다”고 말했다.",
+"url": "https://www.venturesquare.net/1105380/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-11",
+"title": "사진에 보이지 않는 신호 심어 합성 차단…매쉬업벤처스, 스틸컷 투자"
+}
+},
+{
+"company": "블루엘리펀트",
+"round": "A",
+"amountText": "1,000억원",
+"date": "2026-08-08",
+"investors": [
+"어펄마캐피탈매니져스코리아",
+"IMM인베스트먼트",
+"한국투자증권"
+],
+"origin": "NEWS",
+"src": {
+"quote": "IMM인베스트먼트, 한국투자증권 등이 신규로 참여했으며 회사는 아시아에서 검증한 전장유전체 기반 암 정밀진단 솔루션을 미국 병원 시장으로 확장하는 데 자금을 투입한다.",
+"url": "https://startuprecipe.co.kr/archives/5828894",
+"outlet": "스타트업레시피",
+"date": "2026-08-08",
+"title": "[이번주투자] 컨슈머테크·바이오 강세…블루엘리펀트 1,000억 유치했다"
+}
+},
+{
+"company": "비바이노베이션",
+"round": "C",
+"amountText": "150억원",
+"date": "2026-08-08",
+"investors": [
+"아주IB투자",
+"LB인베스트먼트",
+"인바디"
+],
+"origin": "NEWS",
+"src": {
+"quote": "디지털 헬스케어 플랫폼 착한의사를 운영하는 비바이노베이션도 아주IB투자, LB인베스트먼트, 인바디 등으로부터 150억원 규모 시리즈C 투자를 마무리하며 IPO 추진 기반을 확보했다.",
+"url": "https://startuprecipe.co.kr/archives/5828894",
+"outlet": "스타트업레시피",
+"date": "2026-08-08",
+"title": "[이번주투자] 컨슈머테크·바이오 강세…블루엘리펀트 1,000억 유치했다"
+}
+},
+{
+"company": "퓨리오사AI",
+"round": "PRE_IPO",
+"amountText": "70억원",
+"date": "2026-08-08",
+"investors": [
+"NH투자증권"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 반도체 기업 퓨리오사AI는 3조원 기업 가치를 인정받으며 진행 중인 프리IPO에서 상장 공동주관사인 NH투자증권으로부터 70억원 투자를 유치했다.",
+"url": "https://startuprecipe.co.kr/archives/5828894",
+"outlet": "스타트업레시피",
+"date": "2026-08-08",
+"title": "[이번주투자] 컨슈머테크·바이오 강세…블루엘리펀트 1,000억 유치했다"
+}
+},
+{
+"company": "위글리컴퍼니",
+"round": "SEED",
+"amountText": null,
+"date": "2026-08-07",
+"investors": [
+"스트롱벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "위글리 운영사 위글리컴퍼니는 미국계 벤처캐피털 스트롱벤처스로부터 시드 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1104499/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-07",
+"title": "‘1분 파스타’로 승부수…위글리, 스트롱벤처스 시드 투자 유치"
+}
+},
+{
+"company": "6펜스",
+"round": "SEED",
+"amountText": "20억원",
+"date": "2026-08-06",
+"investors": [
+"카카오벤처스",
+"아모레퍼시픽",
+"K2인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "K-뷰티 스타트업 6펜스가 카카오벤처스와 아모레퍼시픽, K2인베스트먼트로부터 20억원 규모의 시드 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1103968/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-06",
+"title": "글로벌 공략 나선 K-뷰티 스타트업 6펜스, 카카오벤처스 등서 20억원 시드 투자 유치"
+}
+},
+{
+"company": "해송물산",
+"round": null,
+"amountText": null,
+"date": "2026-08-06",
+"investors": [
+"MYSC"
+],
+"origin": "NEWS",
+"src": {
+"quote": "글로벌 B2B 식품원료 기업 해송물산이 임팩트 투자사 MYSC로부터 투자 유치에 성공했다.",
+"url": "https://www.venturesquare.net/1104259/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-06",
+"title": "해조류로 만든 ‘인공김’ 승부수…해송물산, MYSC 투자 유치"
+}
+},
+{
+"company": "시그마인",
+"round": "SEED",
+"amountText": null,
+"date": "2026-08-05",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "씨엔티테크는 AI 기반 SNS 마케팅 솔루션 기업 시그마인과 데이터 기반 여성 헬스케어 기업 이사벨라에 시드 투자를 집행했다.",
+"url": "https://www.venturesquare.net/1103636/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-05",
+"title": "AI 마케팅·펨테크에 베팅…씨엔티테크, 시그마인·이사벨라 시드 투자"
+}
+},
+{
+"company": "이사벨라",
+"round": "SEED",
+"amountText": null,
+"date": "2026-08-05",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "씨엔티테크는 AI 기반 SNS 마케팅 솔루션 기업 시그마인과 데이터 기반 여성 헬스케어 기업 이사벨라에 시드 투자를 집행했다.",
+"url": "https://www.venturesquare.net/1103636/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-05",
+"title": "AI 마케팅·펨테크에 베팅…씨엔티테크, 시그마인·이사벨라 시드 투자"
+}
+},
+{
+"company": "레디로버스트머신",
+"round": "B",
+"amountText": "134억 원",
+"date": "2026-08-04",
+"investors": [
+"퀀텀벤처스코리아",
+"한국산업은행",
+"스트롱벤처스",
+"삼천리인베스트먼트",
+"유비쿼스인베스트먼트",
+"케이런벤처스",
+"SGC인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "한국산업은행(KDB)과 미국 스트롱벤처스가 후속 투자에 나섰고, 삼천리인베스트먼트, 유비쿼스인베스트먼트, 케이런벤처스, SGC인베스트먼트가 신규 주주로 합류했다.",
+"url": "https://www.venturesquare.net/1103491/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-04",
+"title": "유압 하이브리드 중장비 시장 본격 공략… 레디로버스트머신, 134억 투자 유치"
+}
+},
+{
+"company": "애딧앤아크",
+"round": "SEED",
+"amountText": null,
+"date": "2026-08-04",
+"investors": [
+"매쉬업벤처스",
+"카카오벤처스",
+"베이스벤처스",
+"비즈까페(BZCF)"
+],
+"origin": "NEWS",
+"src": {
+"quote": "애딧앤아크는 매쉬업벤처스, 카카오벤처스, 베이스벤처스, 비즈까페(BZCF)로부터 시드 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1103574/",
+"outlet": "벤처스퀘어",
+"date": "2026-08-04",
+"title": "토스 최연소 PO가 다시 창업했다…AI 광고 스타트업 ‘애딧앤아크’ 시드 투자 유치"
+}
+},
+{
+"company": "블루포인트파트너스",
+"round": null,
+"amountText": null,
+"date": "2026-08-04",
+"investors": [
+"에이벤처스",
+"하나증권"
+],
+"origin": "NEWS",
+"src": {
+"quote": "블루포인트파트너스에 따르면 에이벤처스와 하나증권이 각각 30억원씩 이번 투자에 참여했다.",
+"url": "https://www.mt.co.kr/future/2026/08/04/2026080418385427642",
+"outlet": "머니투데이",
+"date": "2026-08-04",
+"title": "블루포인트파트너스, 에이벤처스·하나증권에서 60억 추가 투자 유치 - 머니투데이"
+}
+},
+{
+"company": "플랜트너",
+"round": "PRE_A",
+"amountText": null,
+"date": "2026-07-31",
+"investors": [
+"쿨리지코너인베스트먼트",
+"임팩트스퀘어",
+"하나금융그룹-큐네스티",
+"유한킴벌리-MYSC",
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "프리시리즈A 라운드에는 쿨리지코너인베스트먼트가 리드 투자자로 참여했고, 임팩트스퀘어, 하나금융그룹-큐네스티, 유한킴벌리-MYSC 등이 함께 투자했다.",
+"url": "https://www.venturesquare.net/1102716/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-31",
+"title": "버려지던 해조류에서 친환경 소재로…씨엔티테크, 플랜트너 투자"
+}
+},
+{
+"company": "엠아이디",
+"round": "A",
+"amountText": "157억 원",
+"date": "2026-07-29",
+"investors": [
+"DSC인베스트먼트",
+"슈미트",
+"한국산업은행",
+"메디치인베스트먼트",
+"IBK캐피탈",
+"신용보증기금",
+"포스코기술투자",
+"파이오니어인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 기존 투자사인 DSC인베스트먼트와 슈미트를 비롯해 한국산업은행, 메디치인베스트먼트, IBK캐피탈, 신용보증기금, 포스코기술투자, 파이오니어인베스트먼트 등이 참여했다.",
+"url": "https://www.venturesquare.net/1102058/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-29",
+"title": "엠아이디, 157억 원 시리즈A 투자 유치…우주 반도체 패키징 양산 기반 구축"
+}
+},
+{
+"company": "사줘",
+"round": "A",
+"amountText": "152억 원",
+"date": "2026-07-25",
+"investors": [
+"일본우정캐피탈",
+"스즈요",
+"네이버 D2SF"
+],
+"origin": "NEWS",
+"src": {
+"quote": "일본우정캐피탈과 스즈요가 리드 투자자로, 네이버 D2SF가 전략 투자사로 참여했다.",
+"url": "https://startuprecipe.co.kr/archives/5827153",
+"outlet": "스타트업레시피",
+"date": "2026-07-25",
+"title": "[이번주투자] AI의 이름으로…테크타카 180억‧사줘 152억 투자 유치"
+}
+},
+{
+"company": "콥틱",
+"round": "PRE_IPO",
+"amountText": "100억 원",
+"date": "2026-07-25",
+"investors": [
+"세븐브릿지프라이빗에쿼티"
+],
+"origin": "NEWS",
+"src": {
+"quote": "맞춤형 아이웨어 브랜드 ‘브리즘’을 운영하는 콥틱은 세븐브릿지프라이빗에쿼티로부터 100억 원 프리IPO 투자를 유치해 누적 투자액이 290억 원에 달했다.",
+"url": "https://startuprecipe.co.kr/archives/5827153",
+"outlet": "스타트업레시피",
+"date": "2026-07-25",
+"title": "[이번주투자] AI의 이름으로…테크타카 180억‧사줘 152억 투자 유치"
+}
+},
+{
+"company": "넘즈에이아이",
+"round": "SEED",
+"amountText": "40억 원",
+"date": "2026-07-25",
+"investors": [
+"스톤브릿지벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "정형 데이터 파운데이션 모델을 개발하는 넘즈에이아이는 스톤브릿지벤처스 리드로 40억 원 시드 투자를 유치했고, 배달 라이더 전기이륜차 구독 플랫폼 사이클로이드는 5억 원, 이동상점 스타트업 로컬누리마켓은 3억 원, AI 농업로봇 노만과 K팝 교육 플랫폼 한림월드는 각각 2억 원 시드 투자를 확보했다.",
+"url": "https://startuprecipe.co.kr/archives/5827153",
+"outlet": "스타트업레시피",
+"date": "2026-07-25",
+"title": "[이번주투자] AI의 이름으로…테크타카 180억‧사줘 152억 투자 유치"
+}
+},
+{
+"company": "테크타카",
+"round": null,
+"amountText": "180억 원",
+"date": "2026-07-24",
+"investors": [
+"알토스벤처스",
+"네이버 D2SF",
+"제트벤처캐피탈"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 기존 투자사인 알토스벤처스와 네이버 D2SF가 후속 투자에 참여했으며, 일본 벤처캐피털 제트벤처캐피탈(ZVC)이 신규 투자자로 합류했다.",
+"url": "https://www.venturesquare.net/1100897/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-24",
+"title": "테크타카, 180억 원 투자 유치… AI 물류 플랫폼으로 글로벌 확장 속도"
+}
+},
+{
+"company": "그린다",
+"round": null,
+"amountText": "49억",
+"date": "2026-07-21",
+"investors": [
+"GS벤처스",
+"D3쥬빌리파트너스",
+"블루포인트파트너스",
+"AI엔젤클럽",
+"씨엔티테크",
+"롯데벤처스",
+"BNK벤처투자",
+"IBK기업은행",
+"KDB 넥스트원"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 기존 투자자인 GS벤처스, D3쥬빌리파트너스, 블루포인트파트너스, AI엔젤클럽, 씨엔티테크가 후속 투자에 참여했다.",
+"url": "https://www.venturesquare.net/1099850/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-21",
+"title": "튀김 부스러기가 항공유 된다… 그린다, 49억 투자로 SAF 원료 시장 키운다"
+}
+},
+{
+"company": "펄크럼테크놀로지스",
+"round": "BRIDGE",
+"amountText": null,
+"date": "2026-07-16",
+"investors": [
+"스마일게이트인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 기반 상세페이지 제작 서비스 ‘후커블’을 운영하는 펄크럼테크놀로지스가 스마일게이트인베스트먼트로부터 시드 브릿지 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1099019/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-16",
+"title": "상세페이지도 AI가 만든다… 후커블, 스마일게이트인베스트먼트 투자 유치"
+}
+},
+{
+"company": "뉴블에이아이",
+"round": "SEED",
+"amountText": "4억 원",
+"date": "2026-07-16",
+"investors": [
+"퓨처플레이"
+],
+"origin": "NEWS",
+"src": {
+"quote": "뇌 질환 진단 및 분석 솔루션을 개발하는 뉴블에이아이는 퓨처플레이가 리드한 4억 원 규모의 시드 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1099008/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-16",
+"title": "MRI 기다릴 필요 없나… 뉴블에이아이, 뇌 CT 진단 AI로 첫 투자 유치"
+}
+},
+{
+"company": "아르고스",
+"round": null,
+"amountText": "46억 원",
+"date": "2026-07-15",
+"investors": [
+"스톤브릿지",
+"본엔젤스",
+"Asia2G 캐피탈",
+"김기사랩"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드는 스톤브릿지와 본엔젤스가 공동 리드했으며 기존 투자사인 Asia2G 캐피탈과 김기사랩이 후속 투자에 참여했다.",
+"url": "https://www.venturesquare.net/1098904/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-15",
+"title": "사람 넘어 AI까지 검증한다… 아르고스, 46억 원 투자 유치"
+}
+},
+{
+"company": "스카이인텔리전스",
+"round": null,
+"amountText": null,
+"date": "2026-07-15",
+"investors": [
+"위업기술투자",
+"오라클 벤처투자",
+"오라클-벡터지역혁신벤처펀드"
+],
+"origin": "NEWS",
+"src": {
+"quote": "2026년 7월 13일, 디지털 트윈 및 산업용 합성데이터 인프라 기업 스카이인텔리전스(Sky Intelligence)가 위업기술투자가 운용하고 오라클 벤처투자가 공동 운용사(Co-GP)로 참여하는 '오라클-벡터지역혁신벤처펀드'로부터 추가 투자를 유치했다고 로봇신문이 보도했다.",
+"url": "https://www.youthassembly.kr/news/973297",
+"outlet": "유스연합",
+"date": "2026-07-15",
+"title": "스카이인텔리전스, 오라클-벡터지역혁신벤처펀드 투자 유치로 글로벌 피지컬 AI 시장 공략 본격화"
+}
+},
+{
+"company": "커넥셔너리",
+"round": "SEED",
+"amountText": null,
+"date": "2026-07-14",
+"investors": [
+"블루포인트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 의사결정 인프라 기업 커넥셔너리는 딥테크 액셀러레이터 블루포인트로부터 프리시드 투자를 유치했다고 14일 밝혔다.",
+"url": "https://www.venturesquare.net/1098543/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-14",
+"title": "AI 추론 전 ‘생각의 뼈대’ 만든다…커넥셔너리, 블루포인트서 프리시드 투자 유치"
+}
+},
+{
+"company": "홀리데이로보틱스",
+"round": "A",
+"amountText": "1,550억",
+"date": "2026-07-13",
+"investors": [
+"스톤브릿지벤처스",
+"에이티넘인베스트먼트",
+"인터베스트",
+"스프링캠프",
+"IMM인베스트먼트",
+"SL인베스트먼트",
+"KB인베스트먼트",
+"본엔젤스벤처파트너스",
+"프리미어파트너스",
+"얼머스인베스트먼트",
+"SJ투자파트너스",
+"다성벤처스",
+"에이티넘캐피탈파트너스",
+"Goodwater Capital"
+],
+"origin": "NEWS",
+"src": {
+"quote": "IMM인베스트먼트와 SL인베스트먼트, KB인베스트먼트, 본엔젤스벤처파트너스, 프리미어파트너스, 얼머스인베스트먼트, SJ투자파트너스, 다성벤처스, 에이티넘캐피탈파트너스, Goodwater Capital 등도 신규 투자자로 합류했다.",
+"url": "https://www.venturesquare.net/1098136/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-13",
+"title": "휴머노이드에 1,550억 몰렸다…홀리데이로보틱스, 국내 최대 시리즈A 투자 유치"
+}
+},
+{
+"company": "프라운",
+"round": "PRE_A",
+"amountText": null,
+"date": "2026-07-13",
+"investors": [
+"마크앤컴퍼니",
+"솔리드원파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 마크앤컴퍼니와 솔리드원파트너스가 참여했으며 투자 금액은 공개하지 않았다.",
+"url": "https://www.venturesquare.net/1098106/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-13",
+"title": "“트렌드보다 취향”…K-뷰티 스타트업 프라운, Pre-A 투자 유치"
+}
+},
+{
+"company": "베라모어",
+"round": "PRE_A",
+"amountText": null,
+"date": "2026-07-10",
+"investors": [
+"라쿠텐 캐피탈",
+"스트롱벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "베라모어는 라쿠텐 캐피탈이 리드하고 스트롱벤처스가 후속 투자자로 참여한 프리 시리즈A 투자 유치를 마무리했다.",
+"url": "https://www.venturesquare.net/1097897/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-10",
+"title": "일본 라쿠텐이 택한 첫 K-뷰티 브랜드…베라모어, 프리A 투자 유치"
+}
+},
+{
+"company": "다스온",
+"round": null,
+"amountText": null,
+"date": "2026-07-09",
+"investors": [
+"제주창조경제혁신센터",
+"엠와이소셜컴퍼니"
+],
+"origin": "NEWS",
+"src": {
+"quote": "제주창조경제혁신센터는 엠와이소셜컴퍼니(MYSC)와 공동 운용하는 ‘제주 초기스타트업 육성 펀드’를 통해 의료용 소재 기반 제조기업 다스온에 투자했다고 9일 전했다.",
+"url": "https://www.venturesquare.net/1097356/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-09",
+"title": "상처 치료에서 스킨케어까지…제주센터, 의료소재 스타트업 ‘다스온’ 투자"
+}
+},
+{
+"company": "스펙트라인텔",
+"round": "SEED",
+"amountText": null,
+"date": "2026-07-09",
+"investors": [
+"카카오벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "초소형 이미징 초분광기 개발 스타트업 스펙트라인텔은 카카오벤처스로부터 시드 투자를 유치했다고 9일 밝혔다.",
+"url": "https://www.venturesquare.net/1097434/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-09",
+"title": "‘보이지 않는 위험’까지 본다…스펙트라인텔, 카카오벤처스 투자 유치 성공"
+}
+},
+{
+"company": "네오아크로보틱스",
+"round": "SEED",
+"amountText": "5억원",
+"date": "2026-07-09",
+"investors": [
+"퓨처플레이"
+],
+"origin": "NEWS",
+"src": {
+"quote": "피지컬 AI 로봇 자동화 스타트업 네오아크로보틱스는 퓨처플레이로부터 5억원 규모의 시드 투자를 유치했다고 9일 밝혔다.",
+"url": "https://www.venturesquare.net/1097431/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-09",
+"title": "‘비정형 공정’ 자동화에 도전…네오아크로보틱스, 퓨처플레이 투자 유치"
+}
+},
+{
+"company": "킵코퍼레이션",
+"round": "SEED",
+"amountText": "10억",
+"date": "2026-07-06",
+"investors": [
+"Fantastic Wellness",
+"부산창조경제혁신센터",
+"액스벤처스",
+"언노티드"
+],
+"origin": "NEWS",
+"src": {
+"quote": "시드 라운드에는 홍콩 소재 투자사 Fantastic Wellness를 비롯해 부산창조경제혁신센터, 액스벤처스, AI 전문 투자사 언노티드 등이 신규 및 후속 투자자로 참여했다.",
+"url": "https://www.venturesquare.net/1095932/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-06",
+"title": "AI로 의료관광 바꾸는 ‘이뿌다’…킵코퍼레이션, 시드 투자 10억 확보"
+}
+},
+{
+"company": "스튜디오키코",
+"round": "PRE_A",
+"amountText": null,
+"date": "2026-07-06",
+"investors": [
+"스마일게이트인베스트먼트",
+"한국투자액셀러레이터",
+"스트롱벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 스마일게이트인베스트먼트와 한국투자액셀러레이터, 스트롱벤처스가 참여했다.",
+"url": "https://www.venturesquare.net/1096144/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-06",
+"title": "의사가 차트 대신 환자 본다…’니어닥’ 운영사 스튜디오키코, Pre-A 투자 유치"
+}
+},
+{
+"company": "이터나퓨전",
+"round": "SEED",
+"amountText": "23억",
+"date": "2026-07-06",
+"investors": [
+"컴퍼니케이",
+"블루포인트파트너스",
+"서울대기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 컴퍼니케이와 블루포인트파트너스, 서울대기술지주가 참여했다.",
+"url": "https://www.venturesquare.net/1096041/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-06",
+"title": "‘인공태양’ 상용화 도전…이터나퓨전, 시드 투자 23억 유치"
+}
+},
+{
+"company": "씨이엘랩",
+"round": null,
+"amountText": null,
+"date": "2026-07-06",
+"investors": [
+"크립톤"
+],
+"origin": "NEWS",
+"src": {
+"quote": "기후테크 기업 씨이엘랩은 액셀러레이터 크립톤의 지역창업생태계라이콘 펀드로부터 투자를 유치하고 대규모 분리막 생산 체계 구축에 착수했다.",
+"url": "https://www.venturesquare.net/1096226/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-06",
+"title": "탄소포집 분리막 키운다…씨이엘랩, 크립톤 투자 유치로 양산 체제 구축"
+}
+},
+{
+"company": "파스토로보틱스",
+"round": "PRE_IPO",
+"amountText": null,
+"date": "2026-07-03",
+"investors": [
+"아이온자산운용",
+"코너스톤투자파트너스",
+"NH헤지자산운용"
+],
+"origin": "NEWS",
+"src": {
+"quote": "파스토로보틱스는 지난 2일 아이온자산운용과 코너스톤투자파트너스, NH헤지자산운용이 공동으로 참여한 로봇 신기술조합으로부터 프리IPO 라운드 1차 투자를 유치했다고 3일 밝혔다.",
+"url": "https://www.ddaily.co.kr/page/view/2026070315324597348",
+"outlet": "디지털데일리",
+"date": "2026-07-03",
+"title": "파스토로보틱스, 프리IPO 1차 투자 유치&hellip;피지컬 AI 로보틱스 사업 속도"
+}
+},
+{
+"company": "카본식스",
+"round": "A",
+"amountText": "4천만 달러(약 600억원)",
+"date": "2026-07-02",
+"investors": [
+"DSC인베스트먼트",
+"LB인베스트먼트",
+"IMM인베스트먼트",
+"KDB산업은행",
+"SV인베스트먼트",
+"코텐시아",
+"ASQ",
+"풋힐벤처스",
+"스톰벤처스",
+"자이트가이스트캐피털",
+"엑스퀘어드",
+"CarbonBlack"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 IMM인베스트먼트와 KDB산업은행, SV인베스트먼트, 미국 VC인 코텐시아(Cortentia), ASQ(A Squared)가 신규 투자자로 참여했다.",
+"url": "https://www.venturesquare.net/1095243/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-02",
+"title": "‘연구실 AI’ 아닌 ‘현장 AI’ 통했다…카본식스, 600억 시리즈A 투자 유치"
+}
+},
+{
+"company": "로소타",
+"round": "SEED",
+"amountText": "15억원",
+"date": "2026-07-02",
+"investors": [
+"퓨처플레이",
+"슈미트",
+"ZDVC"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자는 퓨처플레이가 리드했으며 슈미트와 ZDVC가 공동 참여했다.",
+"url": "https://www.venturesquare.net/1095531/",
+"outlet": "벤처스퀘어",
+"date": "2026-07-02",
+"title": "수술 데이터 모으는 AI 로봇 스타트업 ‘로소타’, 15억원 시드 투자 유치"
+}
+},
+{
+"company": "에스엘엠",
+"round": "A",
+"amountText": "60억원",
+"date": "2026-07-02",
+"investors": [
+"지앤텍벤처투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "지앤텍벤처투자가 에스엘엠(SLM)에 23억원을 투자했다.",
+"url": "https://dealsite.co.kr/articles/164334",
+"outlet": "딜사이트",
+"date": "2026-07-02",
+"title": "지앤텍벤처, 선박 청소 로봇 SLM에 23억 투자 - 딜사이트"
+}
+},
+{
+"company": "싸이터",
+"round": "A",
+"amountText": "52억원",
+"date": "2026-06-30",
+"investors": [
+"선보엔젤파트너스",
+"스틱벤처스",
+"Jones&Rocket"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 선보엔젤파트너스와 스틱벤처스, Jones&Rocket 등이 참여했다.",
+"url": "https://www.venturesquare.net/1094827/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-30",
+"title": "해양 사이버보안 시장 정조준…싸이터, 52억원 시리즈A 투자 유치"
+}
+},
+{
+"company": "헤시스",
+"round": "SEED",
+"amountText": null,
+"date": "2026-06-30",
+"investors": [
+"대전창조경제혁신센터",
+"그래비티벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자는 대전혁신센터와 그래비티벤처스가 공동 업무집행조합원으로 참여해 2023년 결성한 ‘대전-비전 벤처스타 개인투자조합’을 통해 이뤄졌다.",
+"url": "https://www.venturesquare.net/1094686/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-30",
+"title": "예비창업부터 투자까지 함께 키웠다…대전혁신센터, 반도체 소부장 ‘헤시스’ 시드 투자"
+}
+},
+{
+"company": "브이에프스페이스",
+"round": "PRE_A",
+"amountText": null,
+"date": "2026-06-30",
+"investors": [
+"엠와이소셜컴퍼니",
+"하랑기술투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "엠와이소셜컴퍼니(MYSC)는 뉴스페이스펀드 운용사 하랑기술투자와 함께 WLAM(Wire Laser Additive Manufacturing) 기반 금속 3D 프린팅 장비 기업 브이에프스페이스에 Pre-A 투자를 집행했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1094626/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-30",
+"title": "“분말 대신 와이어”…브이에프스페이스, 금속 3D 프린팅 국산화에 투자 유치"
+}
+},
+{
+"company": "스트레스솔루션",
+"round": "BRIDGE",
+"amountText": null,
+"date": "2026-06-24",
+"investors": [
+"엠와이소셜컴퍼니"
+],
+"origin": "NEWS",
+"src": {
+"quote": "스트레스솔루션은 엠와이소셜컴퍼니(MYSC)로부터 Pre-A 브릿지 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1093401/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-24",
+"title": "“심장 박동에 맞춘 회복 기술”…스트레스솔루션, MYSC서 Pre-A 브릿지 투자 유치"
+}
+},
+{
+"company": "이노바이드",
+"round": "B",
+"amountText": "120억 원",
+"date": "2026-06-23",
+"investors": [
+"SBVA",
+"IBK기업은행",
+"원익투자파트너스",
+"트랜스링크인베스트먼트",
+"뮤렉스파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "기존 투자사인 원익투자파트너스, 트랜스링크인베스트먼트, 뮤렉스파트너스도 후속 투자에 나서며 회사의 성장 가능성에 힘을 실었다.",
+"url": "https://www.venturesquare.net/1092991/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-23",
+"title": "치과 보철 ‘재제작 1% 시대’ 연 이노바이드, 120억 시리즈B 확보…美·호주 공략 가속"
+}
+},
+{
+"company": "지오그리드",
+"round": null,
+"amountText": null,
+"date": "2026-06-22",
+"investors": [
+"제이씨에이치인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "지오그리드는 제이씨에이치인베스트먼트로부터 신규 투자를 유치했다고 22일 밝혔다.",
+"url": "https://www.venturesquare.net/1092540/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-22",
+"title": "“건물 속 물 관리 바꾼다”…지오그리드, 지역혁신펀드 투자 유치"
+}
+},
+{
+"company": "스펙스",
+"round": "PRE_A",
+"amountText": "30억 원",
+"date": "2026-06-19",
+"investors": [
+"트라이앵글파트너스",
+"이앤벤처파트너스",
+"제이엑스파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 트라이앵글파트너스, 이앤벤처파트너스, 제이엑스파트너스가 참여했다.",
+"url": "https://www.venturesquare.net/1092439/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-19",
+"title": "“제주서 발굴한 우주 딥테크, 투자로 날아오르다”…스펙스, 프리A 30억 유치"
+}
+},
+{
+"company": "제주소금",
+"round": "STRATEGIC",
+"amountText": null,
+"date": "2026-06-18",
+"investors": [
+"DRB"
+],
+"origin": "NEWS",
+"src": {
+"quote": "제주창조경제혁신센터(이하 제주센터) 투자기업 제주소금이 글로벌 제조기업 DRB로부터 전략적 투자를 유치하며 성장 가능성을 다시 한번 입증했다.",
+"url": "https://www.venturesquare.net/1091910/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-18",
+"title": "제주 바다에서 시작한 미네랄 스타트업…제주소금, DRB 투자 유치"
+}
+},
+{
+"company": "에이트스튜디오",
+"round": "PRE_A",
+"amountText": null,
+"date": "2026-06-16",
+"investors": [
+"블루포인트파트너스",
+"동문파트너즈",
+"마그나인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "Pre-A 라운드에는 동문파트너즈와 마그나인베스트먼트도 참여했다.",
+"url": "https://www.venturesquare.net/1091533/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-16",
+"title": "카메라로 1분 만에 보행 분석…에이트스튜디오, 블루포인트서 Pre-A 투자 유치"
+}
+},
+{
+"company": "디피니트",
+"round": "BRIDGE",
+"amountText": null,
+"date": "2026-06-16",
+"investors": [
+"더이노베이터스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "최근 더이노베이터스로부터 Pre-Series A 브릿지 투자를 유치한 디피니트는 제조 현장의 운영 의사결정을 지원하는 AI 플랫폼 고도화와 대기업 시장 확대에 나선다고 밝혔다.",
+"url": "https://www.venturesquare.net/1091449/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-16",
+"title": "디피니트, 브릿지 투자 유치…제조 현장 데이터 연결하는 AI 플랫폼 확장 나선다"
+}
+},
+{
+"company": "디플리",
+"round": null,
+"amountText": "25억",
+"date": "2026-06-15",
+"investors": [
+"데브시스터즈벤처스",
+"수인베스트먼트캐피탈",
+"노틸러스인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 데브시스터즈벤처스가 리드 투자사로 참여했으며 수인베스트먼트캐피탈과 노틸러스인베스트먼트가 공동 투자자로 이름을 올렸다.",
+"url": "https://www.venturesquare.net/1091234/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-15",
+"title": "“사람 대신 소리가 불량 잡는다”…디플리, 25억 투자 유치로 산업용 음향 AI 확장"
+}
+},
+{
+"company": "엔벤트릭",
+"round": "PRE_IPO",
+"amountText": "345억원",
+"date": "2026-06-10",
+"investors": [
+"로프티록인베스트먼트",
+"머니볼벤처스",
+"머니볼파트너스",
+"스케일업파트너스",
+"신한벤처투자",
+"신한캐피탈",
+"아이피에스벤처스",
+"아주아이비투자",
+"에이치비인베스트먼트",
+"엘비인베스트먼트",
+"쿼드자산운용",
+"퍼시픽캐피탈",
+"플렉서스파트너스",
+"흥국증권"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 로프티록인베스트먼트, 머니볼벤처스, 머니볼파트너스, 스케일업파트너스, 신한벤처투자, 신한캐피탈, 아이피에스벤처스, 아주아이비투자, 에이치비인베스트먼트, 엘비인베스트먼트, 쿼드자산운용, 퍼시픽캐피탈, 플렉서스파트너스, 흥국증권 등이 신규 투자자로 참여했다.",
+"url": "https://www.venturesquare.net/1090353/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-10",
+"title": "엔벤트릭, 345억원 프리 IPO 투자 유치… 코스닥 상장 본격 시동"
+}
+},
+{
+"company": "리트리버",
+"round": "SEED",
+"amountText": null,
+"date": "2026-06-09",
+"investors": [
+"매쉬업벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 기반 정보보호 인증 대응 자동화 솔루션 ‘클라리스크(Klarisk)’를 운영하는 리트리버가 초기 투자사 매쉬업벤처스로부터 프리시드 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1089993/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-09",
+"title": "“보안 인증도 AI가 준비한다”…리트리버, 매쉬업벤처스 투자 유치"
+}
+},
+{
+"company": "탭제로",
+"round": "SEED",
+"amountText": null,
+"date": "2026-06-08",
+"investors": [
+"카카오벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "탭제로는 카카오벤처스로부터 시드 투자를 유치했다고 8일 밝혔다.",
+"url": "https://www.venturesquare.net/1089624/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-08",
+"title": "“수명 연장의 시대, 다음 헬스케어 경쟁은 ‘행동 변화'”…탭제로, 카카오벤처스 시드 투자 유치"
+}
+},
+{
+"company": "프로메디우스",
+"round": "B",
+"amountText": "215억원",
+"date": "2026-06-05",
+"investors": [
+"스타셋인베스트먼트",
+"우리벤처파트너스",
+"대웅제약",
+"네이버",
+"코오롱인베스트먼트",
+"SL인베스트먼트",
+"쿼드자산운용",
+"유경PSG자산운용",
+"흥국증권-쿼크PE",
+"IBK기업은행"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 기존 투자사인 스타셋인베스트먼트와 우리벤처파트너스가 후속 투자에 참여했으며, 대웅제약과 네이버가 전략적 투자자(SI)로 합류했다.",
+"url": "https://www.venturesquare.net/1089352/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-05",
+"title": "“X-ray 한 장으로 골다공증 찾는다”…프로메디우스, 215억 투자 유치"
+}
+},
+{
+"company": "하이퍼칼",
+"round": "SEED",
+"amountText": null,
+"date": "2026-06-05",
+"investors": [
+"알토스벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "글로벌 벤처캐피털 알토스벤처스는 AI 핀테크 스타트업 하이퍼칼(HyperCal)에 시드 투자를 집행했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1089171/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-05",
+"title": "렌딧 창업자, 보험 AI로 돌아왔다… 하이퍼칼, 알토스벤처스 시드 투자 유치"
+}
+},
+{
+"company": "오션스마트",
+"round": "SEED",
+"amountText": null,
+"date": "2026-06-04",
+"investors": [
+"한국투자액셀러레이터"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 네이티브 해운 플랫폼 기업 오션스마트(Ocean Smart)는 한국투자액셀러레이터로부터 시드 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1089078/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-04",
+"title": "“해운업의 아마데우스 만든다”…오션스마트, 한국투자액셀러레이터서 시드 투자 유치"
+}
+},
+{
+"company": "우나스텔라",
+"round": "B",
+"amountText": "335억원",
+"date": "2026-06-02",
+"investors": [
+"알토스벤처스",
+"산업은행",
+"스트롱벤처스",
+"산은캐피탈",
+"우리벤처파트너스",
+"삼호그린인베스트먼트",
+"하나벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "우나스텔라는 알토스벤처스를 리드 투자자로 산업은행, 스트롱벤처스, 산은캐피탈, 우리벤처파트너스, 삼호그린인베스트먼트, 하나벤처스 등이 참여한 335억원 규모 시리즈B 라운드를 마무리했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1088208/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-02",
+"title": "우나스텔라, 시리즈B 335억원 유치… 로켓 발사 성공 이어 성장 동력 확보"
+}
+},
+{
+"company": "센스톤",
+"round": "STRATEGIC",
+"amountText": null,
+"date": "2026-06-02",
+"investors": [
+"현대자동차그룹"
+],
+"origin": "NEWS",
+"src": {
+"quote": "인증보안 전문기업 센스톤이 현대자동차그룹으로부터 전략적 투자를 유치하며 제조업 운영기술(OT) 보안 시장 확대에 나선다.",
+"url": "https://www.venturesquare.net/1088226/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-02",
+"title": "센스톤, 현대차그룹 전략적 투자 유치… 제조현장 OT 보안 시장 공략 가속"
+}
+},
+{
+"company": "타이어플라이",
+"round": null,
+"amountText": null,
+"date": "2026-06-01",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 기반 인증 중고타이어 유통 플랫폼을 운영하는 타이어플라이가 투자 전문 액셀러레이터 씨엔티테크로부터 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1087921/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-01",
+"title": "타이어플라이, 씨엔티테크 투자 유치… AI 기반 중고타이어 표준화 나선다"
+}
+},
+{
+"company": "아키소스템바이오스트래티지스",
+"round": "A",
+"amountText": "40억원",
+"date": "2026-06-01",
+"investors": [
+"프리미어파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "근골격계 질환 재생의료 기업 아키소스템바이오스트래티지스가 프리미어파트너스로부터 40억원 규모의 시리즈A 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1087959/",
+"outlet": "벤처스퀘어",
+"date": "2026-06-01",
+"title": "근골격계 재생치료 개발 박차… 아키소스템, 40억원 시리즈A 투자 유치"
+}
+},
+{
+"company": "커리어블",
+"round": "SEED",
+"amountText": null,
+"date": "2026-05-29",
+"investors": [
+"씨엔티테크",
+"넥스트엘레베이션"
+],
+"origin": "NEWS",
+"src": {
+"quote": "커리어블은 씨엔티테크와 넥스트엘레베이션이 결성한 ‘넥스트엘레베이션-씨엔티테크 제1호 투자조합’으로부터 지난 4월 시드 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1086783/",
+"outlet": "벤처스퀘어",
+"date": "2026-05-29",
+"title": "커리어블, 씨엔티테크·넥스트엘레베이션서 시드 투자 유치… AI 독서 플랫폼 고도화"
+}
+},
+{
+"company": "컨셉비",
+"round": null,
+"amountText": null,
+"date": "2026-05-29",
+"investors": [
+"해시드",
+"누리하우스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "글로벌 블록체인·테크 벤처캐피털 해시드(대표 김서준)가 글로벌 크리에이터 플랫폼 기업 누리하우스(대표 백아람)와 함께 한국발 글로벌 뷰티 브랜드 액셀러레이터 컨셉비(Concept B, 대표 박미령)에 공동 투자했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1086749/",
+"outlet": "벤처스퀘어",
+"date": "2026-05-29",
+"title": "해시드, 두 번째 K-뷰티 투자… 컨셉비와 글로벌 브랜드 육성 나선다"
+}
+},
+{
+"company": "모티프테크놀로지스",
+"round": "B",
+"amountText": "240억 원",
+"date": "2026-05-27",
+"investors": [
+"나이스투자파트너스",
+"노틸러스인베스트먼트",
+"디토인베스트먼트",
+"포레스트벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드에는 기존 투자사인 나이스투자파트너스와 노틸러스인베스트먼트가 후속 투자자로 참여했으며, 디토인베스트먼트와 포레스트벤처스가 신규 투자자로 합류했다.",
+"url": "https://www.venturesquare.net/1085921/",
+"outlet": "벤처스퀘어",
+"date": "2026-05-27",
+"title": "모티프테크놀로지스, 240억 시리즈B 투자 유치…‘독자 AI 파운데이션 모델’ 개발 속도 낸다"
+}
+},
+{
+"company": "케이존",
+"round": "B",
+"amountText": "63억 원",
+"date": "2026-05-26",
+"investors": [
+"타임웍스인베스트먼트",
+"본엔젤스벤처파트너스",
+"스트롱벤처스",
+"가디언 펀드"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 타임웍스인베스트먼트를 비롯해 본엔젤스벤처파트너스, 미국 캘리포니아 소재 스트롱벤처스(Strong Ventures), 싱가포르 기반 가디언 펀드(Guardian Fund) 등이 참여했다.",
+"url": "https://www.venturesquare.net/1085497/",
+"outlet": "벤처스퀘어",
+"date": "2026-05-26",
+"title": "“악성재고·반품도 AI가 거래한다”… 케이존, 63억 투자 유치로 글로벌 역물류 시장 공략"
+}
+},
+{
+"company": "뉴라텍",
+"round": "PRE_IPO",
+"amountText": "218억 원",
+"date": "2026-05-23",
+"investors": [
+"KB증권",
+"LB프라이빗에쿼티",
+"산업은행"
+],
+"origin": "NEWS",
+"src": {
+"quote": "팹리스 반도체 기업 뉴라텍이 KB증권·LB프라이빗에쿼티를 주요 투자사로 해 218억 원 규모 프리IPO를 마무리했다.",
+"url": "https://startuprecipe.co.kr/archives/5818165",
+"outlet": "스타트업레시피",
+"date": "2026-05-23",
+"title": "[이번주투자] 반도체 ‘뉴라텍’ 218억‧AI 글라스 ‘레티널’ 278억…프리IPO 눈길"
+}
+},
+{
+"company": "비욘드바이오",
+"round": null,
+"amountText": "135억 원",
+"date": "2026-05-23",
+"investors": [
+"코오롱인베스트먼트",
+"지앤텍벤처투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "항암제·알츠하이머 치료제 개발사 비욘드바이오는 코오롱인베스트먼트·지앤텍벤처투자 참여로 135억 원을 조달했다.",
+"url": "https://startuprecipe.co.kr/archives/5818165",
+"outlet": "스타트업레시피",
+"date": "2026-05-23",
+"title": "[이번주투자] 반도체 ‘뉴라텍’ 218억‧AI 글라스 ‘레티널’ 278억…프리IPO 눈길"
+}
+},
+{
+"company": "나눔비타민",
+"round": "BRIDGE",
+"amountText": null,
+"date": "2026-05-22",
+"investors": [
+"MYSC"
+],
+"origin": "NEWS",
+"src": {
+"quote": "디지털 복지 결제 인프라 스타트업 나눔비타민( NanumVitamin) 이 임팩트 투자사 MYSC 로부터 Pre-A 브릿지 라운드 투자를 유치하며 복지 데이터 기반 ‘사회적 핀테크’ 사업 확대에 속도를 내고 있다.",
+"url": "https://www.venturesquare.net/1085039/",
+"outlet": "벤처스퀘어",
+"date": "2026-05-22",
+"title": "“복지 예산·후원금·식권 하나로 연결”…나눔비타민, MYSC 투자 유치로 ‘사회적 핀테크’ 확장"
+}
+},
+{
+"company": "아웃오브셋",
+"round": "SEED",
+"amountText": null,
+"date": "2026-05-20",
+"investors": [
+"더벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "글로벌 초기 투자 전문 벤처캐피털 더벤처스 가 온디바이스 AI 전문 스타트업 아웃오브셋 에 시드 투자를 단행했다.",
+"url": "https://www.venturesquare.net/1083782/",
+"outlet": "벤처스퀘어",
+"date": "2026-05-20",
+"title": "“클라우드 없이도 AI 작동”…아웃오브셋, 더벤처스 투자 유치"
+}
+},
+{
+"company": "피처링",
+"round": "B",
+"amountText": "153억 원",
+"date": "2026-05-19",
+"investors": [
+"스틱벤처스",
+"알바트로스인베스트먼트",
+"마그나인베스트먼트",
+"하나벤처스",
+"키움인베스트먼트",
+"한국산업은행",
+"IBK기업은행"
+],
+"origin": "NEWS",
+"src": {
+"quote": "19일 피처링에 따르면 이번 투자에는 기존 투자사인 스틱벤처스와 알바트로스인베스트먼트, 마그나인베스트먼트를 비롯해 신규 투자사인 하나벤처스, 키움인베스트먼트, 한국산업은행, IBK기업은행 등이 참여했다.",
+"url": "https://www.venturesquare.net/1083218/",
+"outlet": "벤처스퀘어",
+"date": "2026-05-19",
+"title": "피처링, 153억 규모 시리즈B 투자 유치…“AI 기반 글로벌 마케팅 허브 도약”"
+}
+},
+{
+"company": "레티널",
+"round": "PRE_IPO",
+"amountText": "278억 원",
+"date": "2026-05-19",
+"investors": [
+"한국산업은행",
+"대성창업투자",
+"코오롱인베스트먼트",
+"롯데벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 한국산업은행 을 비롯해 대성창업투자 , 코오롱인베스트먼트 , 롯데벤처스 등 총 16개 기관이 참여했다.",
+"url": "https://www.venturesquare.net/1083124/",
+"outlet": "벤처스퀘어",
+"date": "2026-05-19",
+"title": "레티널, 278억 규모 프리IPO 투자 유치…“AI 글래스 핵심 부품 시장 선점”"
+}
+},
+{
+"company": "클론랩스",
+"round": null,
+"amountText": null,
+"date": "2026-05-19",
+"investors": [
+"네이버 D2SF"
+],
+"origin": "NEWS",
+"src": {
+"quote": "네이버 D2SF가 사용자 판단을 예측하는 AI 스타트업 클론랩스(Clone Labs)에 신규 투자했다고 19일 밝혔다.",
+"url": "https://www.venturesquare.net/1083431/",
+"outlet": "벤처스퀘어",
+"date": "2026-05-19",
+"title": "네이버 D2SF, ‘사용자 대신 판단하는 AI’ 클론랩스에 투자"
+}
+},
+{
+"company": "위로보틱스",
+"round": "B",
+"amountText": "950억",
+"date": "2026-05-15",
+"investors": [
+"JB인베스트먼트",
+"인터베스트",
+"하나벤처스",
+"스마일게이트인베스트먼트",
+"SBVA",
+"NH투자증권",
+"컴퍼니케이",
+"지유투자",
+"퓨처플레이"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 JB인베스트먼트가 리드 투자자로 참여했으며 인터베스트, 하나벤처스, 스마일게이트인베스트먼트, SBVA, NH투자증권, 컴퍼니케이, 지유투자, 퓨처플레이 등이 함께했다.",
+"url": "https://www.venturesquare.net/1082379/",
+"outlet": "벤처스퀘어",
+"date": "2026-05-15",
+"title": "휴머노이드 로봇 기업 위로보틱스, 950억 규모 시리즈B 투자 유치… “웨어러블 넘어 피지컬 AI 확장”"
+}
+},
+{
+"company": "비저너리",
+"round": "SEED",
+"amountText": "8억원",
+"date": "2026-05-13",
+"investors": [
+"카이스트청년창업투자지주",
+"엠와이소셜컴퍼니"
+],
+"origin": "NEWS",
+"src": {
+"quote": "공간 지능 데이터 운영체제(OS) ‘PRISM’을 개발하는 스타트업 비저너리가 카이스트청년창업투자지주와 엠와이소셜컴퍼니(MYSC)로부터 총 8억원 규모 시드 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1081950/",
+"outlet": "벤처스퀘어",
+"date": "2026-05-13",
+"title": "비저너리, 공간 데이터 자동화 OS로 시드 투자 8억원 유치"
+}
+},
+{
+"company": "소이프트바이옴",
+"round": null,
+"amountText": null,
+"date": "2026-05-13",
+"investors": [
+"엠와이소셜컴퍼니"
+],
+"origin": "NEWS",
+"src": {
+"quote": "콩 발효 부산물 업사이클링 기반 푸드테크 기업 소이프트바이옴이 엠와이소셜컴퍼니 (MYSC)로부터 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1081749/",
+"outlet": "벤처스퀘어",
+"date": "2026-05-13",
+"title": "소이프트바이옴, MYSC 투자 유치… “저당·식물성 푸드테크 사업 확장”"
+}
+},
+{
+"company": "멘타트",
+"round": "SEED",
+"amountText": "11억원",
+"date": "2026-05-12",
+"investors": [
+"콜래보레이티브펀드 아시아",
+"크립톤",
+"어니스트AI"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 콜래보레이티브펀드 아시아가 리드 투자자로 참여했으며, 액셀러레이터 크립톤과 금융 AI 기업 어니스트AI도 함께했다.",
+"url": "https://www.venturesquare.net/1081863/",
+"outlet": "벤처스퀘어",
+"date": "2026-05-12",
+"title": "멘타트, 변호사 서면 작성 AI로 시드 11억 유치…“리걸 AI 워크플로 재설계”"
+}
+},
+{
+"company": "컬리",
+"round": "STRATEGIC",
+"amountText": "330억 원",
+"date": "2026-05-09",
+"investors": [
+"네이버"
+],
+"origin": "NEWS",
+"src": {
+"quote": "리테일 테크 분야에서는 컬리가 네이버로부터 330억 원 규모 전략적 투자를 유치했다.",
+"url": "https://startuprecipe.co.kr/archives/5816278",
+"outlet": "스타트업레시피",
+"date": "2026-05-09",
+"title": "[이번주투자] 국민성장펀드 첫 투자 ‘업스테이지’‧네이버 유치한 컬리"
+}
+},
+{
+"company": "셀론",
+"round": "SEED",
+"amountText": null,
+"date": "2026-04-28",
+"investors": [
+"프라이머",
+"더벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 메모리 솔루션을 개발하는 셀론이 프라이머와 더벤처스로부터 시드 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1078962/",
+"outlet": "벤처스퀘어",
+"date": "2026-04-28",
+"title": "셀론, AI ‘기억 레이어’로 승부…프라이머·더벤처스서 시드 투자 유치"
+}
+},
+{
+"company": "아이엘",
+"round": "STRATEGIC",
+"amountText": "120억",
+"date": "2026-04-24",
+"investors": [
+"솔트룩스",
+"지아이에스",
+"텔스타"
+],
+"origin": "NEWS",
+"src": {
+"quote": "투자에는 솔트룩스, 지아이에스, 텔스타 등 전략적 파트너들이 참여했다.",
+"url": "https://www.venturesquare.net/1078201/",
+"outlet": "벤처스퀘어",
+"date": "2026-04-24",
+"title": "“피지컬 AI는 데이터 싸움”…아이엘, 120억 투자로 ‘현장 데이터 속도전’ 돌입"
+}
+},
+{
+"company": "쓰리빌리언",
+"round": null,
+"amountText": "300억원",
+"date": "2026-04-23",
+"investors": [
+"키움PE",
+"GVA자산운용",
+"IBK기업은행"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자는 전환우선주(CPS) 175억원과 전환사채(CB) 125억원으로 구성됐으며, 키움PE, GVA자산운용, IBK기업은행 등 주요 기관투자자가 참여했다.",
+"url": "https://www.venturesquare.net/1078049/",
+"outlet": "벤처스퀘어",
+"date": "2026-04-23",
+"title": "쓰리빌리언, 300억원 투자 유치… 美 보험시장 겨냥 ‘AI 유전진단’ 확장 가속"
+}
+},
+{
+"company": "브릴스",
+"round": null,
+"amountText": "402억원",
+"date": "2026-04-23",
+"investors": [
+"포스코그룹",
+"한국산업은행"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자는 포스코그룹, 한국산업은행 등으로부터 유치한 402억원 규모 자금을 바탕으로 이뤄졌다.",
+"url": "https://www.venturesquare.net/1078035/",
+"outlet": "벤처스퀘어",
+"date": "2026-04-23",
+"title": "브릴스, 402억 투자 바탕 ‘로봇 양산 체제’ 구축… 글로벌 인프라 확장 본격화"
+}
+},
+{
+"company": "데이원드림",
+"round": null,
+"amountText": null,
+"date": "2026-04-21",
+"investors": [
+"크릿벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "벤처캐피탈 크릿벤처스가 K-POP 엔터테인먼트 기업 데이원드림에 후속 투자를 단행했다.",
+"url": "https://www.venturesquare.net/1077405/",
+"outlet": "벤처스퀘어",
+"date": "2026-04-21",
+"title": "“앨범 넘어 IP로 번다”… 크릿벤처스, K-POP 엔터 ‘데이원드림’ 추가 투자"
+}
+},
+{
+"company": "RiskX",
+"round": "SEED",
+"amountText": null,
+"date": "2026-04-20",
+"investors": [
+"서울대학교기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "서울대학교기술지주가 구조화파생상품 AI 기업 RiskX 에 시드 투자를 집행했다.",
+"url": "https://www.venturesquare.net/1077179/",
+"outlet": "벤처스퀘어",
+"date": "2026-04-20",
+"title": "서울대기술지주, 구조화금융 AI 스타트업 RiskX에 시드 투자"
+}
+},
+{
+"company": "링코베이션",
+"round": "SEED",
+"amountText": null,
+"date": "2026-04-17",
+"investors": [
+"프라이머"
+],
+"origin": "NEWS",
+"src": {
+"quote": "링코베이션은 가족 맞춤 자유여행 서비스 ‘오아세스(Oases)’를 운영하며 국내 액셀러레이터 프라이머로부터 시드 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1076670/",
+"outlet": "벤처스퀘어",
+"date": "2026-04-17",
+"title": "링코베이션, 프라이머 투자 유치…가족 맞춤 여행 서비스 ‘오아세스’ 고도화"
+}
+},
+{
+"company": "클레버스텝스",
+"round": "SEED",
+"amountText": null,
+"date": "2026-04-16",
+"investors": [
+"더벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "더벤처스, '265만 K뷰티 유튜버 제이슨 코리아노'의 클레버스텝스 시드투자",
+"url": "https://view.asiae.co.kr/article/2026041608294859359",
+"outlet": "아시아경제",
+"date": "2026-04-16",
+"title": "더벤처스, '265만 K뷰티 유튜버 제이슨 코리아노'의 클레버스텝스 시드투자"
+}
+},
+{
+"company": "업스테이지",
+"round": "C",
+"amountText": "1,800억",
+"date": "2026-04-15",
+"investors": [
+"사제파트너스",
+"프리미어파트너스",
+"신한벤처투자",
+"미래에셋벤처투자",
+"KB증권",
+"인터베스트",
+"엑시엄 아시아",
+"현대차·기아",
+"우리벤처파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이와 함께 프리미어파트너스, 신한벤처투자, 미래에셋벤처투자, KB증권, 인터베스트 등 주요 기관투자자들이 후속 투자에 참여했으며, 글로벌 투자사 엑시엄 아시아와 현대차·기아, 우리벤처파트너스 등이 신규 투자자로 합류했다.",
+"url": "https://www.venturesquare.net/1076198/",
+"outlet": "벤처스퀘어",
+"date": "2026-04-15",
+"title": "업스테이지, 시리즈C 1차 1,800억 투자 유치…국내 생성형 AI 첫 유니콘"
+}
+},
+{
+"company": "페어스퀘어랩",
+"round": "B",
+"amountText": null,
+"date": "2026-04-15",
+"investors": [
+"CKX파트너스",
+"미래에셋캐피탈",
+"한국투자파트너스",
+"한국투자증권"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 CKX파트너스를 비롯해 미래에셋캐피탈, 한국투자파트너스, 한국투자증권 등 주요 금융 투자 기관이 참여했다.",
+"url": "https://www.venturesquare.net/1076257/",
+"outlet": "벤처스퀘어",
+"date": "2026-04-15",
+"title": "페어스퀘어랩, 시리즈 B 투자 유치… 디지털 자산 금융 인프라 확장 본격화"
+}
+},
+{
+"company": "데일리쿠키",
+"round": "SEED",
+"amountText": null,
+"date": "2026-04-08",
+"investors": [
+"본엔젤스벤처파트너스",
+"스트롱벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "메신저로 매일 지식 콘텐츠를 전달하는 서비스 데일리쿠키(대표 이유성)가 본엔젤스벤처파트너스와 스트롱벤처스로부터 시드 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1074727/",
+"outlet": "벤처스퀘어",
+"date": "2026-04-08",
+"title": "메신저로 매일 지식 콘텐츠를 쏜다…’데일리쿠키’, 본엔젤스·스트롱벤처스 시드 투자 유치"
+}
+},
+{
+"company": "리벨리온",
+"round": "PRE_IPO",
+"amountText": "6400억원",
+"date": "2026-04-01",
+"investors": [
+"미래에셋그룹",
+"국민성장펀드"
+],
+"origin": "NEWS",
+"src": {
+"quote": "30일 투자은행(IB) 및 벤처캐피탈(VC) 업계에 따르면 미래에셋그룹은 리벨리온의 6400억원 규모 프리IPO(상장 전 지분투자) 라운드에서 리드 투자자로 참여해 총 1200억원을 투입할 예정이다.",
+"url": "https://core.asiae.co.kr/article/2026040109171305612",
+"outlet": "아시아경제 CORE",
+"date": "2026-04-01",
+"title": "미래에셋벤처투자, 리벨리온 프리IPO 6400억 라운드 주도…'K-엔비디아' 키운다"
+}
+},
+{
+"company": "메디웨일",
+"round": "C",
+"amountText": "200억 원",
+"date": "2026-03-31",
+"investors": [
+"프리미어파트너스",
+"KB인베스트먼트",
+"쿼드자산운용",
+"IMM인베스트먼트",
+"하나벤처스",
+"AON인베스트먼트",
+"스타트업파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 프리미어파트너스가 주도 투자자로 참여했으며, KB인베스트먼트, 쿼드자산운용, IMM인베스트먼트, 하나벤처스, AON인베스트먼트, 스타트업파트너스 등 다수 기관이 공동 투자자로 참여했다.",
+"url": "https://www.venturesquare.net/1072232/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-31",
+"title": "메디웨일, 200억 원 투자 유치 완료…글로벌 시장 확대 본격화"
+}
+},
+{
+"company": "엔도비전",
+"round": "PRE_IPO",
+"amountText": "15억원",
+"date": "2026-03-26",
+"investors": [
+"NH벤처투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "NH벤처투자가 의료기기 제조 스타트업 엔도비전 프리IPO 투자 라운드에 참여해 15억원을 투자했다.",
+"url": "https://dealsite.co.kr/articles/159005",
+"outlet": "딜사이트",
+"date": "2026-03-26",
+"title": "NH벤처 엔도비전 프리IPO에…15억 마수걸이 투자 - 딜사이트"
+}
+},
+{
+"company": "바인드",
+"round": "B",
+"amountText": "100억 원",
+"date": "2026-03-17",
+"investors": [
+"컴퍼니케이파트너스",
+"라구나인베스트먼트",
+"유니스트기술지주",
+"카카오벤처스",
+"다성벤처스",
+"베이스벤처스",
+"디캠프"
+],
+"origin": "NEWS",
+"src": {
+"quote": "기존 투자사인 카카오벤처스, 다성벤처스, 베이스벤처스, 디캠프도 후속 투자를 이어가며 애슬러의 성장 가능성을 재확인했다.",
+"url": "https://www.venturesquare.net/1056067/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-17",
+"title": "애슬러, 100억 원 투자 유치"
+}
+},
+{
+"company": "중고나라",
+"round": null,
+"amountText": null,
+"date": "2026-03-17",
+"investors": [
+"유진자산운용"
+],
+"origin": "NEWS",
+"src": {
+"quote": "중고거래 플랫폼 중고나라(대표 최인욱)가 기존 최대 투자사인 유진자산운용으로부터 추가 투자를 받았다고 17일 밝혔다.",
+"url": "https://www.venturesquare.net/1056017/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-17",
+"title": "중고나라, 유진자산운용으로부터 추가 투자 유치"
+}
+},
+{
+"company": "코넥스트",
+"round": "C",
+"amountText": "150억 원",
+"date": "2026-03-16",
+"investors": [
+"ES인베스터",
+"프리미어파트너스",
+"뮤렉스파트너스",
+"수인베스트먼트캐피탈",
+"더넥스트랩",
+"파마리서치"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 기존 투자자인 ES인베스터가 참여했으며, 신규 재무적 투자자로 프리미어파트너스, 뮤렉스파트너스, 수인베스트먼트캐피탈, 더넥스트랩이 합류했다.",
+"url": "https://www.venturesquare.net/1053968/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-16",
+"title": "코넥스트, 150억 원 투자 유치"
+}
+},
+{
+"company": "텔레픽스",
+"round": "PRE_IPO",
+"amountText": "150억 원",
+"date": "2026-03-16",
+"investors": [
+"인터베스트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 벤처캐피탈 인터베스트가 단독 참여했다.",
+"url": "https://www.venturesquare.net/1054086/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-16",
+"title": "텔레픽스, 프리IPO 투자 유치…우주 AI 기술 기반 코스닥 상장 준비"
+}
+},
+{
+"company": "오토노머스에이투지",
+"round": "PRE_IPO",
+"amountText": "405억 원",
+"date": "2026-03-12",
+"investors": [
+"DS투자파트너스",
+"엔베스터",
+"KB인베스트먼트",
+"KB증권",
+"하나증권",
+"대성창업투자",
+"수인베스트먼트캐피탈",
+"이앤벤처파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드에는 기존 투자사인 DS투자파트너스를 포함해 엔베스터, KB인베스트먼트, KB증권, 하나증권이 참여했으며, 신규 투자사로 대성창업투자, 수인베스트먼트캐피탈, 이앤벤처파트너스가 합류했다.",
+"url": "https://www.venturesquare.net/1046159/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-12",
+"title": "오토노머스에이투지, 405억 원 프리IPO 투자 완료"
+}
+},
+{
+"company": "펑거스인터내셔널",
+"round": "SEED",
+"amountText": null,
+"date": "2026-03-12",
+"investors": [
+"지디벤처스",
+"이웅",
+"홍주영"
+],
+"origin": "NEWS",
+"src": {
+"quote": "투자 금액은 공개되지 않았으며, 지디벤처스가 리드 투자자로 참여했으며, 뷰티 플랫폼 화해글로벌의 이웅 대표와 4050 라이프스타일 플랫폼 퀸잇 운영사 라포랩스의 홍주영 대표도 투자자로 참여했다.",
+"url": "https://www.venturesquare.net/1046196/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-12",
+"title": "지디벤처스, D2C 브랜드 에그리게이터 ‘펑거스인터내셔널’에 프리 시드 투자"
+}
+},
+{
+"company": "지투지바이오",
+"round": null,
+"amountText": "130억",
+"date": "2026-03-12",
+"investors": [
+"데일리파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 지투지바이오 투자에는 데일리파트너스 외에도 기존 FI 2곳이 참여해 눈길을 끌었다.",
+"url": "https://www.newstopkorea.com/news/articleView.html?idxno=43759",
+"outlet": "뉴스톱",
+"date": "2026-03-12",
+"title": "데일리파트너스, 텐배거 ‘지투지바이오’에 130억 재투자"
+}
+},
+{
+"company": "엑스와이지",
+"round": "B",
+"amountText": "130억 원",
+"date": "2026-03-09",
+"investors": [
+"코오롱인베스트먼트",
+"유안타인베스트먼트",
+"크릿벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "㈜엑스와이지(대표 황성재)가 코오롱인베스트먼트, 유안타인베스트먼트, 크릿벤처스 등이 참여한 총 130억 원 규모의 시리즈B 투자 유치를 완료했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1042818/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-09",
+"title": "엑스와이지, 130억 원 투자 유치"
+}
+},
+{
+"company": "와그",
+"round": "STRATEGIC",
+"amountText": null,
+"date": "2026-03-09",
+"investors": [
+"하나투어"
+],
+"origin": "NEWS",
+"src": {
+"quote": "와그(WAUG, 대표 선우윤)가 국내 여행사 하나투어로부터 전략적 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1042799/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-09",
+"title": "와그, 전략적 투자 유치.. “글로벌 올인원 여행 플랫폼 확대 추진”"
+}
+},
+{
+"company": "액션파워",
+"round": "B",
+"amountText": "60억 원",
+"date": "2026-03-05",
+"investors": [
+"하나벤처스",
+"위벤처스",
+"토니인베스트먼트",
+"한국산업은행"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드는 하나벤처스가 리드 투자자로 참여했으며, 기존 투자사인 위벤처스와 토니인베스트먼트에 더해 한국산업은행 등 신규 투자자가 합류했다.",
+"url": "https://www.venturesquare.net/1042133/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-05",
+"title": "액션파워, 60억 원 투자 유치…누적 투자 200억 원 돌파"
+}
+},
+{
+"company": "솔트바이펩",
+"round": "PRE_A",
+"amountText": null,
+"date": "2026-03-05",
+"investors": [
+"블루포인트파트너스",
+"바인벤처스",
+"KOC파트너스",
+"벤처스퀘어"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 블루포인트파트너스를 비롯해 바인벤처스, KOC파트너스, 벤처스퀘어가 참여했다.",
+"url": "https://www.venturesquare.net/1042148/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-05",
+"title": "솔트바이펩, 투자 유치…미생물 기반 육류 품질 설계 기술 고도화"
+}
+},
+{
+"company": "비바디오스",
+"round": "SEED",
+"amountText": null,
+"date": "2026-03-04",
+"investors": [
+"지디벤처스",
+"패트리어트펀드"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 지디벤처스와 함께 베이스벤처스, EO 스튜디오가 공동 운영하는 패트리어트펀드가 신규 투자자로 참여했다.",
+"url": "https://www.venturesquare.net/1041874/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-04",
+"title": "지디벤처스, ‘비바디오스’에 프리시드 투자"
+}
+},
+{
+"company": "에스티리테일",
+"round": null,
+"amountText": null,
+"date": "2026-03-04",
+"investors": [
+"어니스트벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "에스티리테일이 어니스트벤처스로부터 투자를 유치하고 사업 확대에 나선다고 밝혔다.",
+"url": "https://www.venturesquare.net/1041871/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-04",
+"title": "에스티리테일, 어니스트벤처스로부터 투자 유치.. “농축산 기술 고도화 추진”"
+}
+},
+{
+"company": "비스캣",
+"round": "SEED",
+"amountText": null,
+"date": "2026-03-04",
+"investors": [
+"블루포인트파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "비스캣, 블루포인트파트너스로부터 시드 투자 유치",
+"url": "https://www.venturesquare.net/1042039/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-04",
+"title": "비스캣, 블루포인트파트너스로부터 시드 투자 유치"
+}
+},
+{
+"company": "리필드",
+"round": null,
+"amountText": "110억 원",
+"date": "2026-03-03",
+"investors": [
+"한국투자파트너스",
+"아모레퍼시픽",
+"하나벤처스",
+"KT인베스트먼트",
+"라구나인베스트먼트",
+"디캠프"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자는 한국투자파트너스가 주도했으며, 기존 투자사인 아모레퍼시픽과 하나벤처스를 비롯해 KT인베스트먼트, 라구나인베스트먼트, 디캠프 등이 참여했다.",
+"url": "https://www.venturesquare.net/1041693/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-03",
+"title": "리필드, 110억 원 투자 유치"
+}
+},
+{
+"company": "피에로컴퍼니",
+"round": null,
+"amountText": null,
+"date": "2026-03-03",
+"investors": [
+"씨엔티테크",
+"스파크랩"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 글로벌 스타트업 액셀러레이터 스파크랩(대표 김유진)이 공동 투자자로 참여했다.",
+"url": "https://www.venturesquare.net/1041657/",
+"outlet": "벤처스퀘어",
+"date": "2026-03-03",
+"title": "씨엔티테크, IT 기기 순환 플랫폼 ‘피에로컴퍼니’에 투자"
+}
+},
+{
+"company": "유니컨",
+"round": "B",
+"amountText": "185억원",
+"date": "2026-02-27",
+"investors": [
+"본엔젤스벤처파트너스",
+"한국산업은행",
+"두산인베스트먼트",
+"케이앤투자파트너스",
+"리인베스트먼트",
+"엘앤에스벤처캐피탈"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드에는 본엔젤스벤처파트너스를 비롯해 한국산업은행, 두산인베스트먼트, 케이앤투자파트너스, 리인베스트먼트, 엘앤에스벤처캐피탈 등 국내 주요 투자사가 참여했다.",
+"url": "https://www.venturesquare.net/1041175/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-27",
+"title": "유니컨, 185억 원 투자 유치.. “누적 투자 유치액 336억 원”"
+}
+},
+{
+"company": "루트릭스",
+"round": "A",
+"amountText": "45억 원",
+"date": "2026-02-27",
+"investors": [
+"스마일게이트 인베스트먼트",
+"CJ 인베스트먼트",
+"IBK 기업은행",
+"은행권청년창업재단(디캠프)"
+],
+"origin": "NEWS",
+"src": {
+"quote": "기존 투자사인 스마일게이트 인베스트먼트의 후속 투자를 비롯해 CJ 인베스트먼트, IBK 기업은행, 은행권청년창업재단(디캠프) 등이 신규 투자자로 참여했다.",
+"url": "https://www.venturesquare.net/1041267/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-27",
+"title": "루트릭스, 45억 원 투자 유치"
+}
+},
+{
+"company": "리얼월드",
+"round": "SEED",
+"amountText": null,
+"date": "2026-02-26",
+"investors": [
+"헤드라인(Headline) 아시아",
+"Z벤처스",
+"CJ대한통운",
+"카카오인베스트먼트",
+"롯데벤처스",
+"한화자산운용",
+"미래에셋 이마트 신성장투자조합1호"
+],
+"origin": "NEWS",
+"src": {
+"quote": "시드 2에는 글로벌 벤처캐피털 헤드라인(Headline) 아시아를 비롯해, 야후 재팬과 라인의 통합법인 Z홀딩스의 기업형 벤처캐피털(CVC)인 Z벤처스(Z Venture Capital Corporation) 등의 재무적 투자자와 CJ대한통운, 카카오인베스트먼트, 롯데벤처스, 한화자산운용, 미래에셋 이마트 신성장투자조합1호 (Mirae Asset – Emart Investment Fund I) 등의 전략적 투자자들이 참여했다.",
+"url": "https://www.venturesquare.net/1040934/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-26",
+"title": "리얼월드, 시드2 투자 유치.. “누적 600억 원”"
+}
+},
+{
+"company": "유비파이",
+"round": null,
+"amountText": "600억 원",
+"date": "2026-02-25",
+"investors": [
+"크릿벤처스",
+"NXC"
+],
+"origin": "NEWS",
+"src": {
+"quote": "유비파이가 벤처캐피탈 크릿벤처스와 NXC로부터 600억 원 규모의 신규 투자를 유치했다고 25일 밝혔다.",
+"url": "https://www.venturesquare.net/1040625/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-25",
+"title": "유비파이, 600억 원 투자 유치"
+}
+},
+{
+"company": "미코파워",
+"round": null,
+"amountText": "400억원",
+"date": "2026-02-25",
+"investors": [
+"메리츠증권",
+"에이에프더블유파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "|스마트투데이=김세형 기자| 메리츠증권은 신기술금융회사 AFWP(에이에프더블유파트너스)와 공동으로 신기술사업투자조합을 결성해 수소연료전지 기업 미코파워에 400억원을 투자했다고 25일 밝혔다.",
+"url": "https://www.smarttoday.co.kr/ko-kr/articles/103679",
+"outlet": "스마트투데이",
+"date": "2026-02-25",
+"title": "메리츠증권, 미코 자회사 SOFC 미코파워에 400억원 투자"
+}
+},
+{
+"company": "에브리심",
+"round": "SEED",
+"amountText": null,
+"date": "2026-02-25",
+"investors": [
+"플러그앤플레이"
+],
+"origin": "NEWS",
+"src": {
+"quote": "클라우드·AI 기반 엔지니어링 시뮬레이션 전문기업 ㈜에브리심(대표 이석근)이 글로벌 액셀러레이터 겸 벤처캐피탈 플러그앤플레이로부터 시드 투자를 유치했다고 25일 밝혔다.",
+"url": "https://www.venturesquare.net/1040746/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-25",
+"title": "에브리심, 플러그앤플레이로부터 시드 투자 유치"
+}
+},
+{
+"company": "사사사",
+"round": "SEED",
+"amountText": null,
+"date": "2026-02-24",
+"investors": [
+"부산창경"
+],
+"origin": "NEWS",
+"src": {
+"quote": "사사사, 부산창경 등으로부터 시드투자 유치 및 프리팁스 선정",
+"url": "https://www.venturesquare.net/1040556/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-24",
+"title": "사사사, 부산창경 등으로부터 시드투자 유치 및 프리팁스 선정"
+}
+},
+{
+"company": "홀로시브",
+"round": "SEED",
+"amountText": null,
+"date": "2026-02-24",
+"investors": [
+"매쉬업벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 기반 증강현실(AR) 굿즈 플랫폼 개발사 홀로시브(대표 오병일, 주영진)가 매쉬업벤처스로부터 시드 투자를 유치했다고 24일 밝혔다.",
+"url": "https://www.venturesquare.net/1040415/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-24",
+"title": "매쉬업벤처스, AI 기반 AR 굿즈 플랫폼 ‘홀로시브’에 시드 투자"
+}
+},
+{
+"company": "보스반도체",
+"round": "A",
+"amountText": "870억원",
+"date": "2026-02-23",
+"investors": [
+"에이티넘인베스트먼트",
+"파트너스인베스트먼트",
+"스틱벤처스",
+"IBK기업은행",
+"케이앤투자파트너스",
+"한국산업은행",
+"KB인베스트먼트",
+"스마일게이트인베스트먼트",
+"유암코-피아이파트너스",
+"신영증권-BSK인베스트먼트",
+"우리벤처파트너스",
+"에이치비인베스트먼트",
+"이앤벤처파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "신규 투자자로는 한국산업은행, KB인베스트먼트, 스마일게이트인베스트먼트, 유암코-피아이파트너스, 신영증권-BSK인베스트먼트, 우리벤처파트너스, 에이치비인베스트먼트, 이앤벤처파트너스 등이 합류했다.",
+"url": "https://www.venturesquare.net/1040047/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-23",
+"title": "보스반도체, 870억 원 투자 유치"
+}
+},
+{
+"company": "큐스템",
+"round": "SEED",
+"amountText": "22억원",
+"date": "2026-02-20",
+"investors": [
+"퓨처플레이",
+"매쉬업벤처스",
+"한림대학교기술지주",
+"AI엔젤클럽"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 퓨처플레이가 리드 투자자로 참여했으며, 매쉬업벤처스, 한림대학교기술지주, AI엔젤클럽이 공동 투자자로 이름을 올렸다.",
+"url": "https://www.venturesquare.net/1039760/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-20",
+"title": "큐스템, 22억 원 시드 투자 유치"
+}
+},
+{
+"company": "인덱스로보틱스",
+"round": "SEED",
+"amountText": "15억 원",
+"date": "2026-02-20",
+"investors": [
+"퓨처플레이",
+"베이스벤처스",
+"500 Global"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자는 퓨처플레이가 리드했으며, 베이스벤처스와 500 Global이 공동 참여했다.",
+"url": "https://www.venturesquare.net/1039766/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-20",
+"title": "인덱스로보틱스, 15억 원 시드 투자 유치"
+}
+},
+{
+"company": "리솔",
+"round": "BRIDGE",
+"amountText": "30억 원",
+"date": "2026-02-19",
+"investors": [
+"BNK벤처투자",
+"스페이스타임인베스트먼트",
+"수인베스트먼트캐피탈",
+"바인벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드는 BNK벤처투자가 리드 투자자로 참여했으며, 스페이스타임인베스트먼트, 수인베스트먼트캐피탈, 바인벤처스가 후속 투자에 나섰다.",
+"url": "https://www.venturesquare.net/1039449/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-19",
+"title": "리솔, 30억 원 투자 유치.. “전자약 기술 고도화 및 글로벌 확장 추진”"
+}
+},
+{
+"company": "스마트스코어",
+"round": null,
+"amountText": "1,100억 원",
+"date": "2026-02-14",
+"investors": [
+"어펄마캐피탈"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 주 투자 유치 기업 가운데 가장 큰 규모를 기록한 곳은 골프 플랫폼 스마트스코어로 어펄마캐피탈로부터 1,100억 원 규모 전환사채 투자를 확보했다.",
+"url": "https://startuprecipe.co.kr/archives/5806982",
+"outlet": "스타트업레시피",
+"date": "2026-02-14",
+"title": "[이번주투자] 딥테크‧AI 시드 중심 발굴 활발했던 한 주"
+}
+},
+{
+"company": "프로티너",
+"round": "SEED",
+"amountText": null,
+"date": "2026-02-11",
+"investors": [
+"슈미트",
+"마크앤컴퍼니",
+"베이스벤처스",
+"비에이파트너스",
+"엑스퀘어드"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 슈미트, 마크앤컴퍼니, 베이스벤처스, 비에이파트너스, 엑스퀘어드 등이 참여했다.",
+"url": "https://www.venturesquare.net/1038483/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-11",
+"title": "프로티너, 시드 투자 유치"
+}
+},
+{
+"company": "갤럭스",
+"round": "B",
+"amountText": "420억원",
+"date": "2026-02-10",
+"investors": [
+"유안타인베스트먼트",
+"한국산업은행",
+"인터베스트",
+"데일리파트너스-NH투자증권 조합",
+"패스웨이인베스트먼트",
+"SL인베스트먼트",
+"엔코어벤처스-TKG벤처스 조합",
+"스닉픽인베스트먼트",
+"한국투자증권",
+"미래에셋증권"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 시리즈B 투자에는 유안타인베스트먼트, 한국산업은행, 인터베스트, 데일리파트너스-NH투자증권 조합, 패스웨이인베스트먼트, SL인베스트먼트, 엔코어벤처스-TKG벤처스 조합, 스닉픽인베스트먼트, 한국투자증권, 미래에셋증권 등이 참여했다.",
+"url": "https://www.venturesquare.net/1038177/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-10",
+"title": "갤럭스, 420억 원 투자 유치.. “누적 투자금 680억 원”"
+}
+},
+{
+"company": "프리핀스",
+"round": "PRE_A",
+"amountText": "50억 원",
+"date": "2026-02-10",
+"investors": [
+"현대차제로원",
+"신용보증기금",
+"어니스트벤처스",
+"SG오토서비스",
+"쿨리지코너인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 현대차제로원, 신용보증기금, 어니스트벤처스, 고진모터스 계열 SG오토서비스가 신규 투자자로 참여했으며, 기존 투자사 쿨리지코너인베스트먼트가 후속 투자했다.",
+"url": "https://www.venturesquare.net/1038187/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-10",
+"title": "프리핀스, 50억 원 투자 유치"
+}
+},
+{
+"company": "디피니트",
+"round": "SEED",
+"amountText": null,
+"date": "2026-02-10",
+"investors": [
+"한국투자액셀러레이터",
+"중소벤처기업진흥공단"
+],
+"origin": "NEWS",
+"src": {
+"quote": "기업 데이터 통합 AI 플랫폼 DARVIS를 개발하는 스타트업 디피니트(대표 김도환)는 한국투자액셀러레이터와 중소벤처기업진흥공단으로부터 시드 투자를 유치했다고 10일 밝혔다.",
+"url": "https://www.venturesquare.net/1038180/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-10",
+"title": "디피니트, 시드 투자 유치.. “한국투자액셀러레이터-중소벤처기업진흥공단 참여”"
+}
+},
+{
+"company": "그로와이즈",
+"round": null,
+"amountText": null,
+"date": "2026-02-10",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "씨엔티테크(대표 전화성) 는 씨엔티테크 제22호 투자조합을 통해 AI 기반 농업 의사결정지원 및 수직농장 자동화 솔루션을 제공하는 에그테크 기업 그로와이즈(대표 윤영범)에 투자했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1038173/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-10",
+"title": "씨엔티테크, AI 기반 농업 솔루션 기업 ‘그로와이즈’에 투자"
+}
+},
+{
+"company": "폴스타게임즈",
+"round": "BRIDGE",
+"amountText": null,
+"date": "2026-02-10",
+"investors": [
+"유니온투자파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "PC 및 콘솔 플랫폼 기반 협동 액션 RPG ‘프로젝트 타나토스’를 개발 중인 폴스타게임즈(대표 이동규)는 유니온투자파트너스로부터 프리A 브릿지 투자를 유치했다고 10일 밝혔다.",
+"url": "https://www.venturesquare.net/1038140/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-10",
+"title": "폴스타게임즈, 유니온투자파트너스로부터 투자 유치"
+}
+},
+{
+"company": "노아스팜",
+"round": "SEED",
+"amountText": null,
+"date": "2026-02-10",
+"investors": [
+"크릿벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "크릿벤처스㈜(대표 송재준) 는 이달 디지털 헬스케어 스타트업 ‘얼리(Early Health Ltd)’와 푸드테크 스타트업 ‘노아스팜’ 등 딥테크 분야 스타트업 2곳에 시드 투자를 진행했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1038116/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-10",
+"title": "크릿벤처스, ‘얼리·노아스팜’ 2곳에 시드 투자"
+}
+},
+{
+"company": "로보톰",
+"round": null,
+"amountText": null,
+"date": "2026-02-09",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "스타트업 투자 및 액셀러레이터 전문 기업 씨엔티테크 (대표 전화성)는 AIoT(인공지능 사물인터넷) 기반 로보틱스 주거 솔루션 기업 로보톰에 ‘씨엔티테크-디비드림빅투자조합’을 통해 투자를 진행했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1037974/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-09",
+"title": "씨엔티테크, AIoT 로보틱스 주거 솔루션 기업 로보톰에 투자"
+}
+},
+{
+"company": "이노아울",
+"round": null,
+"amountText": null,
+"date": "2026-02-04",
+"investors": [
+"씨엔티테크",
+"DB캐피탈"
+],
+"origin": "NEWS",
+"src": {
+"quote": "씨엔티테크는 RNA 전사체 기반 인공지능 정밀진단 기술을 개발하는 바이오·의료 AI 스타트업 이노아울에 투자를 집행했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1037173/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-04",
+"title": "씨엔티테크, RNA 전사체 기반 의료 AI 스타트업 ‘이노아울’에 투자"
+}
+},
+{
+"company": "메디컬에이아이",
+"round": "STRATEGIC",
+"amountText": null,
+"date": "2026-02-04",
+"investors": [
+"네이버"
+],
+"origin": "NEWS",
+"src": {
+"quote": "의료 인공지능 전문기업 메디컬에이아이가 네이버로부터 전략적 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1037019/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-04",
+"title": "메디컬에이아이, 네이버로부터 전략적 투자 유치"
+}
+},
+{
+"company": "BAT",
+"round": "A",
+"amountText": "75억 원",
+"date": "2026-02-03",
+"investors": [
+"하나증권",
+"케이투인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드에는 하나증권과 케이투인베스트먼트 등 국내 주요 기관 투자자들이 참여했다.",
+"url": "https://www.venturesquare.net/1036673/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-03",
+"title": "BAT, 75억 원 투자 유치"
+}
+},
+{
+"company": "더마트릭스",
+"round": "SEED",
+"amountText": null,
+"date": "2026-02-03",
+"investors": [
+"블루포인트파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "피부 디지털 헬스케어 솔루션 스타트업 더마트릭스(Dermatrix, 대표 김경훈)가 딥테크 액셀러레이터 블루포인트파트너스로부터 시드 투자를 유치했다고 3일 밝혔다.",
+"url": "https://www.venturesquare.net/1036860/",
+"outlet": "벤처스퀘어",
+"date": "2026-02-03",
+"title": "더마트릭스, 블루포인트서 시드 투자 유치"
+}
+},
+{
+"company": "팀카이",
+"round": "SEED",
+"amountText": null,
+"date": "2026-01-29",
+"investors": [
+"스파크랩",
+"뮤렉스파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "글로벌 액셀러레이터 스파크랩은 고객 상담 AI 에이전트 공급 및 운영 기업 팀카이에 시드 투자를 진행했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1035871/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-29",
+"title": "스파크랩, 고객 상담 AI 에이전트 기업 ‘팀카이’에 시드 투자"
+}
+},
+{
+"company": "파블로항공",
+"round": "PRE_IPO",
+"amountText": "110억 원",
+"date": "2026-01-28",
+"investors": [
+"대한항공",
+"LIG넥스원-IBK 캐피털 방산혁신펀드",
+"비하이인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 대한항공, LIG넥스원-IBK 캐피털 방산혁신펀드, 비하이인베스트먼트가 참여했으며, 비하이인베스트먼트는 프리 B 라운드부터 프리 IPO, 이번 프리 IPO 브릿지까지 연속 투자로 장기적 성장을 지원했다.",
+"url": "https://www.venturesquare.net/1035627/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-28",
+"title": "파블로항공, 110억 원 추가 투자 유치.. “누적 자금 1,075억 원”"
+}
+},
+{
+"company": "에이아이브",
+"round": "PRE_A",
+"amountText": "6억 원",
+"date": "2026-01-28",
+"investors": [
+"블루포인트파트너스",
+"로우파트너스",
+"AI엔젤클럽"
+],
+"origin": "NEWS",
+"src": {
+"quote": "분산형 AI 클라우드 스타트업 에이아이브는 블루포인트파트너스, 로우파트너스, AI엔젤클럽으로부터 6억 원 규모의 프리A(Pre-A) 투자를 유치했다고 28일 밝혔다.",
+"url": "https://www.venturesquare.net/1035630/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-28",
+"title": "에이아이브, 6억 원 투자 유치.. “누적 21억 원”"
+}
+},
+{
+"company": "디자인앤프랙티스",
+"round": "A",
+"amountText": "151억 원",
+"date": "2026-01-27",
+"investors": [
+"스톤브릿지",
+"KB인베스트먼트",
+"퓨처플레이",
+"제로원벤처스",
+"LX벤처스",
+"쇼룩 HQ"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 리드 투자사 스톤브릿지를 비롯해 KB인베스트먼트, 퓨처플레이 등 재무적 투자사와 현대자동차 계열 제로원벤처스, LX그룹 계열 LX벤처스, 아랍에미리트 아부다비 소재 글로벌 투자사 쇼룩 HQ 등 국내외 전략적 투자사가 참여했다.",
+"url": "https://www.venturesquare.net/1035303/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-27",
+"title": "디자인앤프랙티스, 151억 원 투자 유치"
+}
+},
+{
+"company": "이숲컴퍼니",
+"round": "SEED",
+"amountText": null,
+"date": "2026-01-27",
+"investors": [
+"매쉬업벤처스",
+"테일벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 기반 이커머스 M&A 중개 플랫폼 ‘비즈토스’를 개발·운영하는 이숲컴퍼니(대표 이상철)는 매쉬업벤처스와 테일벤처스로부터 시드 투자를 유치했다고 27일 밝혔다.",
+"url": "https://www.venturesquare.net/1035271/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-27",
+"title": "매쉬업벤처스, AI 기반 이커머스 M&A 플랫폼 ‘비즈토스’에 시드 투자"
+}
+},
+{
+"company": "에일릿",
+"round": null,
+"amountText": "3억 원",
+"date": "2026-01-27",
+"investors": [
+"경남창조경제혁신센터"
+],
+"origin": "NEWS",
+"src": {
+"quote": "경남창조경제혁신센터 는 진주시에 본사를 둔 실물자산 기반 AI 감정 기술 스타트업 에일릿에 3억 원 규모의 초기 투자를 진행하고, 중소벤처기업부의 기술창업 지원 프로그램인 프리팁스에 최종 선정돼 협약을 체결했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1035439/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-27",
+"title": "경남창조경제혁신센터, AI 실물자산 감정 스타트업 ‘에일릿’에 3억 원 투자"
+}
+},
+{
+"company": "포인트브레이크",
+"round": "SEED",
+"amountText": null,
+"date": "2026-01-27",
+"investors": [
+"알토스벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "스킨케어 브랜드 ‘bttr(비티티알)’을 운영하는 주식회사 포인트브레이크(대표 손호철)는 알토스벤처스로부터 시드 투자를 유치했다고 27일 밝혔다.",
+"url": "https://www.venturesquare.net/1035279/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-27",
+"title": "포인트브레이크, 알토스벤처스로부터 시드 투자 유치"
+}
+},
+{
+"company": "퍼스트바이오테라퓨틱스",
+"round": "D_PLUS",
+"amountText": "317억 원",
+"date": "2026-01-26",
+"investors": [
+"스마일게이트인베스트먼트",
+"구름인베스트먼트 더블캐피탈 조합",
+"리가켐바이오사이언스",
+"안다인베스트먼트파트너스",
+"데일리파트너스",
+"미래에셋투자증권",
+"CKD창업투자",
+"안다자산운용",
+"우리투자증권",
+"원티드랩파트너스",
+"한국투자증권"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이와 함께 안다인베스트먼트파트너스가 후속 투자에 나섰으며, 데일리파트너스, 미래에셋투자증권, CKD창업투자, 안다자산운용, 우리투자증권, 원티드랩파트너스, 한국투자증권 등 신규 투자사들이 투자에 참여했다.",
+"url": "https://www.venturesquare.net/1034860/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-26",
+"title": "퍼스트바이오테라퓨틱스, 317억 원 투자 유치 완료"
+}
+},
+{
+"company": "르몽",
+"round": "PRE_A",
+"amountText": "10억원",
+"date": "2026-01-21",
+"investors": [
+"은행권청년창업재단 디캠프",
+"블루포인트파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "외식업 AI 전문 기업 르몽은 은행권청년창업재단 디캠프 와 블루포인트파트너스 로부터 총 10억원 규모의 프리 A(Pre-A) 투자를 유치했다고 21일 밝혔다.",
+"url": "https://www.venturesquare.net/1033962/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-21",
+"title": "르몽, 10억 원 투자 유치.. “디캠프-블루포인트파트너스 참여”"
+}
+},
+{
+"company": "엔포러스",
+"round": "SEED",
+"amountText": null,
+"date": "2026-01-21",
+"investors": [
+"포스코홀딩스",
+"블루포인트파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "포스코홀딩스와 블루포인트파트너스는 법인 설립과 동시에 시드 투자를 집행했으며, 향후 엔포러스의 지속적인 성장을 위한 지원을 이어갈 계획이다.",
+"url": "https://www.venturesquare.net/1033966/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-21",
+"title": "블루포인트, 포스코홀딩스와 수소 스타트업 ‘엔포러스’ 공동 설립 투자"
+}
+},
+{
+"company": "두리컴퍼니",
+"round": "SEED",
+"amountText": null,
+"date": "2026-01-21",
+"investors": [
+"더벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "초기 스타트업 전문 투자사 더벤처스(대표 김철우) 가 중금속 오염으로부터 안전한 영유아식 브랜드 ‘BARI’를 운영하는 두리컴퍼니(대표 허수빈)에 시드 투자를 집행했다고 21일 밝혔다.",
+"url": "https://www.venturesquare.net/1034031/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-21",
+"title": "더벤처스, 영유아식 브랜드 ‘BARI’ 운영사 두리컴퍼니에 시드 투자"
+}
+},
+{
+"company": "다다닥헬스케어",
+"round": "BRIDGE",
+"amountText": null,
+"date": "2026-01-20",
+"investors": [
+"MYSC",
+"더웰스인베스트먼트",
+"비티비벤처스",
+"서울대학교기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자는 MYSC와 더웰스인베스트먼트가 운용하는 코리아임팩트스케일업 투자조합을 통해 집행됐으며, 비티비벤처스, 서울대학교기술지주 등 다수 투자사가 참여했다.",
+"url": "https://www.venturesquare.net/1033790/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-20",
+"title": "다다닥헬스케어, MYSC 등으로부터 시드브릿지 투자 유치"
+}
+},
+{
+"company": "모프시스템즈",
+"round": "SEED",
+"amountText": null,
+"date": "2026-01-20",
+"investors": [
+"매쉬업벤처스",
+"500글로벌"
+],
+"origin": "NEWS",
+"src": {
+"quote": "방위 산업 및 미국 제조업 데이터 통합 플랫폼 개발사 모프시스템즈는 매쉬업벤처스 와 500글로벌 로부터 프리시드 투자를 유치했다고 20일 밝혔다.",
+"url": "https://www.venturesquare.net/1033671/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-20",
+"title": "모프시스템즈, 프리시드 투자 유치.. “매쉬업벤처스-500글로벌 참여”"
+}
+},
+{
+"company": "에니아이",
+"round": "BRIDGE",
+"amountText": "400만 달러",
+"date": "2026-01-20",
+"investors": [
+"한국산업은행"
+],
+"origin": "NEWS",
+"src": {
+"quote": "로봇 키친 스타트업 에니아이(대표 황건필)가 한국산업은행(KDB)으로부터 400만 달러(약 58억 원) 규모의 프리 시리즈 A 브릿지 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1033752/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-20",
+"title": "에니아이, KDB로부터 400만 달러 투자 유치"
+}
+},
+{
+"company": "이노서스",
+"round": "A",
+"amountText": "142억원",
+"date": "2026-01-20",
+"investors": [
+"알토스벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "미용 의료기기 스타트업 이노서스(대표 심재용)는 알토스벤처스 등을 포함한 투자사로부터 총 142억원 규모의 시리즈A 투자를 유치했다고 20일 밝혔다.",
+"url": "https://www.venturesquare.net/1033641/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-20",
+"title": "이노서스, 142억 원 투자 유치"
+}
+},
+{
+"company": "낭만아지트",
+"round": "SEED",
+"amountText": null,
+"date": "2026-01-19",
+"investors": [
+"인포뱅크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "낭만아지트는 인포뱅크로부터 시드 투자를 유치하며 재무적 기반을 강화했으며, 중소벤처기업부의 기술창업 지원사업인 TIPS에 최종 선정돼 기술력과 성장 가능성을 동시에 입증했다.",
+"url": "https://www.mt.co.kr/industry/2026/01/19/2026011915505283921",
+"outlet": "머니투데이",
+"date": "2026-01-19",
+"title": "IBK창공 부산 13기·UNIST캠프 7기, 총 81.5억 원 투자 유치 성과 - 머니투데이"
+}
+},
+{
+"company": "에스와이유",
+"round": "SEED",
+"amountText": "8억 원",
+"date": "2026-01-15",
+"investors": [
+"선보엔젤파트너스",
+"시리즈벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "부산창조경제혁신센터는 우수 보육기업인 AI 에이전트 기반 업무자동화 플랫폼 기업 ㈜에스와이유가 선보엔젤파트너스와 시리즈벤처스로부터 총 8억 원 규모의 시드 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1033001/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-15",
+"title": "에스와이유, 8억 원 시드 투자 유치"
+}
+},
+{
+"company": "윔",
+"round": null,
+"amountText": null,
+"date": "2026-01-15",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "씨엔티테크(대표 전화성) 가 Physical AI 구현을 위한 통합 로봇 제어 플랫폼을 개발하는 주식회사 윔(대표 전우진)에 투자했다고 15일 밝혔다.",
+"url": "https://www.venturesquare.net/1032946/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-15",
+"title": "씨엔티테크, AI 로봇 제어 플랫폼 개발사 ‘윔’에 투자"
+}
+},
+{
+"company": "아워스팟",
+"round": null,
+"amountText": null,
+"date": "2026-01-15",
+"investors": [
+"서울대기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "서울대기술지주(대표 목승환)가 초등 돌봄 솔루션 기업 아워스팟(대표 장지혜, 윤홍석)에 투자했다고 15일 밝혔다.",
+"url": "https://www.venturesquare.net/1032875/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-15",
+"title": "서울대기술지주, 초등 돌봄 솔루션 ‘아워스팟’에 투자"
+}
+},
+{
+"company": "콕스웨이브",
+"round": "PRE_A",
+"amountText": "70억 원",
+"date": "2026-01-14",
+"investors": [
+"L&S 벤처캐피탈",
+"KB인베스트먼트",
+"현대기술투자",
+"현대자동차 제로원벤처스",
+"산은캐피탈"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 L&S 벤처캐피탈이 리드 투자자로 참여했으며, KB인베스트먼트, 현대기술투자, 현대자동차 제로원벤처스, 산은캐피탈 등이 신규 투자자로 참여했다.",
+"url": "https://www.venturesquare.net/1032568/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-14",
+"title": "콕스웨이브, 70억 원 투자 유치"
+}
+},
+{
+"company": "아이피텍",
+"round": null,
+"amountText": null,
+"date": "2026-01-14",
+"investors": [
+"케이그라운드벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "IP 수익화 전문기업 아이피텍(IPTECH, 대표 한치원)이 케이그라운드벤처스(KGV, 대표 조남훈)로부터 ‘IP 생애 주기 기반 수익화 시스템’에 대한 투자 유치를 완료했다고 14일 밝혔다.",
+"url": "https://www.venturesquare.net/1032600/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-14",
+"title": "아이피텍, 케이그라운드벤처스로부터 혁신 IP 펀드 투자 유치"
+}
+},
+{
+"company": "엘바",
+"round": "SEED",
+"amountText": null,
+"date": "2026-01-14",
+"investors": [
+"시리즈벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "동남권 특화 액셀러레이터 시리즈벤처스는 시각적 피드백 기반 영상 수정 생성형 AI 기술을 개발하는 ㈜엘바(ELBA)에 시드 투자를 완료했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1032554/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-14",
+"title": "시리즈벤처스, 영상 수정 생성형 AI 기업 ‘엘바’에 시드 투자"
+}
+},
+{
+"company": "웨이크",
+"round": "PRE_A",
+"amountText": null,
+"date": "2026-01-12",
+"investors": [
+"더벤처스",
+"시그나이트파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 더벤처스를 비롯해 신세계그룹 CVC인 시그나이트파트너스가 공동 투자자로 참여했다.",
+"url": "https://www.venturesquare.net/1031969/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-12",
+"title": "더벤처스, 대체커피 브랜드 산스 운영사 ‘웨이크’에 투자"
+}
+},
+{
+"company": "SDT",
+"round": null,
+"amountText": "300억 원",
+"date": "2026-01-12",
+"investors": [
+"프랙시스캐피탈파트너스",
+"NH투자증권"
+],
+"origin": "NEWS",
+"src": {
+"quote": "양자기술 전문기업 SDT는 사모펀드 운용사 프랙시스캐피탈파트너스와 NH투자증권으로부터 총 300억 원 규모의 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1031956/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-12",
+"title": "SDT, 300억 원 투자 유치"
+}
+},
+{
+"company": "플로라운지",
+"round": "PRE_A",
+"amountText": null,
+"date": "2026-01-12",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "씨엔티테크㈜ 가 화훼 유통 혁신 스타트업 주식회사 플로라운지에 Pre-A 후속 투자를 단행했다.",
+"url": "https://www.venturesquare.net/1032070/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-12",
+"title": "씨엔티테크, 화훼 유통 스타트업 ‘플로라운지’에 후속 투자"
+}
+},
+{
+"company": "어피닛",
+"round": null,
+"amountText": null,
+"date": "2026-01-09",
+"investors": [
+"빅무브벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "빅무브벤처스(대표 정훈재) 는 인도 핀테크 솔루션 ‘트루밸런스’를 운영하는 스타트업 어피닛(대표 이철원)에 투자를 집행했다고 9일 밝혔다.",
+"url": "https://www.venturesquare.net/1031681/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-09",
+"title": "빅무브벤처스, 인도 핀테크 스타트업 어피닛에 투자"
+}
+},
+{
+"company": "펩",
+"round": "SEED",
+"amountText": "10억원",
+"date": "2026-01-09",
+"investors": [
+"크릿벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "크릿벤처스 는 하이브리드 캐주얼 게임 개발사 펩에 10억원 규모의 시드 투자를 진행했다고 9일 밝혔다.",
+"url": "https://www.venturesquare.net/1031669/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-09",
+"title": "크릿벤처스, 하이브리드 캐주얼 게임사 ‘펩’에 10억 원 시드 투자"
+}
+},
+{
+"company": "한국딥러닝",
+"round": "A",
+"amountText": "120억 원",
+"date": "2026-01-08",
+"investors": [
+"트랜스링크인베스트먼트",
+"SV인베스트먼트",
+"산업은행"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 트랜스링크인베스트먼트가 리드 투자자로 참여했으며, SV인베스트먼트가 주요 공동 투자자로 함께했다.",
+"url": "https://www.venturesquare.net/1031399/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-08",
+"title": "한국딥러닝, 120억 원 투자 유치 완료"
+}
+},
+{
+"company": "크레온유니티",
+"round": null,
+"amountText": "300억원",
+"date": "2026-01-08",
+"investors": [
+"IBK벤처투자",
+"SGA솔루션즈"
+],
+"origin": "NEWS",
+"src": {
+"quote": "IBK벤처투자, 크레온유니티에 300억원 투자",
+"url": "https://www.smarttoday.co.kr/ko-kr/articles/100657",
+"outlet": "스마트투데이",
+"date": "2026-01-08",
+"title": "IBK벤처투자, 크레온유니티에 300억원 투자"
+}
+},
+{
+"company": "요양의정석",
+"round": "SEED",
+"amountText": null,
+"date": "2026-01-08",
+"investors": [
+"서울대기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "데이터 기반 시니어 테크 스타트업 ‘요양의정석’(대표 조민지)이 서울대기술지주로부터 시드 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1031436/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-08",
+"title": "요양의정석, 서울대기술지주로부터 시드 투자 유치"
+}
+},
+{
+"company": "커버써먼",
+"round": null,
+"amountText": null,
+"date": "2026-01-08",
+"investors": [
+"인터베스트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "라이프스타일 테크 기업 ㈜커버써먼(대표 이재호)이 기존 투자사 인터베스트로부터 후속 투자(Follow-on)를 유치했다고 8일 밝혔다.",
+"url": "https://www.venturesquare.net/1031380/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-08",
+"title": "커버써먼, 인터베스트로부터 후속 투자 유치"
+}
+},
+{
+"company": "열다컴퍼니",
+"round": "SEED",
+"amountText": null,
+"date": "2026-01-07",
+"investors": [
+"서울대기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "정리수납 기반 구독형 홈케어 플랫폼 ‘ 열다 ’를 운영하는 열다컴퍼니(대표 임찬솔)가 서울대 기술지주로부터 시드 투자를 유치했다고 7일 밝혔다.",
+"url": "https://www.venturesquare.net/1031183/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-07",
+"title": "열다컴퍼니, 서울대기술지주로부터 시드 투자 유치"
+}
+},
+{
+"company": "팝업스튜디오",
+"round": "SEED",
+"amountText": "15억 원",
+"date": "2026-01-07",
+"investors": [
+"트랜스링크 인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "글로벌 바이브코더를 위한 개발 인프라와 커뮤니티를 구축하는 팝업스튜디오(POPUP STUDIO PTE. LTD., 대표 김태형)는 트랜스링크 인베스트먼트로부터 시드(Seed) 투자를 유치했다고 7일 밝혔다.",
+"url": "https://www.venturesquare.net/1031157/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-07",
+"title": "팝업스튜디오, 15억 원 시드 투자 유치"
+}
+},
+{
+"company": "위드포인츠",
+"round": "PRE_A",
+"amountText": "15억원",
+"date": "2026-01-06",
+"investors": [
+"크릿벤처스",
+"퓨처플레이",
+"위벤처스",
+"은행권청년창업재단(디캠프)"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드에는 퓨처플레이, 위벤처스, 은행권청년창업재단(디캠프) 등이 공동으로 참여했으며, 총 투자금은 40억원이다.",
+"url": "https://www.venturesquare.net/1030924/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-06",
+"title": "크릿벤처스, 위드포인츠에 15억 원 투자"
+}
+},
+{
+"company": "얼맥당",
+"round": null,
+"amountText": null,
+"date": "2026-01-06",
+"investors": [
+"스타에셋파트너스",
+"와이앤아처"
+],
+"origin": "NEWS",
+"src": {
+"quote": "국내 F&B 프랜차이즈 전문 투자사 스타에셋파트너스㈜는 국내 대표 액셀러레이터 와이앤아처㈜와 공동 운용하는 ‘케이푸드스타 SAP-YNA 개인투자조합 제1호’를 통해 스몰비어 프랜차이즈 얼맥당에 투자를 완료했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1030938/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-06",
+"title": "얼맥당, 스타에셋파트너스·와이앤아처로부터 투자 유치"
+}
+},
+{
+"company": "엘피지오웰니스",
+"round": null,
+"amountText": "1억 원",
+"date": "2026-01-05",
+"investors": [
+"스타에셋파트너스",
+"와이앤아처"
+],
+"origin": "NEWS",
+"src": {
+"quote": "국내 F&B·뷰티 전문 투자사 스타에셋파트너스㈜는 액셀러레이터 와이앤아처㈜와 공동 운용 중인 ‘케이푸드스타 SAP-YNA 개인투자조합 제1호’를 통해 비침습 테크 기반 메디컬 뷰티 기업 ㈜엘피지오웰니스에 1억 원을 투자했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1030608/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-05",
+"title": "엘피지오웰니스, 스타에셋파트너스·와이앤아처로부터 1억 원 투자 유치"
+}
+},
+{
+"company": "엔라이튼",
+"round": null,
+"amountText": "300억 원",
+"date": "2026-01-05",
+"investors": [
+"템플턴하나자산운용"
+],
+"origin": "NEWS",
+"src": {
+"quote": "투자금은 템플턴하나자산운용이 운용하는 펀드를 통해 집행된다.",
+"url": "https://www.venturesquare.net/1030649/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-05",
+"title": "엔라이튼, 300억 원 신규 투자 유치"
+}
+},
+{
+"company": "주미당",
+"round": "PRE_A",
+"amountText": "55억 원",
+"date": "2026-01-02",
+"investors": [
+"알바트로스인베스트먼트",
+"위벤처스",
+"인터밸류파트너스",
+"비하이인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 알바트로스인베스트먼트, 위벤처스, 인터밸류파트너스, 비하이인베스트먼트가 참여했다.",
+"url": "https://www.venturesquare.net/1030380/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-02",
+"title": "주미당, 55억 원 투자 유치"
+}
+},
+{
+"company": "십일리터",
+"round": "BRIDGE",
+"amountText": null,
+"date": "2026-01-02",
+"investors": [
+"기술보증기금",
+"AC패스파인더"
+],
+"origin": "NEWS",
+"src": {
+"quote": "반려동물 토털 건강관리 솔루션 ‘라이펫’을 운영하는 스타트업 십일리터가 기술보증기금과 AC패스파인더로부터 프리 시리즈A 브릿지 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1030364/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-02",
+"title": "십일리터, 투자 유치.. “누적 투자 유치액 20억 원 돌파”"
+}
+},
+{
+"company": "테스티파이",
+"round": "SEED",
+"amountText": "1억 원",
+"date": "2026-01-02",
+"investors": [
+"경기창조경제혁신센터"
+],
+"origin": "NEWS",
+"src": {
+"quote": "생성형 AI 기반 소프트웨어 품질보증(QA) 솔루션 스타트업 주식회사 테스티파이가 (재)경기창조경제혁신센터로부터 1억 원 규모의 시드 투자를 유치하고, 이를 연계로 중소벤처기업부의 기술창업 지원 프로그램인 팁스(TIPS)에 최종 선정됐다.",
+"url": "https://www.venturesquare.net/1030252/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-02",
+"title": "테스티파이, 경기창조경제혁신센터 투자 유치 및 팁스 선정"
+}
+},
+{
+"company": "어니스트AI",
+"round": null,
+"amountText": "144억 원",
+"date": "2026-01-01",
+"investors": [
+"AAK",
+"아톤"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드는 글로벌 패밀리오피스 투자사 AAK가 리드 투자자로 참여해 주도했으며, 기존 주주인 핀테크 보안 기업 아톤이 후속 투자를 단행했다.",
+"url": "https://www.venturesquare.net/1029999/",
+"outlet": "벤처스퀘어",
+"date": "2026-01-01",
+"title": "어니스트AI, 144억 원 투자 유치"
+}
+},
+{
+"company": "엠바스",
+"round": null,
+"amountText": "3억 원",
+"date": "2025-12-31",
+"investors": [
+"부산대학교기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "부산창조경제혁신센터(대표이사 김용우, 이하 부산창경)는 보육기업 주식회사 엠바스(대표이사 김정현, 이하 엠바스)가 부산대학교기술지주로부터 3억 원 투자금을 유치하며 본격적인 시장 진출에 나선다고 밝혔다.",
+"url": "https://www.venturesquare.net/1030131/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-31",
+"title": "엠바스, 부산대학교기술지주로부터 3억 원 투자 유치"
+}
+},
+{
+"company": "산군",
+"round": "A",
+"amountText": null,
+"date": "2025-12-30",
+"investors": [
+"현대투자파트너스",
+"에이치지이니셔티브(HGI)",
+"스트롱벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "건설 빅데이터 플랫폼 ‘산업의역군’을 운영하는 산군은 현대투자파트너스가 주도하고 에이치지이니셔티브(HGI), 미국계 벤처캐피탈 스트롱벤처스가 참여한 시리즈 A 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1029646/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-30",
+"title": "산군, 투자 유치.. “건설 빅데이터 플랫폼 고도화 추진”"
+}
+},
+{
+"company": "호야랩",
+"round": "SEED",
+"amountText": null,
+"date": "2025-12-30",
+"investors": [
+"씨앤벤처파트너스",
+"와우파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "유전자 편집 분야 바이오 스타트업 호야랩(HoyaLab, 대표 유현)이 씨앤벤처파트너스와 와우파트너스로부터 시드 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1029865/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-30",
+"title": "호야랩, 시드 투자 유치 및 팁스 프로그램 선정"
+}
+},
+{
+"company": "소서릭스",
+"round": null,
+"amountText": null,
+"date": "2025-12-30",
+"investors": [
+"네이버 D2SF"
+],
+"origin": "NEWS",
+"src": {
+"quote": "네이버 D2SF 가 자율형 AI 홈 솔루션 스타트업 소서릭스(Sorcerics, 대표 류현종)에 신규 투자했다고 30일 밝혔다.",
+"url": "https://www.venturesquare.net/1029740/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-30",
+"title": "네이버 D2SF, 자율형 AI 홈 스타트업 ‘소서릭스’에 투자"
+}
+},
+{
+"company": "라이드플럭스",
+"round": "PRE_IPO",
+"amountText": "200억 원",
+"date": "2025-12-29",
+"investors": [
+"에이티넘인베스트먼트",
+"산업은행"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 기존 주주인 에이티넘인베스트먼트가 100억 원을 추가 투자했으며, 신규 투자자로 산업은행이 100억 원을 출자했다.",
+"url": "https://www.venturesquare.net/1029433/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-29",
+"title": "라이드플럭스, 프리 IPO서 200억 원 선제 확보.. “누적 투자 752억 원”"
+}
+},
+{
+"company": "소담소담",
+"round": "PRE_A",
+"amountText": null,
+"date": "2025-12-26",
+"investors": [
+"MYSC",
+"기술보증기금",
+"크립톤"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자는 MYSC가 운용하는 엑스트라마일 라이콘 펀드를 통해 집행되었으며, 기술보증기금과 크립톤도 함께 참여했다.",
+"url": "https://www.venturesquare.net/1029274/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-26",
+"title": "소담소담, MYSC서 투자 유치"
+}
+},
+{
+"company": "무인화연구소",
+"round": null,
+"amountText": null,
+"date": "2025-12-26",
+"investors": [
+"MYSC"
+],
+"origin": "NEWS",
+"src": {
+"quote": "무인 스터디카페 앤딩스터디카페와 독립형 공유오피스 앤딩스페이스를 운영하는 무인화연구소는 임팩트 투자사 MYSC로부터 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1029249/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-26",
+"title": "무인화연구소, MYSC로부터 투자 유치"
+}
+},
+{
+"company": "프로스앤코",
+"round": "SEED",
+"amountText": null,
+"date": "2025-12-26",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "씨엔티테크 는 저압축 골프공 브랜드 ‘T-CORE’를 전개하는 프로스앤코에 시드 투자를 진행했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1029257/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-26",
+"title": "씨엔티테크, 저압축 골프공 브랜드 ‘프로스앤코’에 시드 투자"
+}
+},
+{
+"company": "인티그레이션",
+"round": null,
+"amountText": "275억 원",
+"date": "2025-12-24",
+"investors": [
+"알토스벤처스",
+"TBT"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드는 알토스벤처스가 리드하고 TBT가 참여했다.",
+"url": "https://www.venturesquare.net/1021622/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-24",
+"title": "인티그레이션, 275억 원 투자 유치 완료"
+}
+},
+{
+"company": "펩티르나테라퓨틱스",
+"round": "SEED",
+"amountText": null,
+"date": "2025-12-24",
+"investors": [
+"와우파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "siRNA 약물전달체 개발 기업 펩티르나테라퓨틱스(Peptirna Therapeutics)가 와우파트너스로부터 시드 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1021688/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-24",
+"title": "펩티르나테라퓨틱스, 와우파트너스로부터 시드 투자 유치"
+}
+},
+{
+"company": "드래프타입",
+"round": "A",
+"amountText": null,
+"date": "2025-12-24",
+"investors": [
+"일신창업투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "빅데이터·AI 기반 종합 광고 솔루션 기업 ㈜드래프타입(대표 김대희)이 일신창업투자로부터 신규 투자를 유치하며 시리즈 A 라운드를 마무리했다고 24일 밝혔다.",
+"url": "https://www.venturesquare.net/1021639/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-24",
+"title": "드래프타입, 일신창업투자로부터 투자 유치 완료"
+}
+},
+{
+"company": "메이사",
+"round": "PRE_IPO",
+"amountText": "100억 원",
+"date": "2025-12-23",
+"investors": [
+"LIG넥스원-IBK캐피탈 방산혁신 펀드",
+"GVA자산운용",
+"NH헤지자산운용",
+"페인터즈앤벤처스",
+"비전에쿼티파트너스",
+"트라이앵글파트너스",
+"아이디벤처스",
+"지앤텍벤처투자",
+"키움증권"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 프리 IPO 라운드에는 LIG넥스원-IBK캐피탈 방산혁신 펀드, GVA자산운용, NH헤지자산운용, 페인터즈앤벤처스, 비전에쿼티파트너스, 트라이앵글파트너스, 아이디벤처스 등 다수의 신규 투자자가 참여했다.",
+"url": "https://www.venturesquare.net/1021441/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-23",
+"title": "메이사, 100억 원 투자 유치 완료"
+}
+},
+{
+"company": "뉴타입인더스트리즈",
+"round": "SEED",
+"amountText": null,
+"date": "2025-12-23",
+"investors": [
+"블루포인트파트너스",
+"더넥스트랩",
+"명신정보통신"
+],
+"origin": "NEWS",
+"src": {
+"quote": "방위산업 AI 스타트업 뉴타입인더스트리즈는 딥테크 액셀러레이터 블루포인트파트너스와 더넥스트랩, 명신정보통신으로부터 시드 투자를 유치했다고 23일 밝혔다.",
+"url": "https://www.venturesquare.net/1021362/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-23",
+"title": "뉴타입인더스트리즈, 시드 투자 유치.. “블루포인트파트너스-더넥스트랩 등 참여”"
+}
+},
+{
+"company": "애즈위메이크",
+"round": "C",
+"amountText": null,
+"date": "2025-12-22",
+"investors": [
+"솔루엠",
+"엑스플로인베스트먼트",
+"플랜에이치벤처스",
+"한국대안투자자산운용",
+"HGI"
+],
+"origin": "NEWS",
+"src": {
+"quote": "투자 라운드에는 전략적 투자자(SI)로 솔루엠, 엑스플로인베스트먼트, 플랜에이치벤처스가 참여했으며, 재무적 투자자로 한국대안투자자산운용이 참여했다.",
+"url": "https://www.venturesquare.net/1021173/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-22",
+"title": "애즈위메이크, 투자 유치.. “큐마켓 사업 확장 본격화”"
+}
+},
+{
+"company": "캐럿티브",
+"round": "SEED",
+"amountText": null,
+"date": "2025-12-19",
+"investors": [
+"미래과학기술지주",
+"벤처스퀘어"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 코딩 파트너 ‘캐럿(Caret)’ 개발사 주식회사 캐럿티브(대표 김기환)가 4대 과기특성화대학 기술지주사인 미래과학기술지주 와 창업 액셀러레이터 벤처스퀘어 로부터 시드 투자를 유치했다고 18일 밝혔다.",
+"url": "https://www.venturesquare.net/1020839/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-19",
+"title": "캐럿, 시드 투자 유치.. “미래과학기술지주-벤처스퀘어 참여”"
+}
+},
+{
+"company": "피키",
+"round": "A",
+"amountText": null,
+"date": "2025-12-18",
+"investors": [
+"한리버파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "글로벌 K-뷰티 커뮤니티 서비스 피키는 글로벌 벤처캐피털 한리버파트너스로부터 시리즈A 투자를 유치했다고 18일 밝혔다.",
+"url": "https://www.venturesquare.net/1020468/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-18",
+"title": "피키, 한리버파트너스로부터 투자 유치"
+}
+},
+{
+"company": "긴트",
+"round": "PRE_IPO",
+"amountText": "145억원",
+"date": "2025-12-17",
+"investors": [
+"피티인도애그리텍인베스트먼트",
+"LIG넥스원",
+"IBK캐피탈",
+"플랜에이치벤처스",
+"엑스플로인베스트먼트",
+"한국산업은행",
+"빌랑스인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "긴트의 인도네시아 진출을 지원 중인 인도네시아 투자사 피티인도애그리텍인베스트먼트(PT. Indo Agritech Investment)가 투자에 참여했으며, LIG넥스원과 IBK캐피탈은 공동으로 조성한 ‘LIG넥스원-IBK캐피탈 방산혁신 신기술투자조합 제1호’를 통해 투자했다.",
+"url": "https://www.venturesquare.net/1020177/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-17",
+"title": "긴트, 145억 원 투자 유치"
+}
+},
+{
+"company": "픽스업헬스",
+"round": "SEED",
+"amountText": null,
+"date": "2025-12-17",
+"investors": [
+"한국투자엑셀러레이터",
+"시너지IB투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 기반 원격 치료 모니터링(Remote Therapeutic Monitoring·RTM) 스타트업 ㈜픽스업헬스는 한국투자엑셀러레이터와 시너지IB투자로부터 시드 투자를 유치했다고 17일 밝혔다.",
+"url": "https://www.venturesquare.net/1020238/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-17",
+"title": "픽스업헬스, 시드 투자 유치"
+}
+},
+{
+"company": "아크리얼",
+"round": "PRE_A",
+"amountText": "80억 원",
+"date": "2025-12-16",
+"investors": [
+"DSC인베스트먼트",
+"SDB인베스트먼트",
+"슈미트",
+"수인베스트먼트캐피탈"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 헬스케어 기업 아크리얼(대표 전승현) 은 DSC인베스트먼트, SDB인베스트먼트, 슈미트, 수인베스트먼트캐피탈로부터 총 80억 원 규모의 프리시리즈A 투자를 유치했다고 16일 밝혔다.",
+"url": "https://www.venturesquare.net/1019955/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-16",
+"title": "아크리얼, 80억 원 투자 유치"
+}
+},
+{
+"company": "로그프레소",
+"round": "B",
+"amountText": "160억 원",
+"date": "2025-12-16",
+"investors": [
+"KB인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 시리즈B 투자에는 기존 투자자인 KB인베스트먼트를 포함한 다수 신규 투자자가 참여했으며, 로그프레소의 기술 경쟁력과 글로벌 성장 잠재력이 높게 평가됐다.",
+"url": "https://www.venturesquare.net/1019960/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-16",
+"title": "로그프레소, 160억 원 투자 유치"
+}
+},
+{
+"company": "퓨어스페이스",
+"round": "A",
+"amountText": "60억 원",
+"date": "2025-12-16",
+"investors": [
+"알토스벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "신선식품 유통기한 연장 기술을 보유한 퓨어스페이스(PURESPACE, 대표 이선영)가 실리콘밸리 기반 벤처캐피탈 알토스벤처스로부터 한화 60억 원 규모의 시리즈A 투자를 유치했다고 16일 밝혔다.",
+"url": "https://www.venturesquare.net/1019914/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-16",
+"title": "퓨어스페이스, 알토스벤처스로부터 60억 원 투자 유치"
+}
+},
+{
+"company": "플렛디스",
+"round": null,
+"amountText": "100억원",
+"date": "2025-12-15",
+"investors": [
+"IDV벤처스",
+"JB우리캐피탈",
+"미래에셋벤처투자",
+"보광인베스트먼트",
+"서울투자파트너스",
+"유비쿼스인베스트먼트",
+"케이앤투자파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 IDV벤처스, JB우리캐피탈, 미래에셋벤처투자, 보광인베스트먼트, 서울투자파트너스, 유비쿼스인베스트먼트, 케이앤투자파트너스 등이 참여했다.",
+"url": "https://www.venturesquare.net/1019742/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-15",
+"title": "플렛디스, 100억 원 투자 유치"
+}
+},
+{
+"company": "휴먼스케이프",
+"round": "BRIDGE",
+"amountText": "50억 원",
+"date": "2025-12-15",
+"investors": [
+"네이버",
+"한국투자파트너스",
+"대웅인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드에는 네이버가 신규 투자자로 참여했으며, 기존 투자사인 한국투자파트너스 싱가포르 법인과 대웅제약 관계사인 대웅인베스트먼트도 함께했다.",
+"url": "https://www.venturesquare.net/1019690/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-15",
+"title": "휴먼스케이프, 50억 원 브릿지 투자 유치"
+}
+},
+{
+"company": "슈퍼브에이아이",
+"round": "PRE_IPO",
+"amountText": "140억 원",
+"date": "2025-12-15",
+"investors": [
+"한화자산운용",
+"포스코기술투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 한화자산운용 벤처 펀드와 포스코기술투자 등이 참여했으며, 이를 통해 슈퍼브에이아이의 누적 투자 유치 금액은 630억 원에 이르렀다.",
+"url": "https://www.venturesquare.net/1019683/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-15",
+"title": "슈퍼브에이아이, 140억 원 투자 유치 완료"
+}
+},
+{
+"company": "키뮤스튜디오",
+"round": "PRE_A",
+"amountText": null,
+"date": "2025-12-11",
+"investors": [
+"가이아벤처파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "키뮤스튜디오(대표 남장원)가 가이아벤처파트너스(GAIA Venture Partners LLC)로부터 Pre A 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1019148/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-11",
+"title": "키뮤스튜디오, 가이아벤처파트너스로부터 투자 유치"
+}
+},
+{
+"company": "뉴빌리티",
+"round": "B",
+"amountText": "251억 원",
+"date": "2025-12-10",
+"investors": [
+"한국산업은행",
+"인비저닝파트너스",
+"아이씨에프"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 한국산업은행, 인비저닝파트너스 등 국내 주요 투자 기관과 글로벌 창업가들이 참여했다.",
+"url": "https://www.venturesquare.net/1018909/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-10",
+"title": "뉴빌리티, 251억 원 투자 유치"
+}
+},
+{
+"company": "세이브더팜즈",
+"round": "SEED",
+"amountText": null,
+"date": "2025-12-10",
+"investors": [
+"인포뱅크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "그린바이오 스타트업 세이브더팜즈가 인포뱅크의 ‘미래 환경혁신 기술펀드’를 통해 시드 투자를 유치했다고 10일 밝혔다.",
+"url": "https://www.venturesquare.net/1019074/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-10",
+"title": "세이브더팜즈, ‘인포뱅크 미래 환경혁신 기술펀드’로 시드 투자 유치"
+}
+},
+{
+"company": "호두랩스",
+"round": null,
+"amountText": null,
+"date": "2025-12-10",
+"investors": [
+"블루포인트파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "에듀테크 기업 호두랩스는 AI 음성 에이전트 사업으로의 확장에 따라 딥테크 액셀러레이터 블루포인트파트너스로부터 투자를 유치했다고 10일 밝혔다.",
+"url": "https://www.venturesquare.net/1018898/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-10",
+"title": "호두랩스, 블루포인트로부터 투자 유치"
+}
+},
+{
+"company": "리얼티쓰",
+"round": "PRE_A",
+"amountText": "23억 원",
+"date": "2025-12-09",
+"investors": [
+"키움투자자산운용",
+"비하이인베스트먼트",
+"에이치지이니셔티브(HGI)",
+"엠와이소셜컴퍼니(MYSC)",
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 키움투자자산운용, 비하이인베스트먼트, 에이치지이니셔티브(HGI), 엠와이소셜컴퍼니(MYSC), 씨엔티테크가 참여했으며, 기존 투자사인 신용보증기금과 고려대학교기술지주회사에 이어 후속 투자를 마쳤다.",
+"url": "https://www.venturesquare.net/1018649/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-09",
+"title": "리얼티쓰, 23억 원 투자 유치"
+}
+},
+{
+"company": "네오사피엔스",
+"round": "PRE_IPO",
+"amountText": "165억 원",
+"date": "2025-12-09",
+"investors": [
+"인터베스트",
+"HB인베스트먼트",
+"K2인베스트먼트",
+"보광인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 인터베스트, HB인베스트먼트, K2인베스트먼트, 보광인베스트먼트가 참여했으며, 이를 포함한 누적 투자금액은 427억 원에 달한다.",
+"url": "https://www.venturesquare.net/1018655/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-09",
+"title": "네오사피엔스, 165억 원 투자 유치.. “누적 투자금액 427억 원”"
+}
+},
+{
+"company": "파워큐브세미",
+"round": "PRE_IPO",
+"amountText": "60억 원",
+"date": "2025-12-05",
+"investors": [
+"산은캐피탈",
+"KB증권",
+"카카오페이증권",
+"소풍벤처스",
+"하나벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드에는 산은캐피탈, KB증권, 카카오페이증권, 소풍벤처스가 신규로 참여했으며 하나벤처스가 기존 투자자로서 후속 투자를 진행했다.",
+"url": "https://www.venturesquare.net/1017950/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-05",
+"title": "파워큐브세미, 60억 원 프리IPO 마무리"
+}
+},
+{
+"company": "워커린스페이스",
+"round": "PRE_A",
+"amountText": "90억 원",
+"date": "2025-12-03",
+"investors": [
+"IMM인베스트먼트",
+"미래에셋벤처투자",
+"신한벤처투자",
+"라구나인베스트먼트",
+"포스코기술투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드는 IMM인베스트먼트가 주도했으며, 미래에셋벤처투자, 신한벤처투자, 라구나인베스트먼트, 포스코기술투자가 참여했다.",
+"url": "https://www.venturesquare.net/1017496/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-03",
+"title": "워커린스페이스, 90억 원 투자 유치 완료"
+}
+},
+{
+"company": "오믈렛",
+"round": "PRE_A",
+"amountText": null,
+"date": "2025-12-03",
+"investors": [
+"산업은행",
+"현대기술투자",
+"BNK투자증권",
+"현대자동차 제로원"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 기반 산업 의사결정 플랫폼 기업 오믈렛(Omelet)이 산업은행, 현대기술투자, BNK투자증권, 현대자동차 제로원으로부터 프리A 투자를 유치했다고 1일 밝혔다.",
+"url": "https://www.venturesquare.net/1017506/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-03",
+"title": "오믈렛, 투자 유치.. “산업은행-현대기술투자 등 참여”"
+}
+},
+{
+"company": "뉴런소프트",
+"round": null,
+"amountText": null,
+"date": "2025-12-03",
+"investors": [
+"씨엔티테크",
+"헥토그룹"
+],
+"origin": "NEWS",
+"src": {
+"quote": "투자 전문 액셀러레이터 씨엔티테크(대표 전화성) 와 헥토그룹이 공동 조성한 ‘헥토콘 2호 투자조합’이 에듀테크 스타트업 뉴런소프트(대표 최영재)에 투자했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1017474/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-03",
+"title": "씨엔티테크, ‘패스노트’ 운영사 뉴런소프트에 투자"
+}
+},
+{
+"company": "엠지알브이",
+"round": null,
+"amountText": "130억 원",
+"date": "2025-12-03",
+"investors": [
+"TS인베스트먼트",
+"HB인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "기존 투자자인 TS인베스트먼트와 HB인베스트먼트는 각각 100억 원, 30억 원을 추가 투자했다.",
+"url": "https://www.venturesquare.net/1017464/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-03",
+"title": "엠지알브이, 130억 원 후속 투자 유치"
+}
+},
+{
+"company": "에브리심",
+"round": "SEED",
+"amountText": null,
+"date": "2025-12-03",
+"investors": [
+"500글로벌"
+],
+"origin": "NEWS",
+"src": {
+"quote": "클라우드·AI 기반 엔지니어링 시뮬레이션 솔루션을 개발하는 에브리심은 글로벌 벤처캐피털 500글로벌로부터 시드 투자를 유치했다고 2일 밝혔다.",
+"url": "https://www.venturesquare.net/1017488/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-03",
+"title": "에브리심, 500글로벌로부터 시드 투자 유치"
+}
+},
+{
+"company": "아가비타",
+"round": "SEED",
+"amountText": null,
+"date": "2025-12-03",
+"investors": [
+"더벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "초기 스타트업 전문 투자사 더벤처스(대표 김철우)는 비전AI 기반 스마트양식 기업 아가비타(AGAVITA, 대표 김기석)에 시드 투자를 집행했다고 3일 밝혔다.",
+"url": "https://www.venturesquare.net/1017479/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-03",
+"title": "더벤처스, 비전AI 스마트양식 기업 ‘아가비타’에 시드 투자"
+}
+},
+{
+"company": "포트래이",
+"round": "B",
+"amountText": "145억 원",
+"date": "2025-12-02",
+"investors": [
+"스틱벤처스",
+"BNH인베스트먼트",
+"카카오벤처스",
+"인비저닝파트너스",
+"본엔젤스벤처파트너스",
+"펄어비스캐피탈",
+"CKD창업투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 스틱벤처스, BNH인베스트먼트, 카카오벤처스, 인비저닝파트너스, 본엔젤스벤처파트너스, 펄어비스캐피탈, CKD창업투자 등 주요 벤처캐피탈이 참여했다.",
+"url": "https://www.venturesquare.net/1017229/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-02",
+"title": "포트래이, 145억 원 투자 유치"
+}
+},
+{
+"company": "쉐어잇",
+"round": null,
+"amountText": "80억 원",
+"date": "2025-12-02",
+"investors": [
+"한국산업은행",
+"우리벤처파트너스",
+"IBK벤처투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 한국산업은행이 30억 원으로 후속 투자를 진행했으며, 우리벤처파트너스와 IBK벤처투자가 각각 30억 원, 20억 원을 신규 참여했다.",
+"url": "https://www.venturesquare.net/1017226/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-02",
+"title": "쉐어잇, 80억 원 투자 유치"
+}
+},
+{
+"company": "모건",
+"round": null,
+"amountText": null,
+"date": "2025-12-02",
+"investors": [
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "씨엔티테크(대표 전화성)가 결성한 ‘씨엔티테크 제22호 투자조합’이 빅데이터 기반 O2O 역직구 플랫폼을 운영하는 주식회사 모건(대표 정주일)에 투자했다고 3일 밝혔다.",
+"url": "https://www.venturesquare.net/1017257/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-02",
+"title": "씨엔티테크, O2O 역직구 플랫폼 ‘모건’에 투자"
+}
+},
+{
+"company": "사이오닉에이아이",
+"round": "A",
+"amountText": "250억 원",
+"date": "2025-12-01",
+"investors": [
+"네이버클라우드",
+"IBK기업은행",
+"에이티넘인베스트먼트",
+"LB인베스트먼트",
+"IMM인베스트먼트",
+"KT인베스트먼트",
+"파트너스인베스트먼트",
+"한국투자파트너스",
+"미래에셋벤처투자",
+"플럭스벤처스",
+"BSK인베스트먼트",
+"삼성벤처투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 네이버클라우드, IBK기업은행 등 전략적 투자자와 에이티넘인베스트먼트, LB인베스트먼트, IMM인베스트먼트, KT인베스트먼트, 파트너스인베스트먼트, 한국투자파트너스, 미래에셋벤처투자·플럭스벤처스, BSK인베스트먼트, 삼성벤처투자 등 주요 재무적 투자자가 참여했다.",
+"url": "https://www.venturesquare.net/1016983/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-01",
+"title": "사이오닉에이아이, 250억 원 투자 유치"
+}
+},
+{
+"company": "에이아이트릭스",
+"round": "C",
+"amountText": "350억 원",
+"date": "2025-12-01",
+"investors": [
+"프리미어파트너스",
+"한리버파트너스",
+"미래에셋벤처투자",
+"신영증권-BSK인베스트먼트",
+"KB증권-솔리더스인베스트먼트",
+"SV인베스트먼트",
+"미래에셋캐피탈"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 프리미어파트너스, 한리버파트너스, 미래에셋벤처투자, 신영증권-BSK인베스트먼트 등 기존 투자자가 참여했다.",
+"url": "https://www.venturesquare.net/1016968/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-01",
+"title": "에이아이트릭스, 350억 원 투자 유치"
+}
+},
+{
+"company": "고이장례연구소",
+"round": "A",
+"amountText": "90억 원",
+"date": "2025-12-01",
+"investors": [
+"신한벤처투자",
+"HGI",
+"우신벤처투자",
+"한빛인베스트먼트",
+"하나벤처스",
+"디캠프"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드는 신한벤처투자가 주도했으며, HGI, 우신벤처투자, 한빛인베스트먼트, 하나벤처스, 디캠프 등이 참여했다.",
+"url": "https://www.venturesquare.net/1017014/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-01",
+"title": "고이장례연구소, 90억 원 투자 유치"
+}
+},
+{
+"company": "셀렉트스타",
+"round": "B",
+"amountText": "55억 원",
+"date": "2025-12-01",
+"investors": [
+"삼성벤처투자",
+"미래에셋벤처투자",
+"플럭스벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 추가 투자에는 삼성벤처투자, 미래에셋벤처투자, 플럭스벤처스가 새롭게 참여했다.",
+"url": "https://www.venturesquare.net/1016910/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-01",
+"title": "셀렉트스타, 55억 원 추가 투자 유치.. “누적 투자 434억 원 달성”"
+}
+},
+{
+"company": "오비터스",
+"round": "A",
+"amountText": "30억 원을 상회하는",
+"date": "2025-12-01",
+"investors": [
+"하나벤처스",
+"롯데벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "K-유아브랜드 글로벌 확장 전문 기업 오비터스가 하나벤처스와 롯데벤처스로부터 30억 원을 상회하는 시리즈A 투자를 유치했다고 1일 밝혔다.",
+"url": "https://www.venturesquare.net/1017083/",
+"outlet": "벤처스퀘어",
+"date": "2025-12-01",
+"title": "오비터스, 하나벤처스·롯데벤처스로부터 투자 유치"
+}
+},
+{
+"company": "아누타",
+"round": "STRATEGIC",
+"amountText": null,
+"date": "2025-11-28",
+"investors": [
+"메타바이오메드"
+],
+"origin": "NEWS",
+"src": {
+"quote": "대전 IT기업 플랜아이의 자회사형 장애인표준사업장 아누타(대표 이명기) 가 글로벌 의료기기 기업 메타바이오메드(대표 오석송)로부터 지분 투자를 유치했다고 28일 밝혔다.",
+"url": "https://www.venturesquare.net/1016747/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-28",
+"title": "아누타, 메타바이오메드로부터 지분 투자 유치"
+}
+},
+{
+"company": "베스트알",
+"round": "A",
+"amountText": null,
+"date": "2025-11-27",
+"investors": [
+"한국투자파트너스",
+"한국투자액셀러레이터",
+"동일산업",
+"바로벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "텅스텐 순환경제 인프라를 구축하고 있는 베스트알은 한국투자파트너스, 한국투자액셀러레이터, 동일산업, 바로벤처스로부터 시리즈 A 1차 라운드를 마무리했다고 27일 밝혔다.",
+"url": "https://www.venturesquare.net/1016320/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-27",
+"title": "베스트알, 투자 유치.. “한국투자액셀러레이터·한국투자파트너스 참여”"
+}
+},
+{
+"company": "프리핀스",
+"round": "PRE_A",
+"amountText": null,
+"date": "2025-11-27",
+"investors": [
+"어니스트벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "프리핀스는 어니스트벤처스로부터 시리즈 프리A 투자를 신규 유치했다고 27일 밝혔다.",
+"url": "https://www.venturesquare.net/1016343/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-27",
+"title": "프리핀스, 어니스트벤처스로부터 투자 유치"
+}
+},
+{
+"company": "RRR Korea",
+"round": "SEED",
+"amountText": null,
+"date": "2025-11-27",
+"investors": [
+"지디벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "초기 스타트업 전문 투자사 지디벤처스(ZDVC, 대표 김하경)는 AI 기반 실물자산 거래소 ‘드르륵(DRRRK)’ 운영사 RRR Korea(대표 장세민)에 프리 시드 투자를 진행했다고 27일 밝혔다.",
+"url": "https://www.venturesquare.net/1016429/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-27",
+"title": "지디벤처스, AI 기반 실물자산 거래소 ‘드르륵’에 프리 시드 투자"
+}
+},
+{
+"company": "한국디지털에셋",
+"round": "A",
+"amountText": "100억 원",
+"date": "2025-11-26",
+"investors": [
+"해시드",
+"KB국민은행",
+"알토스벤처스",
+"해치랩스",
+"한화투자증권",
+"IBK캐피탈",
+"교보증권"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 기존 투자사인 해시드, KB국민은행, 알토스벤처스, 해치랩스가 모두 참여했으며, 한화투자증권, IBK캐피탈, 교보증권이 신규 주주로 합류했다.",
+"url": "https://www.venturesquare.net/1016056/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-26",
+"title": "한국디지털에셋, 100억 원 투자 유치 완료"
+}
+},
+{
+"company": "퓨처커넥트",
+"round": "A",
+"amountText": "86억 원",
+"date": "2025-11-26",
+"investors": [
+"엠와이소셜컴퍼니(MYSC)",
+"한국투자파트너스",
+"BNK벤처투자",
+"롯데벤처스",
+"동훈인베스트먼트",
+"로이투자파트너스",
+"JSG인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 엠와이소셜컴퍼니(MYSC), 한국투자파트너스, BNK벤처투자, 롯데벤처스, 동훈인베스트먼트, 로이투자파트너스, JSG인베스트먼트 등이 참여했다.",
+"url": "https://www.venturesquare.net/1016081/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-26",
+"title": "퓨처커넥트, 86억 원 투자 유치"
+}
+},
+{
+"company": "세미에이아이",
+"round": "SEED",
+"amountText": null,
+"date": "2025-11-26",
+"investors": [
+"카카오벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "반도체 AI 스타트업 세미에이아이(SemiAI)는 카카오벤처스로부터 시드 투자를 유치했다고 26일 밝혔다.",
+"url": "https://www.venturesquare.net/1016062/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-26",
+"title": "세미에이아이, 카카오벤처스에서 시드 투자 유치"
+}
+},
+{
+"company": "버핏서울",
+"round": "B",
+"amountText": "100억 원",
+"date": "2025-11-25",
+"investors": [
+"카카오벤처스",
+"BA파트너스",
+"뮤렉스파트너스",
+"그래비티PE",
+"퓨처플레이",
+"일신창투"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 기존 투자사인 카카오벤처스, BA파트너스가 참여했으며, 뮤렉스파트너스, 그래비티PE, 퓨처플레이, 일신창투가 신규 투자사로 합류했다.",
+"url": "https://www.venturesquare.net/1015859/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-25",
+"title": "버핏서울, 100억 원 투자 유치.. “누적 투자금 200억 원 돌파”"
+}
+},
+{
+"company": "바나클리",
+"round": "SEED",
+"amountText": null,
+"date": "2025-11-25",
+"investors": [
+"클러스트벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "IT·통신 장비 및 전자기기 전문 버티컬 커머스를 운영하는 바나클리(대표 김윤숙)는 액셀러레이터 클러스트벤처스로부터 시드 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1015990/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-25",
+"title": "바나클리, 클러스트벤처스로부터 시드 투자 유치"
+}
+},
+{
+"company": "트루밸류",
+"round": "A",
+"amountText": "20억 원",
+"date": "2025-11-24",
+"investors": [
+"스케일업벤처스",
+"신용보증기금",
+"피플인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 스케일업벤처스, 신용보증기금, 피플인베스트먼트 등이 신규 투자자로 참여했다.",
+"url": "https://www.venturesquare.net/1015599/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-24",
+"title": "트루밸류, 20억 원 투자 유치.. “누적 투자금 50억 원”"
+}
+},
+{
+"company": "당근",
+"round": null,
+"amountText": "200억 원",
+"date": "2025-11-22",
+"investors": [
+"포레스트벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "다음으로 중고거래 플랫폼 당근이 포레스트벤처스로부터 200억 원 규모의 구주 투자를 유치했다.",
+"url": "https://startuprecipe.co.kr/archives/5753719",
+"outlet": "스타트업레시피",
+"date": "2025-11-22",
+"title": "[이번주투자] 물류‧에너지‧디펜스테크…44개 기업 투자 유치"
+}
+},
+{
+"company": "맥킨리라이스",
+"round": "A",
+"amountText": "125억 원",
+"date": "2025-11-20",
+"investors": [
+"한국투자파트너스",
+"KB인베스트먼트",
+"키움인베스트먼트",
+"산은캐피탈",
+"대교인베스트먼트",
+"DS&파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드는 한국투자파트너스가 리드했으며, KB인베스트먼트, 키움인베스트먼트, 산은캐피탈이 신규 투자사로 참여했다.",
+"url": "https://www.venturesquare.net/1015173/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-20",
+"title": "맥킨리라이스, 125억 원 투자 유치"
+}
+},
+{
+"company": "수에르테",
+"round": "SEED",
+"amountText": null,
+"date": "2025-11-19",
+"investors": [
+"지디벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "초기 스타트업 전문 투자사 지디벤처스(ZDVC, 대표 김하경)가 하이브리드형 엔터테인먼트 IP 플랫폼 수에르테(대표 나연우)에 프리 시드 투자를 단행했다고 19일 밝혔다.",
+"url": "https://www.venturesquare.net/1015000/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-19",
+"title": "지디벤처스, 하이브리드형 엔터 IP 플랫폼 ‘수에르테’에 프리 시드 투자"
+}
+},
+{
+"company": "본",
+"round": "SEED",
+"amountText": "170억 원",
+"date": "2025-11-18",
+"investors": [
+"써드 프라임",
+"코오롱인더스트리",
+"타임폴리오자산운용",
+"케이넷투자파트너스",
+"더벤처스",
+"베이스벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "타임폴리오자산운용, 케이넷투자파트너스, 더벤처스, 베이스벤처스도 투자에 참여했다.",
+"url": "https://www.venturesquare.net/1014733/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-18",
+"title": "본, 170억 원 시드 투자 유치"
+}
+},
+{
+"company": "에이드로",
+"round": "B",
+"amountText": "100억 원",
+"date": "2025-11-18",
+"investors": [
+"스톤브릿지벤처스",
+"케이투인베스트먼트",
+"본엔젤스벤처파트너스",
+"한국투자파트너스",
+"브릿지인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 스톤브릿지벤처스, 케이투인베스트먼트, 본엔젤스벤처파트너스, 한국투자파트너스, 브릿지인베스트먼트 등이 참여했다.",
+"url": "https://www.venturesquare.net/1014755/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-18",
+"title": "에이드로, 100억 원 투자 유치"
+}
+},
+{
+"company": "바이버스",
+"round": "SEED",
+"amountText": "11억 원",
+"date": "2025-11-18",
+"investors": [
+"카카오벤처스",
+"서울대기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 전환(AX) 전문 스타트업 바이버스(Vibers, 대표 신재인)는 카카오벤처스와 서울대기술지주로부터 11억 원 규모의 시드 투자를 유치했다고 18일 밝혔다.",
+"url": "https://www.venturesquare.net/1014706/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-18",
+"title": "바이버스, 11억 원 시드 투자 유치"
+}
+},
+{
+"company": "킨도프",
+"round": "SEED",
+"amountText": "26억 원",
+"date": "2025-11-17",
+"investors": [
+"블루포인트파트너스",
+"뮤렉스파트너스",
+"베이스벤처스",
+"인천창조경제혁신센터-더인벤션랩"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드는 블루포인트파트너스가 리드했으며 뮤렉스파트너스, 베이스벤처스, 인천창조경제혁신센터-더인벤션랩이 공동 참여했다.",
+"url": "https://www.venturesquare.net/1014530/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-17",
+"title": "킨도프, 26억 원 시드 투자 유치"
+}
+},
+{
+"company": "미라클스",
+"round": null,
+"amountText": "1억 원",
+"date": "2025-11-17",
+"investors": [
+"대전창조경제혁신센터",
+"피플인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "대전창조경제혁신센터 는 피플인베스트먼트와 공동으로 운영 중인 ‘대전-피플 딥테크 스타트업 펀드 1호’를 통해 바이오 기반 기술 스타트업 미라클스에 1억 원을 투자했다고 14일 밝혔다.",
+"url": "https://www.venturesquare.net/1014607/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-17",
+"title": "대전혁신센터, ‘미라클스’에 1억 원 투자"
+}
+},
+{
+"company": "클라우드호스피탈",
+"round": "A",
+"amountText": null,
+"date": "2025-11-17",
+"investors": [
+"프렌드투자파트너스",
+"SJ투자파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 프렌드투자파트너스와 SJ투자파트너스가 참여했으며, 투자금은 글로벌 병원 SaaS 네트워크 확대, AI 기반 글로벌 의료 마케팅·커뮤니케이션 엔진 고도화, 해외 법인 설립, 마케팅 현지화 강화 등에 활용될 예정이다.",
+"url": "https://www.venturesquare.net/1014462/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-17",
+"title": "클라우드호스피탈, 투자 유치.. “누적 투자액 85억 원”"
+}
+},
+{
+"company": "리빌더AI",
+"round": "PRE_A",
+"amountText": "45억 원",
+"date": "2025-11-13",
+"investors": [
+"아식스벤처스",
+"메디치인베스트먼트",
+"IBK캐피탈",
+"신용보증기금"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 일본 아식스 본사의 CVC인 아식스벤처스와 메디치인베스트먼트, IBK캐피탈, 신용보증기금이 참여했다.",
+"url": "https://www.venturesquare.net/1013915/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-13",
+"title": "리빌더AI, 45억 원 투자 유치.. “아식스벤처스 등 참여”"
+}
+},
+{
+"company": "코워크위더스",
+"round": "PRE_A",
+"amountText": null,
+"date": "2025-11-13",
+"investors": [
+"본엔젤스벤처파트너스",
+"Alois Ventures"
+],
+"origin": "NEWS",
+"src": {
+"quote": "코워크위더스 가 본엔젤스벤처파트너스와 Alois Ventures로부터 Pre-A 라운드 투자를 성공적으로 유치했다고 13일 밝혔다.",
+"url": "https://www.venturesquare.net/1014037/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-13",
+"title": "코워크위더스, 투자 유치.. “본엔젤스·Alois 참여”"
+}
+},
+{
+"company": "포스트매스",
+"round": "A",
+"amountText": "56억 원",
+"date": "2025-11-12",
+"investors": [
+"신용보증기금",
+"더인벤션랩",
+"스페이스타임",
+"아이스크림미디어"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 신용보증기금, 더인벤션랩, 스페이스타임, 그리고 코스닥 상장사 아이스크림미디어가 참여했다.",
+"url": "https://www.venturesquare.net/1013648/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-12",
+"title": "포스트매스, 56억 원 투자 유치"
+}
+},
+{
+"company": "페스터",
+"round": "SEED",
+"amountText": null,
+"date": "2025-11-12",
+"investors": [
+"씨엔티테크",
+"DB캐피탈"
+],
+"origin": "NEWS",
+"src": {
+"quote": "국산 실리콘카바이드(SiC) 기반 스마트그리드 솔루션 기업 페스터가 씨엔티테크와 DB캐피탈이 공동으로 조성한 ‘씨엔티테크-디비드림빅 투자조합’으로부터 시드 투자를 유치했다고 12일 밝혔다.",
+"url": "https://www.venturesquare.net/1013802/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-12",
+"title": "페스터, ‘씨엔티테크-디비드림빅 투자조합’으로부터 시드 투자 유치"
+}
+},
+{
+"company": "더마리움",
+"round": "SEED",
+"amountText": null,
+"date": "2025-11-11",
+"investors": [
+"경기창조경제혁신센터"
+],
+"origin": "NEWS",
+"src": {
+"quote": "홈케어 뷰티 디바이스 개발 기업 더마리움(대표 진영리)이 최근 경기창조경제혁신센터로부터 시드 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1013549/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-11",
+"title": "더마리움, 경기창조경제혁신센터 시드 투자 유치"
+}
+},
+{
+"company": "온코랩",
+"round": "PRE_A",
+"amountText": "10억 원",
+"date": "2025-11-11",
+"investors": [
+"퓨처플레이"
+],
+"origin": "NEWS",
+"src": {
+"quote": "바이오 스타트업 온코랩(대표 김종성)이 면역항암 플랫폼 ANGel(ANtibody-conjugated microGel) 기술을 기반으로 퓨처플레이로부터 10억 원 규모의 Pre-A 투자를 유치했다고 11일 밝혔다.",
+"url": "https://www.venturesquare.net/1013451/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-11",
+"title": "온코랩, 10억 원 투자 유치"
+}
+},
+{
+"company": "링더벨",
+"round": "SEED",
+"amountText": null,
+"date": "2025-11-11",
+"investors": [
+"매쉬업벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "한국적 감성을 담은 뷰티 브랜드 링더벨(대표 김종철)이 매쉬업벤처스 로부터 시드 투자를 유치했다고 11일 밝혔다.",
+"url": "https://www.venturesquare.net/1013387/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-11",
+"title": "매쉬업벤처스, 뷰티 브랜드 ‘링더벨’에 시드 투자"
+}
+},
+{
+"company": "리벨리온",
+"round": "C",
+"amountText": null,
+"date": "2025-11-10",
+"investors": [
+"킨드레드벤처스",
+"탑티어 캐피탈 파트너스",
+"Arm",
+"삼성",
+"페가트론"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드에는 Arm의 한국 스타트업 최초 투자와 함께 삼성, 페가트론 등 글로벌 전략 투자자들이 참여했으며, 여기에 북미 벤처캐피탈 투자까지 더해져 리벨리온의 기술력과 시장성을 입증했다.",
+"url": "https://www.venturesquare.net/1013173/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-10",
+"title": "리벨리온, 美 실리콘밸리 벤처캐피탈 투자 유치.. “글로벌 시장 진출 가속화”"
+}
+},
+{
+"company": "아기곰컴퍼니",
+"round": "SEED",
+"amountText": null,
+"date": "2025-11-10",
+"investors": [
+"뉴패러다임인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "뉴패러다임인베스트먼트(공동대표 배상승·박제현) 가 AI 기반 영유아 도서 정보·커머스 플랫폼 ‘아기곰책육아’를 운영하는 아기곰컴퍼니(대표 강신현)에 시드 투자를 단행했다고 10일 밝혔다.",
+"url": "https://www.venturesquare.net/1013212/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-10",
+"title": "뉴패러다임인베스트먼트, AI 기반 영유아 도서 플랫폼 ‘아기곰컴퍼니’에 시드 투자"
+}
+},
+{
+"company": "퍼스트랩",
+"round": "BRIDGE",
+"amountText": "31억 원",
+"date": "2025-11-07",
+"investors": [
+"IBK벤처투자",
+"퓨처플레이",
+"메디치인베스트먼트",
+"IBK캐피탈"
+],
+"origin": "NEWS",
+"src": {
+"quote": "초음파 집속기술 기반 수처리장비 스타트업 퍼스트랩이 IBK벤처투자, 퓨처플레이, 메디치인베스트먼트, IBK캐피탈로부터 총 31억 원 규모의 프리A 브릿지 투자를 유치했다고 7일 밝혔다.",
+"url": "https://www.venturesquare.net/1012904/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-07",
+"title": "퍼스트랩, 31억 원 투자 유치.. “日-유럽 시장 진출 본격화”"
+}
+},
+{
+"company": "제주애퐁당",
+"round": "SEED",
+"amountText": null,
+"date": "2025-11-07",
+"investors": [
+"제주창조경제혁신센터"
+],
+"origin": "NEWS",
+"src": {
+"quote": "제주창조경제혁신센터(대표 이병선, 이하 제주센터) 는 ㈜제주애퐁당, ㈜에스씨크리에이티브, ㈜위드라이크 등 3개 보육기업에 시드머니(Seed Money) 투자를 완료했다고 7일 밝혔다.",
+"url": "https://www.venturesquare.net/1012937/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-07",
+"title": "제주센터, 보육기업 3개사에 시드 투자 진행"
+}
+},
+{
+"company": "에스씨크리에이티브",
+"round": "SEED",
+"amountText": null,
+"date": "2025-11-07",
+"investors": [
+"제주창조경제혁신센터"
+],
+"origin": "NEWS",
+"src": {
+"quote": "제주창조경제혁신센터(대표 이병선, 이하 제주센터) 는 ㈜제주애퐁당, ㈜에스씨크리에이티브, ㈜위드라이크 등 3개 보육기업에 시드머니(Seed Money) 투자를 완료했다고 7일 밝혔다.",
+"url": "https://www.venturesquare.net/1012937/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-07",
+"title": "제주센터, 보육기업 3개사에 시드 투자 진행"
+}
+},
+{
+"company": "위드라이크",
+"round": "SEED",
+"amountText": null,
+"date": "2025-11-07",
+"investors": [
+"제주창조경제혁신센터"
+],
+"origin": "NEWS",
+"src": {
+"quote": "제주창조경제혁신센터(대표 이병선, 이하 제주센터) 는 ㈜제주애퐁당, ㈜에스씨크리에이티브, ㈜위드라이크 등 3개 보육기업에 시드머니(Seed Money) 투자를 완료했다고 7일 밝혔다.",
+"url": "https://www.venturesquare.net/1012937/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-07",
+"title": "제주센터, 보육기업 3개사에 시드 투자 진행"
+}
+},
+{
+"company": "텍스트웨이",
+"round": "SEED",
+"amountText": null,
+"date": "2025-11-06",
+"investors": [
+"MYSC",
+"카이스트 기술지주회사"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자는 MYSC와 카이스트 기술지주회사가 공동으로 조성한 ‘카이스트-미스크 더블임팩트 펀드’를 통해 집행됐다.",
+"url": "https://www.venturesquare.net/1012474/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-06",
+"title": "MYSC, AI 지식 큐레이션 스타트업 ‘텍스트웨이’에 시드 익스텐션 투자"
+}
+},
+{
+"company": "문카데미",
+"round": "BRIDGE",
+"amountText": null,
+"date": "2025-11-06",
+"investors": [
+"하나투어"
+],
+"origin": "NEWS",
+"src": {
+"quote": "러닝 기반 스포츠 여행 플랫폼 ‘클투’를 운영하는 문카데미㈜가 ㈜하나투어로부터 시리즈A 브릿지 투자를 유치했다.",
+"url": "https://www.venturesquare.net/1012744/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-06",
+"title": "문카데미, 하나투어로부터 투자 유치"
+}
+},
+{
+"company": "퀀텀에이아이",
+"round": "B",
+"amountText": "73억 원",
+"date": "2025-11-06",
+"investors": [
+"서울경제진흥원(SBA)"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 서울경제진흥원(SBA)을 비롯한 전략적 투자자들이 신규 참여했다.",
+"url": "https://www.venturesquare.net/1012659/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-06",
+"title": "퀀텀에이아이, 73억 원 투자 유치"
+}
+},
+{
+"company": "슈어테크",
+"round": "PRE_A",
+"amountText": null,
+"date": "2025-11-05",
+"investors": [
+"데일리파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "인슈어테크 스타트업 슈어테크주식회사(대표 곽권일)는 데일리파트너스(대표 신승현·이승호)로부터 Pre-A 투자를 유치했다고 5일 밝혔다.",
+"url": "https://www.venturesquare.net/1012350/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-05",
+"title": "슈어테크, 데일리파트너스로부터 투자 유치"
+}
+},
+{
+"company": "쿠쿠 랩스",
+"round": "SEED",
+"amountText": "180만 달러",
+"date": "2025-11-04",
+"investors": [
+"와이콤비네이터",
+"스마일게이트인베스트먼트",
+"매쉬업벤처스",
+"베이스벤처스",
+"슈미트",
+"본엔젤스벤처파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 미국 실리콘밸리 액셀러레이터 와이콤비네이터(Y Combinator)를 비롯해 스마일게이트인베스트먼트, 매쉬업벤처스, 베이스벤처스, 슈미트, 본엔젤스벤처파트너스 등이 참여했다.",
+"url": "https://www.venturesquare.net/1012233/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-04",
+"title": "쿠쿠 랩스, 180만 달러 시드 투자 유치"
+}
+},
+{
+"company": "리얼라이저블",
+"round": "BRIDGE",
+"amountText": null,
+"date": "2025-11-04",
+"investors": [
+"엠와이소셜컴퍼니(MYSC)"
+],
+"origin": "NEWS",
+"src": {
+"quote": "제조 프롭테크 스타트업 리얼라이저블은 임팩트 투자사이자 액셀러레이터인 엠와이소셜컴퍼니(MYSC)로부터 브릿지 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1012130/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-04",
+"title": "리얼라이저블, 엠와이소셜컴퍼니로부터 브릿지 투자 유치"
+}
+},
+{
+"company": "클레",
+"round": "A",
+"amountText": "160억 원",
+"date": "2025-11-03",
+"investors": [
+"SBVA",
+"미래에셋벤처투자",
+"코오롱인베스트먼트",
+"IBK벤처투자",
+"KT인베스트먼트",
+"퓨처플레이"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드는 SBVA가 주도했으며, 미래에셋벤처투자, 코오롱인베스트먼트, IBK벤처투자, KT인베스트먼트 등이 신규 참여했다.",
+"url": "https://www.venturesquare.net/1011930/",
+"outlet": "벤처스퀘어",
+"date": "2025-11-03",
+"title": "클레, 160억 원 투자 유치"
+}
+},
+{
+"company": "네오바이오텍",
+"round": null,
+"amountText": "100억 원",
+"date": "2025-11-01",
+"investors": [
+"도미누스인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이밖에 가제트코리아가 eSIM 플랫폼 사업 확장을 위해 110억 원 투자를 받았고, 네오바이오텍은 도미누스인베스트먼트로부터 100억 원을 유치해 글로벌 마케팅 강화를 추진한다.",
+"url": "https://startuprecipe.co.kr/archives/5751052",
+"outlet": "스타트업레시피",
+"date": "2025-11-01",
+"title": "[이번주투자] 대형 바이오 투자‧높아진 시리즈B 이상 비중"
+}
+},
+{
+"company": "갓테크",
+"round": null,
+"amountText": null,
+"date": "2025-10-31",
+"investors": [
+"시리즈벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "시리즈벤처스 가 AI 기반 적층제조(3D프린팅)와 자원 재활용 기술을 결합한 친환경 자원순환 솔루션을 개발 중인 ㈜갓테크에 투자를 완료했다.",
+"url": "https://www.venturesquare.net/1011670/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-31",
+"title": "시리즈벤처스, AI 기반 친환경 3D프린팅 기업 ‘갓테크’에 투자"
+}
+},
+{
+"company": "스냅컴퍼니",
+"round": null,
+"amountText": "210억 원",
+"date": "2025-10-30",
+"investors": [
+"스틱벤처스",
+"산업은행",
+"교보증권",
+"삼성증권"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 스틱벤처스, 산업은행, 교보증권, 삼성증권 등 총 8개 기관이 참여했다.",
+"url": "https://www.venturesquare.net/1011489/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-30",
+"title": "스냅컴퍼니, 210억 원 투자 유치"
+}
+},
+{
+"company": "브이픽스메디칼",
+"round": null,
+"amountText": null,
+"date": "2025-10-30",
+"investors": [
+"빅무브벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "빅무브벤처스 는 디지털 생검 진단 플랫폼을 운영하는 스타트업 브이픽스메디칼에 투자를 단행했다고 30일 밝혔다.",
+"url": "https://www.venturesquare.net/1011424/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-30",
+"title": "빅무브벤처스, 디지털 생검 진단 플랫폼 기업 ‘브이픽스메디칼’에 투자"
+}
+},
+{
+"company": "볼트1932",
+"round": null,
+"amountText": null,
+"date": "2025-10-30",
+"investors": [
+"젠엑시스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "젠엑시스 가 무기명(익명) 프리미엄 대여금고 서비스를 운영하는 ㈜볼트1932에 투자했다.",
+"url": "https://www.venturesquare.net/1011421/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-30",
+"title": "젠엑시스, 무기명 프리미엄 대여금고 서비스 운영사 ‘볼트1932’에 투자"
+}
+},
+{
+"company": "빅테크플러스",
+"round": "A",
+"amountText": "57억 원",
+"date": "2025-10-28",
+"investors": [
+"한국투자파트너스",
+"카카오뱅크",
+"에이치지이니셔티브(HGI)",
+"고려신용정보"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드는 한국투자파트너스가 리드 투자사로 참여했으며, 기존 투자자인 카카오뱅크와 에이치지이니셔티브(HGI)가 후속 투자를 진행했다.",
+"url": "https://www.venturesquare.net/1010923/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-28",
+"title": "빅테크플러스, 57억 원 투자 유치 완료"
+}
+},
+{
+"company": "온다",
+"round": "BRIDGE",
+"amountText": "75억 원",
+"date": "2025-10-28",
+"investors": [
+"고위드",
+"스퀘어벤처스",
+"비전에쿼티파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 기존 투자사인 고위드와 스퀘어벤처스가 후속 투자자로 참여했으며, 비전에쿼티파트너스가 신규 투자사로 합류했다.",
+"url": "https://www.venturesquare.net/1011070/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-28",
+"title": "온다, 75억 원 투자 유치.. “AI 기반 숙박 솔루션 강화”"
+}
+},
+{
+"company": "메디맵바이오",
+"round": "B",
+"amountText": "256억 원",
+"date": "2025-10-27",
+"investors": [
+"KB인베스트먼트",
+"스마일게이트인베스트먼트",
+"비엔에이치인베스트먼트",
+"현대투자파트너스",
+"아이엠투자파트너스",
+"타임폴리오자산운용",
+"유안타인베스트먼트",
+"서울투자파트너스",
+"스닉픽인베스트먼트",
+"유니온투자파트너스",
+"에이온인베스트먼트",
+"이앤벤처파트너스",
+"동방에프티엘",
+"에이치엘비바이오스텝"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드에는 기존 투자사인 ▲KB인베스트먼트 ▲스마일게이트인베스트먼트 ▲비엔에이치인베스트먼트 ▲현대투자파트너스 ▲아이엠투자파트너스 ▲타임폴리오자산운용 등 6곳이 후속 투자로 참여했으며, ▲유안타인베스트먼트 ▲서울투자파트너스 ▲스닉픽인베스트먼트 ▲유니온투자파트너스 ▲에이온인베스트먼트 ▲이앤벤처파트너스 ▲동방에프티엘 ▲에이치엘비바이오스텝 등 8곳의 신규 기관이 새롭게 합류했다.",
+"url": "https://www.venturesquare.net/1010655/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-27",
+"title": "메디맵바이오, 256억 원 투자 유치 완료"
+}
+},
+{
+"company": "의식주컴퍼니",
+"round": "STRATEGIC",
+"amountText": "100억원",
+"date": "2025-10-27",
+"investors": [
+"LG전자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "의식주컴퍼니는 글로벌 가전 선두기업인 LG전자로부터 신규 투자를 유치함으로써 종합 런드리 테크기업으로서의 경쟁력과 성장성을 다시 한번 인정받았다.",
+"url": "https://www.venturesquare.net/1010885/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-27",
+"title": "의식주컴퍼니, LG전자로부터 100억원 투자 유치⋯글로벌 런드리 테크 협력 강화"
+}
+},
+{
+"company": "제트론",
+"round": "SEED",
+"amountText": null,
+"date": "2025-10-23",
+"investors": [
+"블루포인트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "차세대 화이트 바이오 제조 기업 제트론이 블루포인트로부터 시드 투자를 유치했다고 23일 밝혔다.",
+"url": "https://www.venturesquare.net/1010203/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-23",
+"title": "제트론, 블루포인트에서 시드 투자 유치"
+}
+},
+{
+"company": "이로운앤컴퍼니",
+"round": "PRE_A",
+"amountText": "20억 원",
+"date": "2025-10-23",
+"investors": [
+"KB인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "생성형 인공지능(AI) 보안 전문기업 이로운앤컴퍼니(대표 윤두식) 는 지난 8월 KB인베스트먼트로부터 20억 원 규모의 Pre-A 라운드 투자를 유치했다고 23일 밝혔다.",
+"url": "https://www.venturesquare.net/1010155/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-23",
+"title": "이로운앤컴퍼니, KB인베스트먼트로부터 20억 원 투자 유치"
+}
+},
+{
+"company": "윌코",
+"round": "A",
+"amountText": "50억 원",
+"date": "2025-10-22",
+"investors": [
+"코메스인베스트먼트",
+"알바트로스인베스트먼트",
+"컴퍼니케이파트너스",
+"미래에셋벤처투자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드에는 코메스인베스트먼트, 알바트로스인베스트먼트, 컴퍼니케이파트너스, 미래에셋벤처투자 등 국내 주요 벤처캐피털 4곳이 공동 참여했다.",
+"url": "https://www.venturesquare.net/1009882/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-22",
+"title": "윌코, 50억 원 투자 유치.. “전장·방산 핵심소재 양산 본격화”"
+}
+},
+{
+"company": "아이아이씨에이",
+"round": null,
+"amountText": null,
+"date": "2025-10-22",
+"investors": [
+"콴티파이인큐베이터",
+"마음인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "콴티파이인큐베이터와 마음인베스트먼트가 패션·뷰티 분야 풀필먼트(물류 일괄대행) 기업 아이아이씨에이에 공동 투자했다고 22일 밝혔다.",
+"url": "https://www.venturesquare.net/1009884/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-22",
+"title": "콴티파이인큐베이터·마음인베스트먼트, ‘아이아이씨에이’에 투자"
+}
+},
+{
+"company": "프라이데이즈랩",
+"round": "BRIDGE",
+"amountText": null,
+"date": "2025-10-22",
+"investors": [
+"라구나 인베스트먼트",
+"스마일게이트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 마케팅 솔루션 기업 프라이데이즈랩(대표 임영재) 은 자사 AI 기반 이메일 마케팅 플랫폼 ‘리텐틱스(Retentics)’를 중심으로 라구나 인베스트먼트와 스마일게이트로부터 시리즈A 브릿지2(Series A Bridge II) 라운드 투자를 유치했다고 22일 밝혔다.",
+"url": "https://www.venturesquare.net/1009913/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-22",
+"title": "프라이데이즈랩, 투자 유치.. “AI 마케팅 기술 고도화 추진”"
+}
+},
+{
+"company": "아트라미",
+"round": "A",
+"amountText": null,
+"date": "2025-10-22",
+"investors": [
+"무신사파트너스",
+"신용보증기금"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 무신사파트너스와 신용보증기금이 참여했으며, 투자금액은 비공개다.",
+"url": "https://www.venturesquare.net/1009898/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-22",
+"title": "아트라미, 투자 유치.. “무신사파트너스-신보 등 참여”"
+}
+},
+{
+"company": "센코",
+"round": null,
+"amountText": "약 60억 원",
+"date": "2025-10-22",
+"investors": [
+"TS인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "가스센서 및 산업용 가스감지기 전문기업 ㈜센코 는 TS인베스트먼트투자조합으로부터 약 60억 원 규모의 제3자 배정 유상증자 투자를 유치했다고 21일 밝혔다.",
+"url": "https://www.venturesquare.net/1009916/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-22",
+"title": "센코, TS인베스트먼트로부터 60억 원 투자 유치"
+}
+},
+{
+"company": "비마이프렌즈",
+"round": null,
+"amountText": "약 210억 원",
+"date": "2025-10-22",
+"investors": [
+"굿워터캐피탈"
+],
+"origin": "NEWS",
+"src": {
+"quote": "글로벌 팬덤 비즈니스 솔루션 ‘비스테이지(b.stage)’를 운영하는 비마이프렌즈(공동대표 서우석·이기영) 는 미국 실리콘밸리 기반 벤처캐피탈 굿워터캐피탈(Goodwater Capital)로부터 약 210억 원 규모의 투자를 유치했다고 22일 밝혔다.",
+"url": "https://www.venturesquare.net/1009927/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-22",
+"title": "비마이프렌즈, 美 굿워터캐피탈로부터 210억 원 투자 유치"
+}
+},
+{
+"company": "제스트",
+"round": "SEED",
+"amountText": null,
+"date": "2025-10-22",
+"investors": [
+"강원대학교기술지주회사"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 기반 디지털 트윈 솔루션 ‘그린북(Greenbook)’을 운영하는 제스트㈜(대표 정호건)가 ㈜강원대학교기술지주회사(대표 장철성)로부터 시드 투자를 유치했다고 22일 밝혔다.",
+"url": "https://www.venturesquare.net/1009879/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-22",
+"title": "제스트, 강원대기술지주로부터 시드 투자 유치"
+}
+},
+{
+"company": "아폴로 스튜디오",
+"round": "SEED",
+"amountText": null,
+"date": "2025-10-21",
+"investors": [
+"카카오벤처스",
+"KB인베스트먼트",
+"베이스인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드는 카카오벤처스와 KB인베스트먼트가 공동으로 리드했으며, 베이스인베스트먼트도 참여했다.",
+"url": "https://www.venturesquare.net/1009745/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-21",
+"title": "아폴로 스튜디오, 카카오벤처스·KB인베스트먼트서 시드 투자 유치"
+}
+},
+{
+"company": "티지소사이어티",
+"round": "A",
+"amountText": "28억 원",
+"date": "2025-10-21",
+"investors": [
+"패스트벤처스",
+"신용보증기금",
+"스트롱벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 패스트벤처스와 신용보증기금이 신규 투자사로 참여했으며, 기존 투자사인 스트롱벤처스는 후속 투자를 단행했다.",
+"url": "https://www.venturesquare.net/1009648/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-21",
+"title": "티지소사이어티, 28억 원 투자 유치.. “패스트벤처스-신보 등 참여”"
+}
+},
+{
+"company": "컨테인어스",
+"round": "SEED",
+"amountText": null,
+"date": "2025-10-21",
+"investors": [
+"시리즈벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "시리즈벤처스(대표 박준상, 곽성욱) 가 항만 물류 육상운송 디지털 전환 플랫폼 개발 스타트업 ㈜컨테인어스(대표 이성진)에 시드 투자를 완료했다고 21일 밝혔다.",
+"url": "https://www.venturesquare.net/1009718/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-21",
+"title": "시리즈벤처스, 항만 물류 스타트업 ‘컨테인어스’에 시드 투자 완료"
+}
+},
+{
+"company": "하마다랩스",
+"round": "SEED",
+"amountText": null,
+"date": "2025-10-17",
+"investors": [
+"아이티센글로벌"
+],
+"origin": "NEWS",
+"src": {
+"quote": "㈜하마다랩스(대표 방승애)는 블록형 노코드 AI 에이전트 빌더 플랫폼 ‘윈디플로(WindyFlo)’를 기반으로 아이티센글로벌(대표 강진모)로부터 시드 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1009167/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-17",
+"title": "하마다랩스, 아이티센글로벌로부터 시드 투자 유치"
+}
+},
+{
+"company": "위페어",
+"round": "SEED",
+"amountText": null,
+"date": "2025-10-16",
+"investors": [
+"서울대기술지주",
+"앤틀러코리아"
+],
+"origin": "NEWS",
+"src": {
+"quote": "위페어, 서울대기술지주·앤틀러코리아로부터 시드 투자 유치",
+"url": "https://www.venturesquare.net/1008995/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-16",
+"title": "로보로드, 시드 투자 유치.. “AI 기반 도로 복구 기술 상용화 추진”"
+}
+},
+{
+"company": "예지엑스",
+"round": "SEED",
+"amountText": null,
+"date": "2025-10-16",
+"investors": [
+"카카오벤처스",
+"슈미트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "의료 인공지능(AI) 스타트업 예지엑스(대표 정성현)가 카카오벤처스와 슈미트(Schmidt)로부터 시드 투자를 유치했다고 15일 밝혔다.",
+"url": "https://www.venturesquare.net/1008942/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-16",
+"title": "예지엑스, 시드 투자 유치.. “카카오벤처스-슈미트 참여”"
+}
+},
+{
+"company": "로보로드",
+"round": "SEED",
+"amountText": "2억 원",
+"date": "2025-10-16",
+"investors": [
+"서울대기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 도로 복구 로봇 개발 스타트업 ㈜로보로드(대표 김남호)는 서울대기술지주로부터 2억 원 규모의 시드 투자를 유치했다고 16일 밝혔다.",
+"url": "https://www.venturesquare.net/1008995/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-16",
+"title": "로보로드, 시드 투자 유치.. “AI 기반 도로 복구 기술 상용화 추진”"
+}
+},
+{
+"company": "아파트멘터리",
+"round": "STRATEGIC",
+"amountText": null,
+"date": "2025-10-16",
+"investors": [
+"LG전자"
+],
+"origin": "NEWS",
+"src": {
+"quote": "프리미엄 아파트 인테리어 전문기업 아파트멘터리 는 LG전자로부터 전략적 투자를 유치했다고 16일 밝혔다.",
+"url": "https://www.venturesquare.net/1008987/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-16",
+"title": "아파트멘터리, LG전자로부터 전략적 투자 유치"
+}
+},
+{
+"company": "크로스허브",
+"round": "SEED",
+"amountText": "8억 원",
+"date": "2025-10-13",
+"investors": [
+"크립톤",
+"제타플랜인베스트먼트",
+"엠와이소셜컴퍼니(MYSC)",
+"와이앤아처(Y&Archer)"
+],
+"origin": "NEWS",
+"src": {
+"quote": "핀테크 스타트업 크로스허브가 크립톤, 제타플랜인베스트먼트, 엠와이소셜컴퍼니(MYSC), 와이앤아처(Y&Archer) 등 4개 국내 벤처캐피털로부터 총 8억 원 규모의 시드(Seed) 투자를 유치했다고 13일 밝혔다.",
+"url": "https://www.venturesquare.net/1008308/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-13",
+"title": "크로스허브, 4개 국내 투자사로부터 8억 원 시드 투자 유치"
+}
+},
+{
+"company": "바니클",
+"round": "SEED",
+"amountText": null,
+"date": "2025-10-13",
+"investors": [
+"500글로벌",
+"제네시아 벤처스",
+"비넥스트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "배터리 원재료 가공 기술을 보유한 스타트업 바니클(Barnikle)이 글로벌 벤처캐피털인 500글로벌(500 Global), 일본 소재 제네시아 벤처스(Genesia Ventures), 싱가포르 소재 비넥스트(BEENEXT)로부터 추가 시드 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1008278/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-13",
+"title": "바니클, 추가 시드 투자 유치.. “500글로벌-제네시아 벤처스-비넥스트 등 참여”"
+}
+},
+{
+"company": "모팩스튜디오",
+"round": null,
+"amountText": "약 60억 원",
+"date": "2025-10-13",
+"investors": [
+"알토스벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "콘텐츠 기술 전문기업 모팩스튜디오(대표 장성호, 이하 모팩)가 벤처캐피탈 알토스벤처스로부터 약 60억 원 규모의 투자를 유치했다고 13일 밝혔다.",
+"url": "https://www.venturesquare.net/1008356/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-13",
+"title": "모팩스튜디오, 알토스벤처스로부터 60억 원 투자 유치"
+}
+},
+{
+"company": "제주소금",
+"round": "SEED",
+"amountText": null,
+"date": "2025-10-10",
+"investors": [
+"제주창조경제혁신센터"
+],
+"origin": "NEWS",
+"src": {
+"quote": "제주창조경제혁신센터(대표 이병선, 이하 제주센터) 는 보육기업 ㈜제주소금(대표 고경민)에 시드머니(Seed Money) 투자를 완료했다고 10일 밝혔다.",
+"url": "https://www.venturesquare.net/1008133/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-10",
+"title": "제주센터, ‘제주소금’에 시드머니 투자 완료"
+}
+},
+{
+"company": "트웰브랩스",
+"round": "STRATEGIC",
+"amountText": null,
+"date": "2025-10-10",
+"investors": [
+"퍼스트맨 스튜디오"
+],
+"origin": "NEWS",
+"src": {
+"quote": "영상이해 인공지능(AI) 기술을 개발하는 스타트업 트웰브랩스(대표 이재성) 가 콘텐츠 제작사 퍼스트맨 스튜디오로부터 전략적 투자를 유치했다고 10일 밝혔다.",
+"url": "https://www.venturesquare.net/1008069/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-10",
+"title": "퍼스트맨 스튜디오, ‘트웰브랩스’에 전략적 투자"
+}
+},
+{
+"company": "스튜디오 다시물결",
+"round": "SEED",
+"amountText": null,
+"date": "2025-10-08",
+"investors": [
+"지디벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "초기 투자 스타트업 전문 투자사 지디벤처스(ZDVC)가 친환경 소재 개발 기업 스튜디오 다시물결에 시드 투자를 단행했다.",
+"url": "https://www.venturesquare.net/1007510/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-08",
+"title": "지디벤처스, 친환경 소재 전문기업 ‘스튜디오 다시물결’에 시드 투자"
+}
+},
+{
+"company": "한국딥러닝",
+"round": "A",
+"amountText": "100억 원대",
+"date": "2025-10-01",
+"investors": [
+"트랜스링크인베스트먼트",
+"SV인베스트먼트",
+"IBK기업은행"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 트랜스링크인베스트먼트가 리드 투자자로 참여했으며, SV인베스트먼트와 IBK기업은행 등도 공동 투자자로 참여했다.",
+"url": "https://www.venturesquare.net/1007556/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-01",
+"title": "한국딥러닝, 100억 원 투자 유치"
+}
+},
+{
+"company": "누빈다",
+"round": "BRIDGE",
+"amountText": null,
+"date": "2025-10-01",
+"investors": [
+"연세대학교 기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "차세대 모터 기술 스타트업 ㈜누빈다는 1일, 연세대학교 기술지주로부터 브릿지 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1007494/",
+"outlet": "벤처스퀘어",
+"date": "2025-10-01",
+"title": "누빈다, 연세대학교 기술지주로부터 브릿지 투자 유치"
+}
+},
+{
+"company": "딥다이버스",
+"round": "SEED",
+"amountText": null,
+"date": "2025-09-30",
+"investors": [
+"매쉬업벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "B2B 영업 CRM(Customer Relationship Management) 솔루션 ‘트래킷’을 개발한 ㈜딥다이버스(대표 성기봉)가 벤처캐피털 매쉬업벤처스로부터 시드 투자를 유치했다고 30일 밝혔다.",
+"url": "https://www.venturesquare.net/1007261/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-30",
+"title": "딥다이버스, 시드 투자 유치.. “B2B 특화 CRM 트래킷 고도화”"
+}
+},
+{
+"company": "데이즈투컴",
+"round": "SEED",
+"amountText": null,
+"date": "2025-09-30",
+"investors": [
+"시리즈벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "동남권 지역 특화 엑셀러레이터 시리즈벤처스(공동대표 박준상, 곽성욱)는 복합 유산균 발효기술을 기반으로 식물성 대체육 제품을 개발하는 스타트업 데이즈투컴(대표 허광오)에 시드 투자를 진행했다고 30일 밝혔다.",
+"url": "https://www.venturesquare.net/1007273/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-30",
+"title": "시리즈벤처스, 식물성 대체육 스타트업 ‘데이즈투컴’에 시드 투자"
+}
+},
+{
+"company": "앳",
+"round": "SEED",
+"amountText": "10억 원",
+"date": "2025-09-29",
+"investors": [
+"더벤처스",
+"와이콤비네이터"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 미팅 솔루션 스타트업 앳(at, 대표 김효준)은 더벤처스의 초기 투자에 이어 미국 실리콘밸리 엑셀러레이터 와이콤비네이터(YC) 2025년도 가을 배치에 선정되며, 총 10억 원 규모의 프리시드 투자를 완료했다고 29일 밝혔다.",
+"url": "https://www.venturesquare.net/1006916/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-29",
+"title": "앳, 10억 원 프리시드 투자 유치"
+}
+},
+{
+"company": "디에프알엔",
+"round": "SEED",
+"amountText": null,
+"date": "2025-09-29",
+"investors": [
+"한국투자액셀러레이터"
+],
+"origin": "NEWS",
+"src": {
+"quote": "디에프알엔(서비스명: 써클로, Circlo)이 한국투자액셀러레이터로부터 시드투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1006910/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-29",
+"title": "디에프알엔, 한국투자액셀러레이터로부터 시드 투자 유치"
+}
+},
+{
+"company": "에스비티엘첨단소재",
+"round": null,
+"amountText": "200억 원",
+"date": "2025-09-27",
+"investors": [
+"푸른인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이차전지용 외장 필름을 생산하는 에스비티엘첨단소재는 푸른인베스트먼트로부터 200억 원 투자를 유치했다.",
+"url": "https://startuprecipe.co.kr/archives/5747453",
+"outlet": "스타트업레시피",
+"date": "2025-09-27",
+"title": "[이번주투자] 시선 끈 프리IPO 3건‧차량/모빌리티 눈길"
+}
+},
+{
+"company": "그래비티랩스",
+"round": "A",
+"amountText": null,
+"date": "2025-09-25",
+"investors": [
+"네이버 D2SF"
+],
+"origin": "NEWS",
+"src": {
+"quote": "네이버 D2SF가 헬스케어 스타트업 그래비티랩스에 신규 투자했다.",
+"url": "https://www.venturesquare.net/1006472/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-25",
+"title": "네이버 D2SF, 헬스케어 스타트업 ‘그래비티랩스’에 신규 투자"
+}
+},
+{
+"company": "에이에스이티",
+"round": "BRIDGE",
+"amountText": "30억 원",
+"date": "2025-09-24",
+"investors": [
+"중소기업은행",
+"패스파인더에이치",
+"어센도벤처스",
+"탭엔젤파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 Pre-A 브릿지 투자 라운드에는 중소기업은행, 패스파인더에이치가 신규 투자사로 참여했고, 기존 투자자인 어센도벤처스, 탭엔젤파트너스가 팔로우온(follow-on) 투자에 나서며 신뢰를 이어갔다.",
+"url": "https://www.venturesquare.net/1006269/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-24",
+"title": "에이에스이티, 30억 원 투자 유치"
+}
+},
+{
+"company": "엘앤피솔루션",
+"round": "SEED",
+"amountText": null,
+"date": "2025-09-24",
+"investors": [
+"에이아이엔젤클럽",
+"씨엔티테크"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 에이아이엔젤클럽과 씨엔티테크가 공동으로 결성한 ‘에이아이엔젤-씨엔티테크 개인투자조합 2호’와 ‘에이아이엔젤클럽 개인투자조합 41호’가 함께 참여했다.",
+"url": "https://www.venturesquare.net/1006367/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-24",
+"title": "엘앤피솔루션, 시드 투자 유치.. “에이아이엔젤클럽-씨엔티테크 참여”"
+}
+},
+{
+"company": "유에이엠테크",
+"round": null,
+"amountText": null,
+"date": "2025-09-22",
+"investors": [
+"젠엑시스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "무인항공기 및 발사 시스템 전문기업 ㈜유에이엠테크(UAMtech, 대표 함명래)는 글로벌 액셀러레이터 젠엑시스로부터 투자를 유치하고, 자사의 핵심 사업인 고속 제트 무인기(UAV), 유공압 발사시스템, 중·장거리 화물 eVTOL을 중심으로 연구개발 및 양산 체계를 본격적으로 강화할 계획이라고 22일 밝혔다.",
+"url": "https://www.venturesquare.net/1005733/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-22",
+"title": "유에이엠테크, 투자 유치.. “고속 제트 무인기·화물 eVTOL 사업 본격화”"
+}
+},
+{
+"company": "마케마케",
+"round": "SEED",
+"amountText": null,
+"date": "2025-09-22",
+"investors": [
+"블루포인트파트너스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "뷰티테크 스타트업 마케마케가 국내 액셀러레이터 블루포인트파트너스로부터 시드투자를 유치했다고 22일 밝혔다.",
+"url": "https://www.venturesquare.net/1005789/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-22",
+"title": "마케마케, 블루포인트파트너스에서 시드 투자 유치"
+}
+},
+{
+"company": "스마트라이드",
+"round": "SEED",
+"amountText": null,
+"date": "2025-09-19",
+"investors": [
+"고려대학교 기술지주회사"
+],
+"origin": "NEWS",
+"src": {
+"quote": "운수산업 디지털 전환 솔루션 기업 스마트라이드(대표 이우영)가 고려대학교 기술지주회사(대표 우상현)로부터 팁스(TIPS) 연계 시드 투자를 유치했다고 19일 밝혔다.",
+"url": "https://www.venturesquare.net/1005655/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-19",
+"title": "스마트라이드, 고려대 기술지주로부터 팁스 연계 시드 투자 유치"
+}
+},
+{
+"company": "사조",
+"round": "PRE_A",
+"amountText": "7.1억 엔",
+"date": "2025-09-17",
+"investors": [
+"일본우정캐피탈",
+"스즈요",
+"폴라오르비스",
+"디자인포벤처스",
+"MVC코퍼레이션"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자 라운드는 일본우정사업청 산하 벤처캐피탈인 일본우정캐피탈이 주도했으며, 일본 유통 대기업인 스즈요, 폴라오르비스를 비롯해 디자인포벤처스, MVC코퍼레이션 등 초기 스타트업 투자 전문 벤처캐피탈들이 함께 참여했다.",
+"url": "https://www.venturesquare.net/1005065/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-17",
+"title": "사조, 투자 유치.. “일본우정캐피탈 등 참여”"
+}
+},
+{
+"company": "마인이스",
+"round": "B",
+"amountText": "168억 원",
+"date": "2025-09-17",
+"investors": [
+"본엔젤스벤처파트너스",
+"해시드",
+"SBVA",
+"알토스벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 본엔젤스벤처파트너스, 해시드, SBVA(구 소프트뱅크벤처스), 알토스벤처스 등이 참여했다.",
+"url": "https://www.venturesquare.net/1005130/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-17",
+"title": "마인이스, 168억 원 투자 유치.. “누적 투자 유치액 322억 원”"
+}
+},
+{
+"company": "마크비전",
+"round": "B",
+"amountText": "4,800만 달러",
+"date": "2025-09-16",
+"investors": [
+"Peak XV",
+"HSG",
+"세일즈포스 벤처스",
+"코럴 캐피털",
+"마이클 세이벨",
+"와이콤비네이터",
+"알토스벤처스",
+"에이티넘인베스트먼트",
+"스마일게이트인베스트먼트"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 라운드는 Peak XV(구 세쿼이아캐피탈 인디아 & SEA)가 주도했으며, HSG(구 세쿼이아캐피탈 차이나), 세일즈포스 벤처스, 코럴 캐피털, 와이콤비네이터 명예 파트너 마이클 세이벨(Michael Seibel)이 신규 투자자로 참여했다.",
+"url": "https://www.venturesquare.net/1004817/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-16",
+"title": "마크비전, 700억 원 투자 유치.. “누적 투자액 1,200억 원”"
+}
+},
+{
+"company": "누트로픽랩",
+"round": "SEED",
+"amountText": null,
+"date": "2025-09-16",
+"investors": [
+"씨엔티테크",
+"DB캐피탈"
+],
+"origin": "NEWS",
+"src": {
+"quote": "푸드테크 스타트업 누트로픽랩이 씨엔티테크와 DB캐피탈이 공동 결성한 ‘씨엔티테크-디비드림빅 투자조합’으로부터 시드 투자를 유치했다고 밝혔다.",
+"url": "https://www.venturesquare.net/1004840/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-16",
+"title": "누트로픽랩, ‘씨엔티테크-디비드림빅 투자조합’으로부터 시드 투자 유치"
+}
+},
+{
+"company": "소울아트",
+"round": "SEED",
+"amountText": null,
+"date": "2025-09-16",
+"investors": [
+"매쉬업벤처스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "AI 기반 VR(가상현실) 트래킹 솔루션 개발사 소울아트(대표 오혁재)가 매쉬업벤처스 로부터 시드 투자를 유치했다고 16일 밝혔다.",
+"url": "https://www.venturesquare.net/1004893/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-16",
+"title": "매쉬업벤처스, 소울아트에 시드 투자 진행"
+}
+},
+{
+"company": "아레스3",
+"round": "A",
+"amountText": "10억 원",
+"date": "2025-09-15",
+"investors": [
+"스트롱벤처스",
+"서울대기술지주"
+],
+"origin": "NEWS",
+"src": {
+"quote": "이번 투자에는 글로벌 벤처캐피탈 스트롱벤처스가 리드 투자자로 참여했으며, 서울대기술지주가 공동 투자자로 나섰다.",
+"url": "https://www.venturesquare.net/1004602/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-15",
+"title": "아레스3, 10억 원 투자 유치.. “스트롱벤처스-서울대기술지주 참여”"
+}
+},
+{
+"company": "디바인테크놀로지",
+"round": "SEED",
+"amountText": null,
+"date": "2025-09-15",
+"investors": [
+"젠엑시스"
+],
+"origin": "NEWS",
+"src": {
+"quote": "젠엑시스(대표 손미경) 는 AI 및 시뮬레이션 기술을 활용해 의료기기와 자율주행 시스템, SDV(Software Defined Vehicle) 애플리케이션의 성능 검증 솔루션을 개발하는 디바인테크놀로지(대표 이용채)에 시드 투자를 완료했다고 15일 밝혔다.",
+"url": "https://www.venturesquare.net/1004585/",
+"outlet": "벤처스퀘어",
+"date": "2025-09-15",
+"title": "젠엑시스, 디바인테크놀로지에 시드 투자 완료"
+}
+}
+]

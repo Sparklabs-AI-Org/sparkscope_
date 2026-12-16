@@ -51,6 +51,9 @@ interface LlmOut {
     targetSizeKrw?: number | null; closedSizeKrw?: number | null; sizeText?: string | null; sectors?: string[];
     gps?: { name: string; role?: string | null; amountKrw?: number | null }[];
     lps?: { name: string; amountKrw?: number | null }[];
+    // 아래는 펀드 레이더(fund-radar/load.ts)가 FundSource.extracted에서 읽는다. 열을 늘리지 않고 JSON에만 둔다.
+    purposeQuotes?: string[] | null; managers?: string[] | null; vehicle?: string | null;
+    investPeriodYears?: number | null; investPeriodQuote?: string | null;
   };
 }
 
@@ -69,6 +72,10 @@ deal: company(회사명, 괄호 영문 빼고), ceoName(대표자 이름만, 없
   investors: [{name, role: LEAD/FOLLOW/NEW/EXISTING 또는 null, fund: 기사에 펀드명이 적혀 있을 때만, 아니면 null}]
 fund: programName(출자사업·사업명), fundName(정식 펀드명이 있을 때만), stage: ANNOUNCED(출자 공고)/GP_SELECTED(운용사 선정)/CLOSED(결성 완료),
   targetSizeKrw, closedSizeKrw, sizeText, sectors[], gps: [{name, role: SOLE/CO_GP, amountKrw}], lps: [{name, amountKrw}]
+  purposeQuotes: 이 펀드가 **무엇에 투자하는지**(주목적 분야·단계·지역·의무 비율)를 적은 문장을 기사에서 글자 그대로 최대 3개. 운용사의 과거 실적이나 다른 펀드 얘기는 빼라. 없으면 [].
+  managers: 이 펀드의 대표펀드매니저로 적힌 사람 이름만(직함 빼고). 회사 대표라는 이유만으로 넣지 마라. 없으면 [].
+  vehicle: 기사에 신기술사업투자조합·신기술조합·신기사 조합이라고 적혀 있으면 "NEWTECH", 벤처투자조합이면 "VC", 안 적혀 있으면 null.
+  investPeriodYears·investPeriodQuote: 기사에 이 펀드의 '투자기간'이 몇 년이라고 적혀 있을 때만 그 숫자와 문장 그대로(존속기간은 투자기간이 아니다). 없으면 null.
   gps·lps에는 회사 이름이 기사에 나온 경우만 넣는다. "국내 VC", "금융권", "기관투자자"처럼 이름 없는 표현은 넣지 않는다.
 
 규칙: 한 기사에 투자받은 회사가 여럿이면 deal을 배열로 줘. 투자 '협약'·MOU·검토·'추진' 단계(아직 투자를 받지 않음)는 딜이 아니다 — 빼라. 회사채·공모채·상장 공모도 딜이 아니다. 기사에 없는 값은 null. 추측 금지. 금액은 "1500억" → 150000000000. amount는 이번 라운드에 들어온 투자금만 — 기업가치·몸값·밸류에이션·누적 투자액·매출은 amount가 아니다(투자금이 안 적혀 있으면 null). kind가 none이면 deal·fund를 넣지 마라.`;
@@ -93,6 +100,15 @@ function looksLikeValuation(amountText: string | null | undefined, hay: string):
   if (!num) return false;
   const re = new RegExp(`(기업\\s*가치|몸값|밸류에이션|평가\\s*가치|가치를|가치로|가치는)[^.。\\n]{0,20}${num.replace(/[.]/g, '\\.')}`);
   return re.test(hay.replace(/,/g, ''));
+}
+/** 원문에 글자 그대로 없는 주목적 문장·매니저·투자기간은 저장 전에 버린다(펀드 레이더가 이 값을 근거로 보여 준다). */
+export function keepVerifiedFundFacts(f: NonNullable<LlmOut['fund']>, text: string): void {
+  const strs = (v: unknown) => (Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string' && !!x.trim()).map(x => x.trim()) : []);
+  f.purposeQuotes = strs(f.purposeQuotes).filter(q => q.length >= 12 && inText(q, text)).slice(0, 3);
+  f.managers = strs(f.managers).filter(m => /^[가-힣]{2,4}$/.test(m) && new RegExp(`(대표\\s*펀드\\s*매니저|대펀)[^.。\\n]{0,40}${m}|${m}[^.。\\n]{0,40}(대표\\s*펀드\\s*매니저|대펀)`).test(text));
+  if (f.vehicle === 'NEWTECH' ? !/신기술|신기사/.test(text) : f.vehicle !== 'VC' || !/벤처투자조합/.test(text)) f.vehicle = null;
+  const y = f.investPeriodYears, q = f.investPeriodQuote;
+  if (!(typeof y === 'number' && y >= 1 && y <= 8 && q && inText(q, text) && /투자\s*기간/.test(q) && q.includes(String(y)))) { f.investPeriodYears = null; f.investPeriodQuote = null; }
 }
 const big = (n: number | null | undefined) => (typeof n === 'number' && Number.isFinite(n) && n > 0 ? BigInt(Math.round(n)) : null);
 
@@ -188,7 +204,10 @@ async function saveOneDeal(articleId: string, pubDate: Date, d: LlmDeal, out: Ll
 async function saveFund(articleId: string, pubDate: Date, out: LlmOut, text: string): Promise<boolean> {
   const f = out.fund;
   if (!f || (!f.programName && !f.fundName && !(f.gps?.length))) return false;
-  const stage = STAGE_ORDER.includes(f.stage as any) ? (f.stage as (typeof STAGE_ORDER)[number]) : 'CLOSED';
+  keepVerifiedFundFacts(f, text);
+  // 단계를 못 읽었는데 '결성 완료'로 두면 아직 없는 펀드가 투자 가능한 것처럼 보인다 — 원문에 결성했다는 말이 있을 때만 CLOSED.
+  const stage = STAGE_ORDER.includes(f.stage as any) ? (f.stage as (typeof STAGE_ORDER)[number])
+    : /결성(?:했|을\s*(?:완료|마)|\s*완료|됐|된)/.test(text) ? 'CLOSED' : 'ANNOUNCED';
   const sizeOk = amountInText(f.sizeText, text);
   const target = sizeOk ? big(f.targetSizeKrw) : null;
   const closed = sizeOk ? big(f.closedSizeKrw) : null;

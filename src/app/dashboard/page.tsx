@@ -1587,13 +1587,16 @@ export default async function DashboardPage({ searchParams }: { searchParams: { 
           <>
             {/* 섹션마다 따로 흘려보낸다 — AI 요약·분석이 끝날 때까지 화면 전체가 멈추지 않게(2026-11-26) */}
             <Suspense fallback={<SectionSkeleton h="h-40" />}><InsightSection t={tr} userEmail={sessionUser?.email ?? null} /></Suspense>
-            <div className="mb-2 flex gap-1.5">
+            <div className="mb-2 flex flex-wrap gap-1.5">
               {[{ id: 'fund', label: '📊 펀드 결성 분석' }, { id: 'round', label: '📈 투자 유치 분석' }, { id: 'match', label: '🤝 포폴 매칭' }].map(x => (
                 <Link key={x.id} href={hrefFor(x.id)} scroll={false}
                   className={`rounded-lg border px-3 py-1.5 text-[13px] font-bold transition-colors ${ana === x.id ? 'border-spark-purple bg-spark-purple text-white' : 'border-spark-border bg-white text-spark-ink-soft hover:border-spark-purple/40 hover:text-spark-purple'}`}>
                   {tr(x.label)}
                 </Link>
               ))}
+              <Link href="/dashboard/funds" className="ml-auto rounded-lg border border-spark-purple bg-white px-3 py-1.5 text-[13px] font-bold text-spark-purple transition-colors hover:bg-spark-light-purple">
+                {tr('투자 가능한 펀드 찾기')}
+              </Link>
             </div>
             <Suspense key={`${ana}|${searchParams.sec ?? ''}|${searchParams.pc ?? ''}|${searchParams.dd ?? ''}`} fallback={<SectionSkeleton h="h-96" />}>
               {ana === 'fund' ? <FundSection t={tr} dd={drill} ddHref={ddHref} /> : ana === 'match' ? <MatchSection t={tr} sec={searchParams.sec} pc={searchParams.pc} hrefFor={matchHref} /> : <DealSection t={tr} dd={drill} ddHref={ddHref} />}
