@@ -14,6 +14,8 @@ function fundJson(r: RadarRow, deals: RadarDeal[], hit?: RadarHit) {
     name: r.name,
     nameKey: fundKey(r.name),
     purposes: r.purposes,
+    /** 한국벤처투자 출자 공고의 분야별 주목적 — 이 펀드만의 문장이 아니다 */
+    callPurpose: r.callPurpose,
     tags: r.tags,
     tagsFromNameOnly: r.nameTags,
     officialLabels: r.officialLabels,
@@ -48,7 +50,7 @@ export async function fundRadarResponse(url: URL): Promise<NextResponse> {
   if (round != null && !(Number(round) > 0)) return bad('roundEok는 0보다 큰 숫자(억 원)여야 합니다.');
 
   const [radar, deals] = await Promise.all([getFundRadar(null), getRadarDeals()]);
-  const head = { today: radar.today, meta: radar.meta, note: 'investEnd는 estimated=true이면 만기일에서 역산한 추정입니다. formed.kind가 REPORTED이면 결성일이 아니라 보도일입니다.' };
+  const head = { today: radar.today, meta: radar.meta, note: 'investEnd는 estimated=true이면 만기일에서 역산한 추정입니다. formed.kind가 REPORTED이면 결성일이 아니라 보도일입니다. callPurpose는 한국벤처투자 출자 공고의 분야별 주목적이며 이 펀드만의 원문이 아닙니다(purposes가 원문).' };
 
   const name = p.get('name');
   if (name) {

@@ -8,17 +8,19 @@ import fundsJson from '../../../../data/fund-radar/funds.json';
 import dealsJson from '../../../../data/fund-radar/deals.json';
 import endedJson from '../../../../data/fund-radar/ended.json';
 import metaJson from '../../../../data/fund-radar/meta.json';
+import callsJson from '../../../../data/fund-radar/kvic-calls.json';
 import { getInvestingExternalFunds, isFundDbConfigured } from '../fund-db';
 import { getFundKindOverrides, inferFundKind } from '../fund-kind';
 import { investEndDate, monthsBetween } from '../fund-invest-period';
 import { isGenericName } from '../fund-stats';
 import { effectOf, readFeedback } from './feedback';
 import { emptyTags, fundKey, houseKey, isMotherFund, mergeTags, minusTags, MOTHER_FUND_NAME, notYetFormed, officialTags, readTags, sizeInQuotes, spellKey, statedTime } from './text';
-import type { Evidence, RadarDeal, RadarFeedback, RadarFund, RadarMeta, RadarRow } from './types';
+import type { CallPurpose, Evidence, NoticeRef, RadarDeal, RadarFeedback, RadarFund, RadarMeta, RadarRow } from './types';
 
 const SNAPSHOT = fundsJson as unknown as RadarFund[];
 const SNAPSHOT_DEALS = dealsJson as unknown as RadarDeal[];
 const ENDED = new Set(endedJson as string[]);
+const CALLS = callsJson as unknown as { calls: Record<string, Omit<CallPurpose, 'result' | 'matchedBy'>>; funds: Record<string, { call: string; by: string[]; result: NoticeRef }> };
 const DAY = 86_400_000;
 const kstDay = (d: Date) => new Date(d.getTime() + 9 * 3600e3).toISOString().slice(0, 10);
 const uniqBy = <T,>(xs: T[], k: (x: T) => string) => { const s = new Set<string>(); return xs.filter(x => !s.has(k(x)) && !!s.add(k(x))); };
@@ -145,11 +147,25 @@ async function slabFunds(today: Date): Promise<{ funds: RadarFund[]; asOf: strin
   };
 }
 
+/** 한국벤처투자 선정 결과로 찾은 출자 분야. 조합 정식 명칭으로만 찾는다 */
+function callOf(f: RadarFund): CallPurpose | null {
+  const hit = CALLS.funds[fundKey(f.name)], call = hit && CALLS.calls[hit.call];
+  return call ? { ...call, result: hit.result, matchedBy: hit.by } : null;
+}
+/** 출자사업명이 빈 칸이면 선정 결과로 채운다. 지역 모펀드 등 모태 자조합 목록에 없는 것은 출자자를 단정하지 않고 사업명만 적는다 */
+function withProgram(lps: RadarFund['lps'], c: CallPurpose): RadarFund['lps'] {
+  const program = `${c.result.title.replace(/\s*선정\s*결과.*$/, '')} · ${c.field}`, src = { label: '한국벤처투자 선정 결과', url: c.result.url, asOf: c.result.date };
+  const i = lps.findIndex(l => /모태\s*펀드|한국벤처투자/.test(l.name));
+  if (i < 0) return lps.some(l => l.name === '출자사업 선정') ? lps : [...lps, { name: '출자사업 선정', program, src }];
+  return lps[i]!.program ? lps : lps.map((l, j) => (j === i ? { ...l, program, src } : l));
+}
+
 /** 오늘 기준 계산값과 O/X를 얹는다 */
 export function toRow(f0: RadarFund, today: string, fb: RadarFeedback[]): RadarRow {
   const ids = new Set([f0.id, ...(f0.aliasIds ?? [])]);
   const eff = effectOf(fb.filter(x => ids.has(x.fundId)));
-  const f = eff.dropPurpose ? retag({ ...f0, purposes: [] }) : f0;
+  const callPurpose = eff.dropPurpose ? null : callOf(f0);
+  const f = eff.dropPurpose ? retag({ ...f0, purposes: [] }) : callPurpose ? { ...f0, lps: withProgram(f0.lps, callPurpose) } : f0;
   let end: string | null = null, basis: RadarRow['investEndBasis'] = null;
   if (f.investPeriod) {
     const d = new Date(`${f.formed}T00:00:00Z`);
@@ -160,7 +176,7 @@ export function toRow(f0: RadarFund, today: string, fb: RadarFeedback[]): RadarR
     if (end) basis = 'FORMULA';
   }
   return {
-    ...f, investEndEst: end, investEndBasis: basis, monthsLeftEst: end ? monthsBetween(today, end) : null,
+    ...f, callPurpose, investEndEst: end, investEndBasis: basis, monthsLeftEst: end ? monthsBetween(today, end) : null,
     ageMonths: monthsBetween(f.formed, today), hiddenBy: eff.hiddenBy, feedback: { o: eff.o, x: eff.x, notes: eff.notes },
   };
 }

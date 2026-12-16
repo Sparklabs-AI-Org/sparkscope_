@@ -13,12 +13,17 @@ export interface RadarQuery {
   roundEok?: number | null;
   q?: string;
   vehicle?: 'VC' | 'NEWTECH' | 'OTHER';
-  /** 주목적 원문이 있는 펀드만 */
+  /** 주목적을 아는 펀드만(기사 원문 또는 출자 공고). 운용사가 정하는 분야는 뺀다 */
   purposeOnly?: boolean;
   /** 사람이 X로 뺀 펀드도 보기 */
   includeHidden?: boolean;
 }
-export type MatchBasis = 'SOURCE' | 'NAME' | 'UNKNOWN';
+/**
+ * SOURCE 기사 원문·공시 / CALL 한국벤처투자 출자 공고의 분야별 주목적 / NAME 펀드 이름 / OPEN 공고에 그 조건의 제한이 없음 / UNKNOWN 주목적을 모름.
+ * 조건이 여럿이면 가장 약한 근거를 따른다.
+ */
+export type MatchBasis = 'SOURCE' | 'CALL' | 'NAME' | 'OPEN' | 'UNKNOWN';
+const RANK: Record<MatchBasis, number> = { SOURCE: 0, CALL: 1, NAME: 2, OPEN: 3, UNKNOWN: 4 };
 export interface RadarHit { row: RadarRow; basis: MatchBasis; why: string[]; roundShare: number | null }
 
 /** 결성 후 이 개월 수까지가 기본 범위 — 벤처1본부가 정한 "약 2년 반" */
@@ -43,18 +48,21 @@ export function searchRadar(rows: RadarRow[], query: RadarQuery): RadarHit[] {
     if (r.hiddenBy && !query.includeHidden) continue;
     if (r.stage === 'CLOSED' ? !inScope(r, scope) : r.ageMonths >= 12) continue;
     if (vehicle && r.vehicle !== vehicle) continue;
-    if (query.purposeOnly && r.purposes.length === 0) continue;
+    const call = r.callPurpose && !r.callPurpose.open ? r.callPurpose : null;
+    if (query.purposeOnly && r.purposes.length === 0 && !call) continue;
     if (needle) {
-      const hay = [r.name, ...r.gps, ...r.managers.map(m => m.name), ...r.lps.map(l => `${l.name}${l.program ?? ''}`), ...r.purposes.map(p => p.quote), ...r.officialLabels].join(' ').toLowerCase().replace(/\s+/g, '');
+      const hay = [r.name, ...r.gps, ...r.managers.map(m => m.name), ...r.lps.map(l => `${l.name}${l.program ?? ''}`), ...r.purposes.map(p => p.quote), r.callPurpose?.quote ?? '', ...r.officialLabels].join(' ').toLowerCase().replace(/\s+/g, '');
       if (!hay.includes(needle)) continue;
     }
-    let basis: MatchBasis = 'SOURCE', ok = true;
+    let basis = 'SOURCE' as MatchBasis, ok = true;
     const why: string[] = [];
+    const weaker = (b: MatchBasis) => { if (RANK[b] > RANK[basis]) basis = b; };
     for (const [k, v] of wants) {
       if (r.tags[k].includes(v)) why.push(v);
-      else if (r.nameTags[k].includes(v)) { why.push(v); if (basis === 'SOURCE') basis = 'NAME'; }
+      else if (call?.tags[k].includes(v)) { why.push(v); weaker('CALL'); }
+      else if (r.nameTags[k].includes(v)) { why.push(v); weaker('NAME'); }
       // 주목적을 모르는 펀드는 "안 맞는다"고 말할 수 없다 — 맨 뒤에 '확인 필요'로 남긴다.
-      else if (r.purposes.length === 0 && r.tags[k].length === 0 && r.nameTags[k].length === 0) basis = 'UNKNOWN';
+      else if (r.purposes.length === 0 && r.tags[k].length === 0 && r.nameTags[k].length === 0 && !call?.tags[k].length) weaker(call ? 'OPEN' : 'UNKNOWN');
       else { ok = false; break; }
     }
     if (!ok) continue;
@@ -64,10 +72,9 @@ export function searchRadar(rows: RadarRow[], query: RadarQuery): RadarHit[] {
     if (roundShare != null && roundShare > 1) continue;
     hits.push({ row: r, basis, why, roundShare });
   }
-  const B: Record<MatchBasis, number> = { SOURCE: 0, NAME: 1, UNKNOWN: 2 };
   const end = (h: RadarHit) => (h.row.monthsLeftEst != null && h.row.monthsLeftEst >= 0 ? h.row.investEndEst! : '9999');
   return hits.sort((a, b) =>
-    (wants.length ? B[a.basis] - B[b.basis] : 0)
+    (wants.length ? RANK[a.basis] - RANK[b.basis] : 0)
     || (sort === 'size' ? (b.row.sizeEok ?? 0) - (a.row.sizeEok ?? 0) : sort === 'new' ? b.row.formed.localeCompare(a.row.formed) : end(a).localeCompare(end(b)))
     || b.row.formed.localeCompare(a.row.formed));
 }

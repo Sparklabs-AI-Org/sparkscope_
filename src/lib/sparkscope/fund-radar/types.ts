@@ -83,8 +83,29 @@ export const FEEDBACK_REASONS = ['MOTHER', 'NOT_CLOSED', 'SPENT', 'WRONG_PURPOSE
 export type FeedbackReason = (typeof FEEDBACK_REASONS)[number];
 export const HIDING_REASONS: readonly FeedbackReason[] = ['MOTHER', 'NOT_CLOSED', 'SPENT'];
 
+/** 공고문 하나를 가리키는 말(제목·주소·게시일) */
+export interface NoticeRef { title: string; url: string; date: string }
+/**
+ * 공고 기준 주목적 — 한국벤처투자 선정 결과(모태펀드·지역 펀드 등)에서 이 펀드의 출자 분야를 찾고, 그 분야의 출자계획 공고에 적힌 주목적을 옮긴 것.
+ * 이 펀드만의 문장이 아니라 '분야' 단위 조건이라 기사 원문(purposes)과 섞지 않는다.
+ */
+export interface CallPurpose {
+  field: string;
+  /** 공고 문장 그대로. 각주·세부 설명을 뺀 자리는 …로 적는다 */
+  quote: string;
+  /** 운용사나 출자자가 대상을 정하는 분야(루키리그 등) — 공고만으로는 실제 주목적을 알 수 없다 */
+  open: boolean;
+  /** 공고가 정한 분야·단계·지역. 빈 칸은 공고에 그 제한이 없다는 뜻이다(사람이 읽고 적었다) */
+  tags: TagSet;
+  call: NoticeRef;
+  result: NoticeRef;
+  /** 선정 결과에는 펀드 이름이 없다 — 무엇이 맞아서 이 펀드로 보았는지 */
+  matchedBy: string[];
+}
+
 /** 화면·API가 받는 한 줄 — 오늘 기준 계산값과 피드백을 얹은 것 */
 export interface RadarRow extends RadarFund {
+  callPurpose: CallPurpose | null;
   /** 투자기간 종료일(추정) */
   investEndEst: string | null;
   monthsLeftEst: number | null;
