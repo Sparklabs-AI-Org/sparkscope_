@@ -2,7 +2,7 @@
 // 응답 칸 순서는 받는 쪽(벤처본부 도구)이 정한 우선순위를 따른다: 주목적 원문 → LP·출자사업 → 단계 → 딜.
 import { NextResponse } from 'next/server';
 import { getFundRadar, getRadarDeals } from './load';
-import { dealsOf, searchRadar, weekNews, type RadarHit, type RadarQuery, type Scope, type Sort } from './search';
+import { dealsOf, SCOPES, searchRadar, weekNews, type RadarHit, type RadarQuery, type Scope, type Sort } from './search';
 import { FUND_STAGES, fundKey, REGIONS, SECTORS } from './text';
 import type { RadarDeal, RadarRow } from './types';
 
@@ -63,7 +63,7 @@ export async function fundRadarResponse(url: URL): Promise<NextResponse> {
   }
   const q: RadarQuery = {
     fundStage: oneOf(p.get('fundStage'), ['CLOSED', 'GP_SELECTED', 'ANNOUNCED'] as const), sector, stage, region, roundEok: round ? Number(round) : null, q: p.get('q') ?? undefined,
-    scope: oneOf<Scope>(p.get('scope'), ['recent', 'ending', 'all']), sort: oneOf<Sort>(p.get('sort'), ['ending', 'new', 'size']),
+    scope: oneOf<Scope>(p.get('scope'), SCOPES), sort: oneOf<Sort>(p.get('sort'), ['ending', 'new', 'size']),
     vehicle: oneOf(p.get('vehicle'), ['VC', 'NEWTECH', 'OTHER'] as const), purposeOnly: p.get('purposeOnly') === '1',
   };
   const hits = searchRadar(radar.rows, q);

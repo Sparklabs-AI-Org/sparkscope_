@@ -3,7 +3,8 @@
 import { houseKey } from './text';
 import type { FundStageCode, RadarDeal, RadarRow } from './types';
 
-export type Scope = 'recent' | 'ending' | 'all';
+export type Scope = 'recent' | 'ending' | 'ending18' | 'ending24' | 'all';
+export const SCOPES: Scope[] = ['recent', 'ending', 'ending18', 'ending24', 'all'];
 export type Sort = 'ending' | 'new' | 'size';
 export interface RadarQuery {
   scope?: Scope; sort?: Sort;
@@ -30,16 +31,19 @@ export interface RadarHit { row: RadarRow; basis: MatchBasis; why: string[]; rou
 export const RECENT_MONTHS = 30;
 /** 투자기간 종료(추정)까지 이 개월 수 이하면 '소진 임박' */
 export const ENDING_MONTHS = 12;
+/** 투자기간 종료(추정)까지 남은 개월 수로 보는 범위 — 1년, 1년 반, 2년 안에 끝나는 펀드. 뒤 범위가 앞 범위를 포함한다 */
+export const ENDING_WITHIN: Partial<Record<Scope, number>> = { ending: ENDING_MONTHS, ending18: 18, ending24: 24 };
 
 export function inScope(r: RadarRow, scope: Scope): boolean {
-  if (scope === 'ending') return r.monthsLeftEst != null && r.monthsLeftEst >= 0 && r.monthsLeftEst < ENDING_MONTHS;
+  const within = ENDING_WITHIN[scope];
+  if (within) return r.monthsLeftEst != null && r.monthsLeftEst >= 0 && r.monthsLeftEst < within;
   if (scope === 'recent') return r.ageMonths < RECENT_MONTHS;
   return r.ageMonths < RECENT_MONTHS || (r.monthsLeftEst != null && r.monthsLeftEst >= 0);
 }
 
 export function searchRadar(rows: RadarRow[], query: RadarQuery): RadarHit[] {
   const { scope = 'recent', sector, stage, region, roundEok, vehicle } = query;
-  const sort = query.sort ?? (scope === 'ending' ? 'ending' : 'new'); // 새 펀드일수록 남은 돈이 많고, 소진 임박 보기는 먼저 끝나는 순
+  const sort = query.sort ?? (ENDING_WITHIN[scope] ? 'ending' : 'new'); // 새 펀드일수록 남은 돈이 많고, 소진 임박 보기는 먼저 끝나는 순
   const needle = (query.q ?? '').toLowerCase().replace(/\s+/g, '');
   const wants = ([['sectors', sector], ['stages', stage], ['regions', region]] as const).filter(([, v]) => !!v) as ['sectors' | 'stages' | 'regions', string][];
   const hits: RadarHit[] = [];

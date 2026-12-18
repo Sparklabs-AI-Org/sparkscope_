@@ -1843,6 +1843,8 @@ export const EN: Record<string, string> = {
   '조건 지우기': 'Clear filters',
   '펀드 범위': 'Fund range',
   '투자기간 1년 안에 종료': 'Investment period ends within a year',
+  '1년 반 안에 종료': 'Ends within 18 months',
+  '2년 안에 종료': 'Ends within 2 years',
   '투자기간이 남은 전체': 'All still in investment period',
   '투자기간 종료일은 만기일에서 거꾸로 계산한 추정입니다. 실제 남은 투자금은 공개되지 않아 GP에 확인해야 합니다.': 'End dates are estimated back from maturity. Actual dry powder is not public, so check with the GP.',
   '조건에 맞는 펀드가 없습니다. 지역이나 단계 조건을 하나씩 빼 보세요.': 'No matching funds. Try removing the region or stage filter.',

@@ -40,7 +40,7 @@ DB 구조는 바꾸지 않았습니다. 매일 추출기가 새로 읽는 주목
 
 | 이름 | 값 |
 |---|---|
-| `scope` | `recent` 결성 30개월 이내(기본) · `ending` 투자기간 12개월 안에 종료 · `all` |
+| `scope` | `recent` 결성 30개월 이내(기본) · `ending` 투자기간 12개월 안에 종료 · `ending18` 18개월 안 · `ending24` 24개월 안(뒤 범위가 앞 범위를 포함) · `all` |
 | `sector` `stage` `region` | 화면의 선택지 이름 또는 `로봇`, `시드`, `부산` 같은 말. 모르는 값이면 400과 함께 선택지 목록을 준다 |
 | `roundEok` | 라운드 금액(억 원). 펀드 전체보다 크면 뺀다 |
 | `fundStage` | `CLOSED`(기본) · `GP_SELECTED` · `ANNOUNCED`. 결성 전 펀드의 금액은 `targetEok`(목표액)에 들어간다 |

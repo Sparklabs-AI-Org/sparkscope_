@@ -4,7 +4,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useT } from '@/lib/i18n/client';
 import type { Translate } from '@/lib/i18n/translate';
-import { ENDING_MONTHS, inScope, searchRadar, type RadarHit, type Scope, type Sort } from '@/lib/sparkscope/fund-radar/search';
+import { ENDING_MONTHS, ENDING_WITHIN, inScope, SCOPES, searchRadar, type RadarHit, type Scope, type Sort } from '@/lib/sparkscope/fund-radar/search';
 import { FUND_STAGES, houseKey, REGIONS, SECTORS } from '@/lib/sparkscope/fund-radar/text';
 import type { CallPurpose, Evidence, FeedbackReason, RadarDeal, RadarMeta, RadarRow, SourceRef } from '@/lib/sparkscope/fund-radar/types';
 
@@ -169,8 +169,8 @@ export function FundRadar({ rows, deals, meta, today, news, mine: mine0, feedbac
 }) {
   const t = useT();
   const one = <T extends string>(v: string | undefined, xs: readonly T[], d: T): T => ((xs as readonly string[]).includes(v ?? '') ? (v as T) : d);
-  const [scope, setScope] = useState<Scope>(one<Scope>(initial.scope, ['recent', 'ending', 'all'], 'recent'));
-  const [sort, setSort] = useState<Sort>(one<Sort>(initial.sort, ['ending', 'new', 'size'], initial.scope === 'ending' ? 'ending' : 'new'));
+  const [scope, setScope] = useState<Scope>(one<Scope>(initial.scope, SCOPES, 'recent'));
+  const [sort, setSort] = useState<Sort>(one<Sort>(initial.sort, ['ending', 'new', 'size'], ENDING_WITHIN[initial.scope as Scope] ? 'ending' : 'new'));
   const [sector, setSector] = useState(initial.sector ?? '');
   const [stage, setStage] = useState(initial.stage ?? '');
   const [region, setRegion] = useState(initial.region ?? '');
@@ -186,7 +186,7 @@ export function FundRadar({ rows, deals, meta, today, news, mine: mine0, feedbac
   // 조건을 주소에 남겨 그대로 공유할 수 있게 한다.
   useEffect(() => {
     const p = new URLSearchParams();
-    for (const [k, v] of Object.entries({ scope: scope === 'recent' ? '' : scope, sort: sort === (scope === 'ending' ? 'ending' : 'new') ? '' : sort, sector, stage, region, roundEok: round, vehicle, q, purposeOnly: purposeOnly ? '1' : '' })) if (v) p.set(k, v);
+    for (const [k, v] of Object.entries({ scope: scope === 'recent' ? '' : scope, sort: sort === (ENDING_WITHIN[scope] ? 'ending' : 'new') ? '' : sort, sector, stage, region, roundEok: round, vehicle, q, purposeOnly: purposeOnly ? '1' : '' })) if (v) p.set(k, v);
     window.history.replaceState(null, '', `${window.location.pathname}${p.size ? `?${p}` : ''}`);
     setN(PAGE);
   }, [scope, sort, sector, stage, region, round, vehicle, q, purposeOnly]);
@@ -209,7 +209,8 @@ export function FundRadar({ rows, deals, meta, today, news, mine: mine0, feedbac
 
   const counts = useMemo(() => {
     const live = rows.filter(r => !r.hiddenBy);
-    return { recent: live.filter(r => inScope(r, 'recent')).length, ending: live.filter(r => inScope(r, 'ending')).length, all: live.length };
+    const n = (s: Scope) => live.filter(r => inScope(r, s)).length;
+    return { recent: n('recent'), ending: n('ending'), ending18: n('ending18'), ending24: n('ending24'), all: live.length } satisfies Record<Scope, number>;
   }, [rows]);
   const filtering = !week && !!(sector || stage || region);
   const groups: [RadarHit['basis'], string][] = [['SOURCE', '주목적 원문이나 공시에서 조건을 확인한 펀드'], ['CALL', '출자 공고 기준으로 조건이 맞는 펀드'], ['NAME', '펀드 이름으로만 짐작한 펀드'], ['OPEN', '출자 공고에 이 조건의 제한이 없는 펀드'], ['UNKNOWN', '주목적을 몰라 확인이 필요한 펀드']];
@@ -260,8 +261,8 @@ export function FundRadar({ rows, deals, meta, today, news, mine: mine0, feedbac
       </section>
 
       <div className="mt-4 flex flex-wrap gap-1.5" role="tablist" aria-label={t('펀드 범위')}>
-        {([['recent', '결성 2년 반 이내'], ['ending', '투자기간 1년 안에 종료'], ['all', '투자기간이 남은 전체']] as const).map(([k, l]) => (
-          <button key={k} type="button" role="tab" aria-selected={!week && scope === k} onClick={() => { setWeek(null); setScope(k); setSort(k === 'ending' ? 'ending' : 'new'); }}
+        {([['recent', '결성 2년 반 이내'], ['ending', '투자기간 1년 안에 종료'], ['ending18', '1년 반 안에 종료'], ['ending24', '2년 안에 종료'], ['all', '투자기간이 남은 전체']] as const).map(([k, l]) => (
+          <button key={k} type="button" role="tab" aria-selected={!week && scope === k} onClick={() => { setWeek(null); setScope(k); setSort(ENDING_WITHIN[k] ? 'ending' : 'new'); }}
             className={`rounded-lg border px-3 py-1.5 text-[13px] font-bold ${!week && scope === k ? 'border-spark-purple bg-spark-purple text-white' : 'border-spark-border bg-white text-spark-ink-soft hover:border-spark-purple/40'}`}>{t(l)} <span className="tabular-nums opacity-80">{counts[k].toLocaleString('ko-KR')}</span></button>
         ))}
       </div>
