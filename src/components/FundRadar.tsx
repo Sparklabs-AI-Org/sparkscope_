@@ -96,6 +96,18 @@ function CallBlock({ c, full, t }: { c: CallPurpose; full: boolean; t: Translate
   );
 }
 
+/** 같은 운용사가 긴 이름과 짧은 이름으로 두 번 적힌 것은 한 번만 보여 준다. 자료와 API는 그대로 둔다. */
+const HOUSE_SUFFIX = /^(인베스트먼트|인베스트|벤처스|벤처투자|파트너스)$/;
+function uniqInvestors(names: string[]): string[] {
+  const out: string[] = [];
+  for (const n of names) {
+    const k = houseKey(n);
+    const i = out.findIndex(o => houseKey(o) === k || (o.startsWith(n) && HOUSE_SUFFIX.test(o.slice(n.length))) || (n.startsWith(o) && HOUSE_SUFFIX.test(n.slice(o.length))));
+    if (i < 0) out.push(n); else if (n.length > out[i]!.length) out[i] = n;
+  }
+  return out;
+}
+
 function Card({ hit, deals, mine, setMine, t, canVote }: { hit: RadarHit; deals: RadarDeal[]; mine: Mine[string] | undefined; setMine: (m: Mine[string] | undefined) => void; t: Translate; canVote: boolean }) {
   const r = hit.row;
   const [all, setAll] = useState(false);
@@ -120,6 +132,9 @@ function Card({ hit, deals, mine, setMine, t, canVote }: { hit: RadarHit; deals:
       </div>
 
       <div className="mt-2.5"><Tags row={r} t={t} /></div>
+      {hit.basis === 'OPEN' && hit.unstated.length > 0 && <p className="mt-2 text-[12.5px] text-spark-ink-soft">
+        {hit.why.length > 0 && <><span className="text-spark-muted">{t('근거를 찾은 조건')}</span> <b className="font-semibold">{hit.why.map(x => t(x)).join(', ')}</b> · </>}
+        <span className="text-spark-muted">{t('주목적 문장·공고에 적혀 있지 않은 조건')}</span> {hit.unstated.map(x => t(x)).join(', ')}</p>}
 
       {r.purposes.length > 0 ? (
         <ul className="mt-2.5 space-y-1.5">{r.purposes.slice(0, all ? 9 : 2).map(p => (
@@ -138,7 +153,7 @@ function Card({ hit, deals, mine, setMine, t, canVote }: { hit: RadarHit; deals:
           <ul className="mt-1 space-y-1">{deals.slice(0, all ? 20 : 3).map(d => (
             <li key={d.src.url + d.company} className="text-[12.5px] leading-relaxed">
               <span className="tabular-nums text-spark-muted">{dot(d.date)}</span> <b className="font-semibold">{d.company}</b> {[d.round && t(ROUND[d.round] ?? d.round), d.amountText].filter(Boolean).join(' ')}
-              <span className="text-spark-ink-soft"> · {t('투자자')} {d.investors.join(', ')}</span> <Src e={d.src} />
+              <span className="text-spark-ink-soft"> · {t('투자자')} {uniqInvestors(d.investors).join(', ')}</span> <Src e={d.src} />
             </li>
           ))}</ul>
         </div>
@@ -201,7 +216,7 @@ export function FundRadar({ rows, deals, meta, today, news, mine: mine0, feedbac
   const hits = useMemo(() => {
     if (week) {
       const ids = new Set(week === 'new' ? news.newFunds : news.enteredEnding);
-      return rows.filter(r => ids.has(r.id)).map((row): RadarHit => ({ row, basis: 'SOURCE', why: [], roundShare: null }));
+      return rows.filter(r => ids.has(r.id)).map((row): RadarHit => ({ row, basis: 'SOURCE', why: [], unstated: [], roundShare: null }));
     }
     const amount = Number(round);
     return searchRadar(rows, { scope, sort, sector: sector || undefined, stage: stage || undefined, region: region || undefined, roundEok: amount > 0 ? amount : null, q, vehicle: (vehicle || undefined) as RadarRow['vehicle'] | undefined, purposeOnly, includeHidden: hidden });
@@ -213,7 +228,7 @@ export function FundRadar({ rows, deals, meta, today, news, mine: mine0, feedbac
     return { recent: n('recent'), ending: n('ending'), ending18: n('ending18'), ending24: n('ending24'), all: live.length } satisfies Record<Scope, number>;
   }, [rows]);
   const filtering = !week && !!(sector || stage || region);
-  const groups: [RadarHit['basis'], string][] = [['SOURCE', '주목적 원문이나 공시에서 조건을 확인한 펀드'], ['CALL', '출자 공고 기준으로 조건이 맞는 펀드'], ['NAME', '펀드 이름으로만 짐작한 펀드'], ['OPEN', '출자 공고에 이 조건의 제한이 없는 펀드'], ['UNKNOWN', '주목적을 몰라 확인이 필요한 펀드']];
+  const groups: [RadarHit['basis'], string][] = [['SOURCE', '주목적 원문이나 공시에서 조건을 확인한 펀드'], ['CALL', '출자 공고 기준으로 조건이 맞는 펀드'], ['NAME', '펀드 이름으로만 짐작한 펀드'], ['OPEN', '주목적은 알지만 일부 조건이 적혀 있지 않은 펀드'], ['UNKNOWN', '주목적을 몰라 확인이 필요한 펀드']];
   const by = (b: RadarHit['basis']) => hits.filter(h => h.basis === b).length;
   const shown = hits.slice(0, n);
   const reset = () => { setSector(''); setStage(''); setRegion(''); setRound(''); setVehicle(''); setQ(''); setPurposeOnly(false); setWeek(null); };
@@ -266,7 +281,7 @@ export function FundRadar({ rows, deals, meta, today, news, mine: mine0, feedbac
             className={`rounded-lg border px-3 py-1.5 text-[13px] font-bold ${!week && scope === k ? 'border-spark-purple bg-spark-purple text-white' : 'border-spark-border bg-white text-spark-ink-soft hover:border-spark-purple/40'}`}>{t(l)} <span className="tabular-nums opacity-80">{counts[k].toLocaleString('ko-KR')}</span></button>
         ))}
       </div>
-      <p className="mt-3 text-[13px]"><b className="tabular-nums">{filtering ? t('확인된 펀드 {a}개, 공고 기준 {d}개, 이름으로 짐작 {b}개, 제한 없음 {e}개, 확인 필요 {c}개', { a: by('SOURCE'), d: by('CALL'), b: by('NAME'), e: by('OPEN'), c: by('UNKNOWN') }) : t('{n}개 펀드', { n: hits.length.toLocaleString('ko-KR') })}</b> <span className="text-spark-muted">· {t('투자기간 종료일은 만기일에서 거꾸로 계산한 추정입니다. 실제 남은 투자금은 공개되지 않아 GP에 확인해야 합니다.')}</span></p>
+      <p className="mt-3 text-[13px]"><b className="tabular-nums">{filtering ? t('확인된 펀드 {a}개, 공고 기준 {d}개, 이름으로 짐작 {b}개, 조건 언급 없음 {e}개, 확인 필요 {c}개', { a: by('SOURCE'), d: by('CALL'), b: by('NAME'), e: by('OPEN'), c: by('UNKNOWN') }) : t('{n}개 펀드', { n: hits.length.toLocaleString('ko-KR') })}</b> <span className="text-spark-muted">· {t('투자기간 종료일은 만기일에서 거꾸로 계산한 추정입니다. 실제 남은 투자금은 공개되지 않아 GP에 확인해야 합니다.')}</span></p>
 
       {hits.length === 0 && <p className="mt-3 rounded-xl border border-dashed border-spark-border bg-white px-4 py-8 text-center text-[13px] text-spark-muted">{t('조건에 맞는 펀드가 없습니다. 지역이나 단계 조건을 하나씩 빼 보세요.')}</p>}
       {filtering ? groups.map(([b, label]) => {

@@ -34,7 +34,7 @@ function fundJson(r: RadarRow, deals: RadarDeal[], hit?: RadarHit) {
     gpRecentDeals: dealsOf(r.gps, deals).slice(0, 20),
     sources: r.sources, articles: r.articles, origins: r.origins,
     feedback: r.feedback, hiddenBy: r.hiddenBy,
-    ...(hit ? { match: { basis: hit.basis, why: hit.why, roundShareOfFund: hit.roundShare } } : {}),
+    ...(hit ? { match: { basis: hit.basis, why: hit.why, notStated: hit.unstated, roundShareOfFund: hit.roundShare } } : {}),
   };
 }
 
