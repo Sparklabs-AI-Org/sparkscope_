@@ -1,0 +1,31 @@
+name: Compare models (temporary, model migration branch only)
+
+# 2026-12-21 gpt-4o·gpt-4.1 종료 대응 브랜치에서 한 번만 쓰는 비교 실행. 병합 전에 지운다.
+# DB는 읽기만 한다(scripts/compare-models.ts).
+on:
+  push:
+    branches: [eunbit/model-migration-gpt6]
+    paths: [scripts/compare-models.ts, .github/workflows/compare-models-tmp.yml]
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm ci
+      - run: npx prisma generate
+      - name: Run comparison
+        env:
+          POSTGRES_PRISMA_URL: ${{ secrets.POSTGRES_PRISMA_URL }}
+          POSTGRES_URL_NON_POOLING: ${{ secrets.POSTGRES_URL_NON_POOLING }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: npx tsx scripts/compare-models.ts | tee compare-result.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compare-result
+          path: compare-result.md

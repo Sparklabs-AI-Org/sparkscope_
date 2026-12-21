@@ -5,8 +5,8 @@
  * DB/AI 텍스트 — 기사 제목, 위기 원인 문장, 경쟁사 트렌드처럼 매번 값이 다른 것 — 만 맡는다.
  *
  * 설계:
- * - 모델은 분류용과 같은 gpt-4o-mini. 제목 한 건이 ~25토큰이라 단가($0.15/$0.60 per Mtok)
- *   기준 전체 백필도 1달러 이하다. 품질이 아쉬우면 여기 모델명만 바꾸면 된다.
+ * - 모델은 분류용과 같은 FAST 모델(models.ts, 2026-12-21부터 gpt-6-luna). 제목 한 건이 ~25토큰이라
+ *   단가($0.10/$0.50 per Mtok) 기준 전체 백필도 1달러 이하다. 모델은 models.ts 한 곳에서 바꾼다.
  * - 기사 제목은 Article.titleEn에 캐시한다. 같은 기사를 다시 볼 때 재번역하지 않는다.
  * - 화면에 뜨는 것만 번역한다(레이지). 전체 백필은 scripts/backfill-title-en.ts가 따로 한다.
  * - 번역 실패는 조용히 한국어 원문으로 떨어진다 — 화면이 비는 것보다 낫다.
@@ -14,6 +14,7 @@
 import OpenAI from 'openai';
 import { prisma } from '@/lib/prisma';
 import { PACKS, needsTranslationAnyLocale, detectSourceLocale } from './locale';
+import { fastParams } from '@/lib/sparkscope/models';
 
 // 지연 생성: 모듈을 import 하는 것만으로 키를 요구하면, 이 모듈이 딸려 들어간 곳
 // (클라이언트 번들 등)에서 "Missing credentials"로 화면이 죽는다. 실제로 번역할 때만 만든다.
@@ -23,7 +24,6 @@ function client(): OpenAI {
   return _openai;
 }
 
-const TRANSLATE_MODEL = 'gpt-4o-mini';
 const BATCH_SIZE = 20;
 /** 배치를 동시에 몇 개까지 던질지 — 순차로 돌리면 화면 하나에 수십 초가 걸린다. */
 const CONCURRENCY = 8;
@@ -146,8 +146,7 @@ export async function translateBatch(texts: string[], target: 'en' | 'ko' = 'en'
     const chunk = texts.slice(i, i + BATCH_SIZE);
     try {
       const resp = await client().chat.completions.create({
-        model: TRANSLATE_MODEL,
-        max_tokens: 2000,
+        ...fastParams(2000),
         messages: [
           { role: 'system', content: target === 'ko' ? SYSTEM_KO : SYSTEM_EN },
           { role: 'user', content: JSON.stringify(chunk) },

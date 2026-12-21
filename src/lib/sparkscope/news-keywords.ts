@@ -19,11 +19,11 @@
  */
 import OpenAI from 'openai';
 import { prisma } from '@/lib/prisma';
+import { fastParams } from '@/lib/sparkscope/models';
 
 let _openai: OpenAI | null = null;
 const client = () => (_openai ??= new OpenAI({ apiKey: process.env.OPENAI_API_KEY! }));
 
-const MODEL = 'gpt-4o-mini';
 const KIND = 'news_entities';
 const BATCH = 40;
 /** 이름을 뽑을 최대 기사 수. 후보가 이보다 많으면 앞쪽(중요도 순)만 본다. */
@@ -128,9 +128,8 @@ async function extractBatch(batch: Keywordable[]): Promise<Map<string, Entity[]>
   const out = new Map<string, Entity[]>();
   try {
     const res = await client().chat.completions.create({
-      model: MODEL,
+      ...fastParams(),
       messages: [{ role: 'system', content: SYSTEM }, { role: 'user', content: listing }],
-      temperature: 0,
       response_format: { type: 'json_object' },
     });
     const parsed = JSON.parse(res.choices[0]?.message?.content ?? '{}') as
@@ -291,9 +290,8 @@ async function extractTopicBatch(batch: Keywordable[]): Promise<Map<string, Enti
   const out = new Map<string, Entity[]>();
   try {
     const res = await client().chat.completions.create({
-      model: MODEL,
+      ...fastParams(),
       messages: [{ role: 'system', content: TOPIC_SYSTEM }, { role: 'user', content: listing }],
-      temperature: 0,
       response_format: { type: 'json_object' },
     });
     const parsed = JSON.parse(res.choices[0]?.message?.content ?? '{}') as

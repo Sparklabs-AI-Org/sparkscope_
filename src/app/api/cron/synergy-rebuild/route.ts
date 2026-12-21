@@ -18,11 +18,11 @@ import { NextRequest, NextResponse } from 'next/server';
 import OpenAI from 'openai';
 import { prisma } from '@/lib/prisma';
 import { buildCandidates, buildVerifyUser, VERIFY_SYSTEM, extractJsonArray, RELATIONS, type Verdict, type RelationKey } from '@/lib/sparkscope/synergy';
+import { fastParams } from '@/lib/sparkscope/models';
 
 export const runtime = 'nodejs';
 export const maxDuration = 300;
 
-const MODEL = 'gpt-4o-mini';
 const BATCH = 8;
 // 한 번 실행에서 LLM에 보낼 조합 상한 — maxDuration(300초) 안에 끝나야 한다.
 // 넘치는 후보는 다음 주 실행이 이어서 처리한다(이미 판정된 쌍은 건너뛰므로 진행된다).
@@ -64,7 +64,7 @@ export async function GET(request: NextRequest) {
       let verdicts: Verdict[] = [];
       try {
         const resp = await openai.chat.completions.create({
-          model: MODEL, max_tokens: 1600,
+          ...fastParams(1600),
           messages: [{ role: 'system', content: VERIFY_SYSTEM }, { role: 'user', content: buildVerifyUser(chunk) }],
         });
         verdicts = JSON.parse(extractJsonArray(resp.choices[0]?.message?.content ?? '')) as Verdict[];

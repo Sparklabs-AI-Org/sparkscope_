@@ -26,9 +26,9 @@ import { loadProgramNews } from './program-news';
 import { loadAiNews } from './ai-news';
 import { loadIndustryNews } from './industry-news';
 import { BRIEFING_COUNT, broadcastFor, kstDateKey, type BriefingHeadline, type BroadcastWindow, type BriefingProgram } from './briefing';
+import { deepParams } from '@/lib/sparkscope/models';
 
 const KIND_RECO = 'briefing_reco';
-const RANK_MODEL = 'gpt-4.1';
 const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
 /** 교체 후보 중 해외 기사 창 — 검수 화면 후보와 같은 7일 */
 const PICKER_WINDOW_DAYS = 7;
@@ -357,8 +357,7 @@ async function rankWithAI(
     pools[g].forEach((c, i) => lines.push(`${g}${i}. ${c.label.includes('국내') ? '[국내] ' : ''}${(g === 'D' || g === 'R') && (c as Partial<IntraCandidate>).company ? `[회사: ${(c as Partial<IntraCandidate>).company}] ` : ''}${c.title} — ${c.summary}${c.importance ? ` [${c.importance}]` : ''}`));
   });
   const resp = await openai.chat.completions.create({
-    model: RANK_MODEL,
-    temperature: 0,
+    ...deepParams(),
     response_format: { type: 'json_object' },
     messages: [{ role: 'system', content: RANK_SYSTEM }, { role: 'user', content: lines.join('\n') }],
   });
@@ -412,8 +411,7 @@ async function financeRelevant(items: BriefingCandidate[]): Promise<Set<number>>
   if (items.length === 0) return all;
   try {
     const resp = await openai.chat.completions.create({
-      model: RANK_MODEL,
-      temperature: 0,
+      ...deepParams(),
       response_format: { type: 'json_object' },
       messages: [
         { role: 'system', content: `${FINANCE_RULES}\n\n위 기준을 통과하는 후보의 번호만 고르세요. 애매하면 빼세요. JSON으로만: {"keep":[번호,...]}` },
@@ -455,8 +453,7 @@ async function sameEventElsewhere(c: BriefingCandidate): Promise<{ source: strin
     const original = (await prisma.interNews.findUnique({ where: { url: c.url }, select: { title: true } }).catch(() => null))?.title ?? c.title;
     // 제목 그대로 검색하면 그 매체 글만 나온다 — 짧은 영문 검색어(다른 표기 포함)를 만든다(FT 'Google shares tumble…' → 'Alphabet shares fall AI spending cash burn').
     const qResp = await openai.chat.completions.create({
-      model: RANK_MODEL,
-      temperature: 0,
+      ...deepParams(),
       response_format: { type: 'json_object' },
       messages: [
         { role: 'system', content: '뉴스 제목을 보고 같은 사건을 다룬 다른 매체 기사를 찾을 영어 검색어를 4~6단어로 만드세요. 회사는 다른 매체가 쓸 법한 이름(예: Google 실적이면 Alphabet)으로, 숫자·인용·수식어는 빼고 사건의 핵심 낱말만. JSON으로만: {"q":"..."}' },
@@ -481,8 +478,7 @@ async function sameEventElsewhere(c: BriefingCandidate): Promise<{ source: strin
     }).filter(h => h.url && h.source && !c.url.includes(h.source));
     if (hits.length === 0) return [];
     const resp = await openai.chat.completions.create({
-      model: RANK_MODEL,
-      temperature: 0,
+      ...deepParams(),
       response_format: { type: 'json_object' },
       messages: [
         { role: 'system', content: '[기준 기사]와 같은 사건(같은 발표·실적·거래)을 다룬 [후보] 번호를 고르세요. 회사 이름 표기가 달라도(Google/Alphabet) 같은 사건이면 고릅니다. 다른 회사·다른 사건이면 고르지 마세요. JSON으로만: {"same":[번호,...]}' },
@@ -504,8 +500,7 @@ async function sameEventDuplicates(items: BriefingCandidate[]): Promise<Set<numb
   if (items.length < 2) return new Set();
   try {
     const resp = await openai.chat.completions.create({
-      model: RANK_MODEL,
-      temperature: 0,
+      ...deepParams(),
       response_format: { type: 'json_object' },
       messages: [
         { role: 'system', content: '뉴스 목록에서 같은 사건(같은 발표·사고·거래·발견)을 다룬 항목끼리 묶으세요. 매체·언어·표현이 달라도 같은 사건이면 같은 묶음입니다. 같은 회사의 다른 소식, 같은 주제의 다른 사건은 묶지 마세요. JSON으로만: {"groups":[[0,3],[2,5]]} — 같은 사건이 없으면 {"groups":[]}' },
@@ -534,8 +529,7 @@ async function alreadyBriefedEvents(items: BriefingCandidate[], history: string[
   if (items.length === 0 || history.length === 0) return new Set();
   try {
     const resp = await openai.chat.completions.create({
-      model: RANK_MODEL,
-      temperature: 0,
+      ...deepParams(),
       response_format: { type: 'json_object' },
       messages: [
         { role: 'system', content: '[후보] 뉴스 중 [이미 방송한 뉴스]와 같은 사건을 다룬 것을 고르세요. 매체·언어·표현이 달라도 같은 발표·사고·거래·논란이면 같은 사건입니다. 같은 회사라도 새 발표·새 결정·새 거래처럼 새로운 진전이면 다른 사건입니다. JSON으로만: {"same":[후보 번호,...]} — 없으면 {"same":[]}' },

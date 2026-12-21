@@ -1,13 +1,13 @@
 // Inter(해외 트렌드) 탭 — 섹터 배지("긴급"/"모니터링"/"기회") 사유 한 줄 요약.
-// analyzer.ts의 summarizeCrisisCause와 동일한 OpenAI 호출 패턴(gpt-4o-mini, JSON 스키마, 실패 시 null).
+// analyzer.ts의 summarizeCrisisCause와 동일한 OpenAI 호출 패턴(FAST 모델, JSON 스키마, 실패 시 null).
 
 import OpenAI from 'openai';
+import { fastParams } from '@/lib/sparkscope/models';
 
 const openai = new OpenAI({
   apiKey: process.env.OPENAI_API_KEY!,
 });
 
-const MODEL = 'gpt-4o-mini';
 
 const BADGE_URGENCY_SYSTEM =
   '너는 스타트업 액셀러레이터의 해외 트렌드 분석가다. 주어진 분야의 실제 집계 지표와 최근 기사 제목을 보고, ' +
@@ -49,8 +49,7 @@ ${titles.map((t, i) => `${i + 1}. ${t}`).join('\n')}
 출력 스키마: {"reason": "..."}
 JSON 객체만 반환:`;
     const resp = await openai.chat.completions.create({
-      model: MODEL,
-      max_tokens: 150,
+      ...fastParams(150),
       messages: [
         { role: 'system', content: BADGE_URGENCY_SYSTEM },
         { role: 'user', content: userContent },

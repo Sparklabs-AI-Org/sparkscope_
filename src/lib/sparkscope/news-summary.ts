@@ -16,11 +16,11 @@ import OpenAI from 'openai';
 import { createHash } from 'node:crypto';
 import { prisma } from '@/lib/prisma';
 import type { DigestItem } from './news-digest';
+import { fastParams } from '@/lib/sparkscope/models';
 
 let _openai: OpenAI | null = null;
 const client = () => (_openai ??= new OpenAI({ apiKey: process.env.OPENAI_API_KEY! }));
 
-const MODEL = 'gpt-4o-mini';
 const KIND = 'news_plain';
 /** 한 번의 조회에서 새로 요약할 최대 건수. 나머지는 다음 조회가 채운다. */
 const MAX_NEW = 12;
@@ -148,8 +148,7 @@ export async function ensureSummaries(items: DigestItem[]): Promise<DigestItem[]
         ...(i.alsoIn.length ? { alsoCoveredBy: i.alsoIn.map(a => a.source) } : {}),
       }));
       const resp = await client().chat.completions.create({
-        model: MODEL,
-        max_tokens: 6000,
+        ...fastParams(6000),
         response_format: { type: 'json_object' },
         messages: [
           { role: 'system', content: SYSTEM },

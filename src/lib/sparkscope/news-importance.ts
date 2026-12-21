@@ -18,11 +18,11 @@
  */
 import OpenAI from 'openai';
 import { prisma } from '@/lib/prisma';
+import { fastParams } from '@/lib/sparkscope/models';
 
 let _openai: OpenAI | null = null;
 const client = () => (_openai ??= new OpenAI({ apiKey: process.env.OPENAI_API_KEY! }));
 
-const MODEL = 'gpt-4o-mini';
 const KIND = 'news_importance';
 /** 한 번의 LLM 호출에 넣을 제목 수. 제목만 보내므로 넉넉히 담을 수 있다. */
 const BATCH = 40;
@@ -115,9 +115,8 @@ async function scoreBatch(batch: Scorable[]): Promise<Map<string, Verdict>> {
   const out = new Map<string, Verdict>();
   try {
     const res = await client().chat.completions.create({
-      model: MODEL,
+      ...fastParams(),
       messages: [{ role: 'system', content: SYSTEM }, { role: 'user', content: listing }],
-      temperature: 0,
       response_format: { type: 'json_object' },
     });
     const raw = res.choices[0]?.message?.content ?? '{}';

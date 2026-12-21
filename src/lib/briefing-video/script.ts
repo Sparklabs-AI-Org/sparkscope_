@@ -13,6 +13,7 @@ import OpenAI from 'openai';
 import type { BriefingHeadline, BriefingSnapshot } from '../sparkscope/briefing';
 import { articleExcerpt, cjkTitleMatch } from './article-text';
 import { prisma } from '@/lib/prisma';
+import { deepParams } from '@/lib/sparkscope/models';
 
 /**
  * 해외 트렌드 카드의 원문 제목 — 카드 제목은 한국어 번역본이라 일본어·영어 원문 본문과 낱말이 겹치지 않아
@@ -28,7 +29,6 @@ function fallbackText(h: BriefingHeadline): string {
   return h.kind === 'inter' ? `${h.title}.` : `${h.title}. ${h.summary}`;
 }
 
-const MODEL = 'gpt-4.1';
 const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
 
 export interface ScriptSegment {
@@ -160,8 +160,7 @@ async function rewriteCliches(byIndex: Map<number, string>, heads: BriefingHeadl
   if (bad.length === 0) return;
   try {
     const resp = await openai.chat.completions.create({
-      model: MODEL,
-      temperature: 0.2,
+      ...deepParams(),
       response_format: { type: 'json_object' },
       messages: [
         { role: 'system', content: '브리핑 대본에서 상투적인 해석 문장("주목할 만합니다", "의미가 있습니다", "기대됩니다", "~할 전망입니다", "참고할 만합니다" 등)만 고칩니다. 그 문장을 "누구에게 무엇이 달라지는지"(예: "포트폴리오사 입장에선 ~", "다만 ~가 변수입니다")로 바꾸고, 나머지 문장·사실·숫자는 그대로 둡니다. 새 사실을 만들지 마세요. JSON으로만: {"items":[{"index":0,"text":"..."}]}' },
@@ -250,8 +249,7 @@ async function findUngrounded(h: BriefingHeadline, body: string, narration: stri
   try {
     const written = [narration, extra?.headline, extra?.brief, ...(extra?.points ?? []).map(p => `${p.label}: ${p.text}`)].filter(Boolean).join('\n');
     const resp = await openai.chat.completions.create({
-      model: MODEL,
-      temperature: 0,
+      ...deepParams(),
       response_format: { type: 'json_object' },
       messages: [
         { role: 'system', content: '원문 대조 검수자입니다. [작성물]에 [원문]에 없는 이름(회사·기관·인물·제품)이나 숫자·날짜·사실이 있으면 모두 찾아내세요. [원문]의 제목·요약·출처·본문 발췌에 나오는 모든 표현은 원문에 있는 것입니다(출처 매체 이름 포함). 표현을 바꿔 쓴 것, 원문에서 직접 알 수 있는 것도 허용합니다. 확실히 근거가 없는 고유명사·숫자·날짜만 지적하고, 의심만 되면 지적하지 마세요. 다만 "분류 라벨"로 표시된 말은 사실이 아니므로 그것을 회사나 기관 이름처럼 쓴 것은 지적하세요. JSON으로만: {"bad":["문제 표현", ...]} — 문제가 없으면 빈 배열.' },
@@ -319,8 +317,7 @@ export async function writeBriefingScript(snapshot: BriefingSnapshot, frame?: Sc
   const extras = new Map<number, { headline?: string; brief?: string; points?: { label: string; text: string }[] }>();
   const writeOne = async (h: BriefingHeadline, i: number, feedback = ''): Promise<string> => {
     const resp = await openai.chat.completions.create({
-      model: MODEL,
-      temperature: 0.3,
+      ...deepParams(),
       response_format: { type: 'json_object' },
       messages: [
         { role: 'system', content: SYSTEM },
