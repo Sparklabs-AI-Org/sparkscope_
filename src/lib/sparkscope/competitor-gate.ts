@@ -7,9 +7,9 @@
  * 그래서 수집 단계에서 AC·VC 기사만 AI로 한 번 더 본다. 실패하면 전부 통과(수집을 막지 않는다).
  */
 import OpenAI from 'openai';
+import { deepParams } from '@/lib/sparkscope/models';
 
 // mini로 25개 참/거짓을 순서대로 받았더니 순서가 밀려 야구 기사가 통과하고 정상 기사가 빠졌다(시험) — 4.1에 '제외 번호'만 받는다.
-const MODEL = 'gpt-4.1';
 const BATCH = 20;
 const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
 
@@ -40,8 +40,7 @@ export async function competitorRelevant(items: GateItem[]): Promise<boolean[]> 
     const chunk = items.slice(i, i + BATCH);
     try {
       const resp = await openai.chat.completions.create({
-        model: MODEL,
-        temperature: 0,
+        ...deepParams(),
         response_format: { type: 'json_object' },
         messages: [
           { role: 'system', content: SYSTEM },

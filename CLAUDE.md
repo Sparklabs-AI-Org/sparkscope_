@@ -208,7 +208,7 @@ git commit --no-verify
 | 대상 | 담당 | 비고 |
 |---|---|---|
 | UI 문구(버튼·라벨·안내문) | `src/lib/i18n/en.ts` 사전 | 키가 **한국어 원문 그 자체**다 |
-| 기사 제목·AI 문장 | `Article.titleEn` 등 번역 캐시 | `translate-content.ts`가 gpt-4o-mini로 채운다 |
+| 기사 제목·AI 문장 | `Article.titleEn` 등 번역 캐시 | `translate-content.ts`가 FAST 모델(`models.ts`)로 채운다 |
 
 - ✅ 새 UI 문구는 `t('한국어 원문')`으로 감싸고 `en.ts`에 영어를 추가한다. **사전에 없으면
   한국어가 그대로 나온다** — 빠뜨려도 화면이 깨지지 않지만, EN 화면에 한국어가 섞인다.

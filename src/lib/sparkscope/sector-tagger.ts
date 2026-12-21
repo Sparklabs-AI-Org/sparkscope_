@@ -7,13 +7,14 @@
  */
 import OpenAI from 'openai';
 import { COMPANY_BIO_SECTORS, COMPANY_AI_SECTORS, COMPANY_OTHER_SECTORS } from './inter-taxonomy';
+import { deepParams, DEEP_MODEL } from '@/lib/sparkscope/models';
 
 const BIO_SECTORS = COMPANY_BIO_SECTORS;
 const AI_SECTORS = COMPANY_AI_SECTORS;
 const OTHER_SECTORS = COMPANY_OTHER_SECTORS;
 
 // 경계 판단(도구 vs 상품)이 필요한 태깅이라 mini보다 한 단계 위를 쓴다. 1회성이라 비용 무시 가능.
-export const TAG_MODEL = 'gpt-4o';
+export const TAG_MODEL = DEEP_MODEL; // 로그·드라이런 표시용. 실제 호출은 deepParams()
 export const TAG_BATCH = 10;
 
 export type Tagged = { name: string; domain: '바이오' | 'AI' | '기타산업'; sector: string | null; reason: string };
@@ -84,8 +85,7 @@ export async function tagBatch(
   batch: Array<{ name: string; notes: string }>,
 ): Promise<Tagged[]> {
   const resp = await openai.chat.completions.create({
-    model: TAG_MODEL,
-    max_tokens: 2000,
+    ...deepParams(2000),
     messages: [
       { role: 'system', content: SYSTEM },
       { role: 'user', content: buildUser(batch) },

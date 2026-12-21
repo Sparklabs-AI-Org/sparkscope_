@@ -1,9 +1,9 @@
 /**
  * OpenAI 기반 기사 분석기
- * 1단계: gpt-4o-mini로 1차 분류 (배치 10건씩)
+ * 1단계: FAST 모델(models.ts)로 1차 분류 (배치 10건씩)
  * 1.5단계: 같은 사건을 다룬 중복 기사 묶기 (story-dedupe.ts) — 그룹당 1건만 심층분석
- * 2단계: gpt-4.1로 심층 분석 (needsDeepAnalysis=true인 것만)
- * 3단계: gpt-4.1로 편집자 한 줄 인사 생성
+ * 2단계: DEEP 모델로 심층 분석 (needsDeepAnalysis=true인 것만)
+ * 3단계: DEEP 모델로 편집자 한 줄 인사 생성
  *
  * OpenAI API 호출 실패 시 휴리스틱 fallback으로 결과 보장.
  */
@@ -24,12 +24,13 @@ import { groupDuplicateStories } from './story-dedupe';
 import { resolveGoogleNewsUrl } from './google-news-resolver';
 import type { RawArticle, AnalyzedArticle, Importance, Tone, Category } from './types';
 import { packForCategory } from './locale';
+import { fastParams, deepParams } from './models';
 
 const openai = new OpenAI({
   apiKey: process.env.OPENAI_API_KEY!,
 });
 
-// 저비용 분류용 / 품질이 중요한 생성용 — 필요에 따라 모델명만 바꾸면 됨.
+// 저비용 분류용(FAST) / 품질이 중요한 생성용(DEEP) — 모델명은 models.ts 한 곳에서 정한다.
 //
 // 2026-08-05 실제 기사 6건으로 gpt-4o / gpt-4.1 / gpt-5.4-mini를 같은 프롬프트로 비교한 결과:
 // - 분류용은 gpt-4o-mini가 후보 중 최저 단가($0.15/$0.60 per Mtok)라 그대로 둔다.
@@ -39,13 +40,22 @@ const openai = new OpenAI({
 //   pitchScore도 안정적이었다(같은 사안 기사 4건에 78~87 / gpt-4o는 75~85).
 // - gpt-5.4-mini는 가장 저렴($0.75/$4.50)하고 분석도 풍부했지만, 거의 동일한 기사 4건에
 //   pitchScore를 46~76으로 흔들었다. 이 점수가 다이제스트 피칭 순위를 정하므로 채택하지 않았다.
-const CLASSIFIER_MODEL = 'gpt-4o-mini';
-const DEEP_MODEL = 'gpt-4.1';
+//
+// 2026-12-21 gpt-4o-mini·gpt-4.1·gpt-4o가 2027-01-14에 종료돼 옮겼다(models.ts). scripts/compare-models.ts로
+// 같은 사안 기사 4건(딥파인 학회 발표) + 다른 기사 2건을 각 2번씩 돌린 결과:
+// - 심층분석은 gpt-6.1-terra(effort low, $1/$5). 같은 사안 4건 pitchScore 78~85(폭 7), 같은 기사 재실행 차 최대 4로
+//   gpt-4.1(87~93, 폭 6 / 재실행 차 5)만큼 안정적이고 비용은 약 절반. ourTake도 "공간 매핑과 AI 판단 신뢰성 연구를
+//   딥파인 기술 경쟁력 홍보에 활용한다"처럼 구체적이다. 점수가 gpt-4.1보다 평균 몇 점 낮게 나온다.
+// - gpt-6-luna는 가장 쌌지만($0.10/$0.50) 같은 사안 4건에 68~82(폭 14), 같은 기사를 다시 돌려도 최대 15점 흔들렸고
+//   CJ 기사를 38~52로 매겨 '피칭 기회'(60점) 밖으로 밀었다. 8월 gpt-5.4-mini와 같은 이유로 심층분석에는 쓰지 않는다
+//   (effort none·low 둘 다 같은 양상).
+// - 분류는 gpt-6-luna(effort none). 최근 20건에서 gpt-4o-mini와 needsDeepAnalysis 20/20, isNoise 18/20,
+//   importance 13/20 일치. 갈린 것은 정책 공고를 HIGH로, 연예인 건물·업계 매출 통계를 노이즈로 본 것 등이다.
+type Tier = 'fast' | 'deep';
 
-async function chatComplete(model: string, system: string, userContent: string, maxTokens: number): Promise<string> {
+async function chatComplete(tier: Tier, system: string, userContent: string, maxTokens: number): Promise<string> {
   const resp = await openai.chat.completions.create({
-    model,
-    max_tokens: maxTokens,
+    ...(tier === 'deep' ? deepParams(maxTokens) : fastParams(maxTokens)),
     messages: [
       { role: 'system', content: system },
       { role: 'user', content: userContent },
@@ -220,7 +230,7 @@ async function classifyBatch(articles: Array<RawArticle & { _id: string }>): Pro
     }));
 
     try {
-      const text = await chatComplete(CLASSIFIER_MODEL, HAIKU_CLASSIFIER_SYSTEM, buildHaikuClassifierUserMessage(input), 2000);
+      const text = await chatComplete('fast', HAIKU_CLASSIFIER_SYSTEM, buildHaikuClassifierUserMessage(input), 2000);
       const parsed = JSON.parse(extractJson(text));
       for (const item of parsed) {
         const importance = normalizeImportance(item.importance);
@@ -271,7 +281,7 @@ async function analyzeDeep(article: RawArticle & { _id: string }, deepSystem: st
     const userContent = buildSonnetDeepUserMessage(
       { id: article._id, title: article.title, source: article.source, matchedKeyword: article.matchedKeyword, category: article.category, body },
     );
-    const text = await chatComplete(DEEP_MODEL, deepSystem, userContent, 800);
+    const text = await chatComplete('deep', deepSystem, userContent, 800);
     const parsed = JSON.parse(extractJson(text));
 
     const normalized = normalizeTone(parsed.tone);
@@ -345,7 +355,7 @@ async function verifyTop3Candidates(candidates: Top3Candidate[]): Promise<boolea
   const userContent = candidates
     .map((c, i) => `${i}. [${c.category}/${c.matchedKeyword}] ${c.title}`)
     .join('\n');
-  const text = await chatComplete(CLASSIFIER_MODEL, TOP3_VERIFY_SYSTEM, userContent, 500);
+  const text = await chatComplete('fast', TOP3_VERIFY_SYSTEM, userContent, 500);
   const cleaned = text.replace(/```json\n?|```/g, '').trim();
   const parsed = JSON.parse(cleaned) as { index: number; valid: boolean }[];
   return candidates.map((_, i) => parsed.find(p => p.index === i)?.valid ?? true);
@@ -392,7 +402,7 @@ export async function generateEditorIntro(top3: AnalyzedArticle[]): Promise<stri
       source: a.source,
       ourTake: a.ourTake,
     })));
-    const text = await chatComplete(DEEP_MODEL, EDITOR_INTRO_SYSTEM, userContent, 300);
+    const text = await chatComplete('deep', EDITOR_INTRO_SYSTEM, userContent, 300);
     return clampEditorIntro(text);
   } catch (e) {
     console.error('[analyzer] editor intro failed:', e);
@@ -421,7 +431,7 @@ ${titles.map((t, i) => `${i + 1}. ${t}`).join('\n')}
 "해당 원인은 ○○○, ○○○ 등으로 ~입니다." 형태의 자연스러운 서술을 권장합니다.
 출력 스키마: {"cause": "..."}
 JSON 객체만 반환:`;
-    const text = await chatComplete(CLASSIFIER_MODEL, CRISIS_CAUSE_SYSTEM, userContent, 200);
+    const text = await chatComplete('fast', CRISIS_CAUSE_SYSTEM, userContent, 200);
     const parsed = JSON.parse(extractJson(text));
     const cause = typeof parsed?.cause === 'string' ? parsed.cause.trim() : '';
     return cause.length > 0 ? cause : null;
@@ -452,7 +462,7 @@ JSON 객체만 반환:`;
     const kind_key = { kind: 'crisis_overview', key };
     const hit = await prisma.dashboardInsight.findUnique({ where: { kind_key }, select: { value: true } }).catch(() => null);
     if (hit?.value) return hit.value;
-    const text = await chatComplete(CLASSIFIER_MODEL, CRISIS_OVERVIEW_SYSTEM, userContent, 200);
+    const text = await chatComplete('fast', CRISIS_OVERVIEW_SYSTEM, userContent, 200);
     const parsed = JSON.parse(extractJson(text));
     const overview = typeof parsed?.overview === 'string' ? parsed.overview.trim() : '';
     if (!overview) return null;

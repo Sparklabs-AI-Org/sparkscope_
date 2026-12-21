@@ -19,8 +19,8 @@
  */
 import OpenAI from 'openai';
 import { prisma } from '@/lib/prisma';
+import { deepParams } from '@/lib/sparkscope/models';
 
-const MODEL = 'gpt-4.1';
 const BATCH = 20;
 const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
 
@@ -93,8 +93,7 @@ async function classifyWithAI(items: ClassifyItem[]): Promise<ClassifyResult[]> 
     const fallback = chunk.map((): ClassifyResult => ({ category: 'policy_support' }));
     try {
       const resp = await openai.chat.completions.create({
-        model: MODEL,
-        temperature: 0,
+        ...deepParams(),
         response_format: { type: 'json_object' },
         messages: [
           { role: 'system', content: SYSTEM },

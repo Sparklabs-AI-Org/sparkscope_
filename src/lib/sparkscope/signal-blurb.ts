@@ -17,11 +17,11 @@
 import OpenAI from 'openai';
 import { prisma } from '@/lib/prisma';
 import { DOMAIN_SOURCES } from './social-collect';
+import { fastParams } from '@/lib/sparkscope/models';
 
 let _openai: OpenAI | null = null;
 const client = () => (_openai ??= new OpenAI({ apiKey: process.env.OPENAI_API_KEY! }));
 
-const MODEL = 'gpt-4o-mini';
 /** 한 번의 크론 회차에서 새로 설명할 최대 개수. 나머지는 다음 회차가 채운다. */
 const MAX_NEW = 20;
 /** 근거로 넘길 앞부분 길이 — 뒤쪽은 대개 벤치마크 표·참고문헌이라 설명에 도움이 안 된다. */
@@ -152,10 +152,8 @@ async function writeBlurb(row: {
 
   try {
     const res = await client().chat.completions.create({
-      model: MODEL,
+      ...fastParams(200),
       messages: [{ role: 'system', content: SYSTEM }, { role: 'user', content: facts }],
-      temperature: 0.2,
-      max_tokens: 200,
     });
     const text = res.choices[0]?.message?.content?.trim();
     if (!text || text.length <= 5) return null;

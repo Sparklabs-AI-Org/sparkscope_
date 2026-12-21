@@ -9,9 +9,9 @@
 import { createHash } from 'crypto';
 import OpenAI from 'openai';
 import { prisma } from '@/lib/prisma';
+import { fastParams } from '@/lib/sparkscope/models';
 
 const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY! });
-const MODEL = 'gpt-4o-mini';
 
 // 요약 캐시는 DashboardInsight(kind/key/value) 테이블을 그대로 빌려 쓴다.
 // 전용 테이블을 새로 만들면 prisma db push가 필요한데, 프로덕션 DB에 스키마에 없는
@@ -162,8 +162,7 @@ ${articleLines}
 JSON 객체만 반환:`;
 
     const resp = await openai.chat.completions.create({
-      model: MODEL,
-      max_tokens: 700,
+      ...fastParams(700),
       messages: [
         { role: 'system', content: SYSTEM },
         { role: 'user', content: user },

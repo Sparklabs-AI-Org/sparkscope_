@@ -32,11 +32,11 @@
 import OpenAI from 'openai';
 import { createHash } from 'crypto';
 import { prisma } from '@/lib/prisma';
+import { fastParams } from '@/lib/sparkscope/models';
 
 let _openai: OpenAI | null = null;
 const client = () => (_openai ??= new OpenAI({ apiKey: process.env.OPENAI_API_KEY! }));
 
-const MODEL = 'gpt-4o-mini';
 
 const SYSTEM = [
   '뉴스 헤드라인 목록을 보고 같은 사건을 다룬 것끼리 묶습니다.',
@@ -170,9 +170,8 @@ const CACHE_KIND = 'news_cluster';
 async function askGroups(items: { title: string; hint?: string | null }[], listing: string): Promise<number[][] | null> {
   try {
     const res = await client().chat.completions.create({
-      model: MODEL,
+      ...fastParams(),
       messages: [{ role: 'system', content: SYSTEM }, { role: 'user', content: listing }],
-      temperature: 0,
       response_format: { type: 'json_object' },
     });
     const parsed = JSON.parse(res.choices[0]?.message?.content ?? '{}') as { groups?: number[][] };
@@ -234,9 +233,8 @@ async function verifyGroups(
     const ask = async (order: number[]) => {
       const listing = order.map((n, k) => `${k}. ${items[n].title}`).join('\n');
       const res = await client().chat.completions.create({
-        model: MODEL,
+        ...fastParams(),
         messages: [{ role: 'system', content: SYSTEM }, { role: 'user', content: listing }],
-        temperature: 0,
         response_format: { type: 'json_object' },
       });
       const parsed = JSON.parse(res.choices[0]?.message?.content ?? '{}') as { groups?: number[][] };

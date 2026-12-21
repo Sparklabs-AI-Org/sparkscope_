@@ -18,9 +18,9 @@ import { prisma } from '@/lib/prisma';
 import { resolveGoogleNewsUrl } from './google-news-resolver';
 import { scrapeArticleBody } from './scraper';
 import OpenAI from 'openai';
+import { fastParams } from '@/lib/sparkscope/models';
 
 const AUDIT_WINDOW_DAYS = 7;
-const MODEL = 'gpt-4o-mini';
 
 let _openai: OpenAI | null = null;
 const client = () => (_openai ??= new OpenAI({ apiKey: process.env.OPENAI_API_KEY! }));
@@ -53,8 +53,7 @@ riskFlag: ${riskFlag}
 JSON만 반환: {"flagged": true|false, "issue": "무엇이 지어낸 사실이거나 엔티티 불일치인지 한 줄 (flagged=false면 빈 문자열)"}`;
 
   const resp = await client().chat.completions.create({
-    model: MODEL,
-    max_tokens: 300,
+    ...fastParams(300),
     messages: [{ role: 'user', content: prompt }],
     response_format: { type: 'json_object' },
   });

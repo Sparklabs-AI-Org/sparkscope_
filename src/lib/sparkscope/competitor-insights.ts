@@ -11,10 +11,12 @@
  *  가능한 최선이고 비용은 크게 줄어든다.)
  */
 import OpenAI from 'openai';
+import { deepParams } from '@/lib/sparkscope/models';
 
 // 2026-10-30 Claude(claude-haiku-5-5) → OpenAI gpt-4.1. haiku 5.5가 답을 쓰기 전 '생각하기'에 max_tokens를 다 써서
 // 텍스트 없이 끝나 세 요약이 10/20부터 전부 비어 있었다. 공급자도 OpenAI 하나로 정리(ANTHROPIC_API_KEY 불필요).
-const MODEL = 'gpt-4.1';
+// 2026-12-21 gpt-4.1 종료로 DEEP 모델(models.ts)로 교체. 같은 '생각하기' 문제가 없도록 deepParams가
+// 추론 여유분을 한도에 더한다.
 const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
 
 const CACHE_TTL_MS = 26 * 60 * 60 * 1000; // 26시간 (키가 날짜 기반이라 사실상 자정마다 갱신, TTL은 안전장치)
@@ -57,9 +59,7 @@ function capTitles(titles: string[], n = 40): string[] {
 /** 지시문은 system, 매번 바뀌는 값(회사명·기간·건수·제목)은 user로 — JSON 객체만 받는다. */
 async function askJson(system: string, user: string, maxTokens: number): Promise<any> {
   const resp = await openai.chat.completions.create({
-    model: MODEL,
-    temperature: 0.2,
-    max_tokens: maxTokens,
+    ...deepParams(maxTokens),
     response_format: { type: 'json_object' },
     messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
   });

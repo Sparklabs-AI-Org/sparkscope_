@@ -24,9 +24,9 @@ import { isGenericName } from './fund-stats';
 import OpenAI from 'openai';
 import { prisma } from '@/lib/prisma';
 import { DEAL_CATEGORY } from './deal-collect';
+import { deepParams } from '@/lib/sparkscope/models';
 
 const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
-const MODEL = 'gpt-4.1';
 
 /** 일반 수집 기사 중 후보로 볼 제목. 넓게 잡는다 — 거르는 건 AI 몫. */
 const CANDIDATE_TITLE = /투자\s*유치|시리즈\s*[A-Z]|프리\s*(A|IPO|시리즈)|시드\s*투자|브릿지\s*투자|펀드\s*결성|결성\s*총회|출자\s*사업|운용사\s*선정|GP\s*선정/;
@@ -283,8 +283,7 @@ async function saveFund(articleId: string, pubDate: Date, out: LlmOut, text: str
 export async function judgeArticle(a: { title: string; bodyText: string | null; source: string; pubDate: Date }): Promise<{ verdict: Verdict; out: LlmOut }> {
   const text = `${a.title}\n${a.bodyText ?? ''}`;
   const resp = await openai.chat.completions.create({
-    model: MODEL,
-    temperature: 0,
+    ...deepParams(),
     response_format: { type: 'json_object' },
     messages: [
       { role: 'system', content: PROMPT },

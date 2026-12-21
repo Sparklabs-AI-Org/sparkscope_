@@ -6,9 +6,9 @@
  */
 import OpenAI from 'openai';
 import { prisma } from '@/lib/prisma';
+import { fastParams } from '@/lib/sparkscope/models';
 
 const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY! });
-const MODEL = 'gpt-4o-mini'; // 분류급 저비용 작업 — 2026-08-05 비교에서 확인된 최저단가 모델
 
 const SYSTEM = `당신은 SparkScope 뉴스 모니터링 시스템의 오탐(노이즈) 필터 튜닝 어시스턴트입니다.
 관리자가 "이 기사는 노이즈다"라고 신고한 기사 1건과, 그 감시대상의 현재 설정(제외어·문맥어)을 보고,
@@ -72,7 +72,7 @@ export async function suggestNoiseFilterFix(articleId: string): Promise<boolean>
     if (!target) return false;
 
     const resp = await openai.chat.completions.create({
-      model: MODEL,
+      ...fastParams(),
       max_completion_tokens: 300,
       messages: [
         { role: 'system', content: SYSTEM },
