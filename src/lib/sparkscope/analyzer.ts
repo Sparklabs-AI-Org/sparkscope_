@@ -41,8 +41,16 @@ const openai = new OpenAI({
 // - gpt-5.4-mini는 가장 저렴($0.75/$4.50)하고 분석도 풍부했지만, 거의 동일한 기사 4건에
 //   pitchScore를 46~76으로 흔들었다. 이 점수가 다이제스트 피칭 순위를 정하므로 채택하지 않았다.
 //
-// 2026-12-21 gpt-4o-mini·gpt-4.1·gpt-4o가 2027-01-14에 종료돼 gpt-6-luna로 옮겼다(models.ts 참고).
-// 심층분석 모델 비교 결과: (아래 TODO — 비교 후 채운다)
+// 2026-12-21 gpt-4o-mini·gpt-4.1·gpt-4o가 2027-01-14에 종료돼 옮겼다(models.ts). scripts/compare-models.ts로
+// 같은 사안 기사 4건(딥파인 학회 발표) + 다른 기사 2건을 각 2번씩 돌린 결과:
+// - 심층분석은 gpt-6.1-terra(effort low, $1/$5). 같은 사안 4건 pitchScore 78~85(폭 7), 같은 기사 재실행 차 최대 4로
+//   gpt-4.1(87~93, 폭 6 / 재실행 차 5)만큼 안정적이고 비용은 약 절반. ourTake도 "공간 매핑과 AI 판단 신뢰성 연구를
+//   딥파인 기술 경쟁력 홍보에 활용한다"처럼 구체적이다. 점수가 gpt-4.1보다 평균 몇 점 낮게 나온다.
+// - gpt-6-luna는 가장 쌌지만($0.10/$0.50) 같은 사안 4건에 68~82(폭 14), 같은 기사를 다시 돌려도 최대 15점 흔들렸고
+//   CJ 기사를 38~52로 매겨 '피칭 기회'(60점) 밖으로 밀었다. 8월 gpt-5.4-mini와 같은 이유로 심층분석에는 쓰지 않는다
+//   (effort none·low 둘 다 같은 양상).
+// - 분류는 gpt-6-luna(effort none). 최근 20건에서 gpt-4o-mini와 needsDeepAnalysis 20/20, isNoise 18/20,
+//   importance 13/20 일치. 갈린 것은 정책 공고를 HIGH로, 연예인 건물·업계 매출 통계를 노이즈로 본 것 등이다.
 type Tier = 'fast' | 'deep';
 
 async function chatComplete(tier: Tier, system: string, userContent: string, maxTokens: number): Promise<string> {
