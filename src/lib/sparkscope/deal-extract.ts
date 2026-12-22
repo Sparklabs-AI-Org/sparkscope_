@@ -31,6 +31,9 @@ const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
 /** 일반 수집 기사 중 후보로 볼 제목. 넓게 잡는다 — 거르는 건 AI 몫. */
 const CANDIDATE_TITLE = /투자\s*유치|시리즈\s*[A-Z]|프리\s*(A|IPO|시리즈)|시드\s*투자|브릿지\s*투자|펀드\s*결성|결성\s*총회|출자\s*사업|운용사\s*선정|GP\s*선정/;
 
+/** AI 판정을 한 번에 몇 건씩 할지. 한 건씩 하니 gpt-6.1-terra(건당 약 4초)에서 200초 안에 78건 중 48건만 끝났다(2026-12-22). */
+const JUDGE_CONCURRENCY = 4;
+
 type Verdict = 'DEAL' | 'FUND' | 'NONE' | 'OVERSEAS' | 'UNVERIFIED' | 'ERROR';
 const STAGE_ORDER = ['ANNOUNCED', 'GP_SELECTED', 'CLOSED'] as const;
 const ROUNDS = ['SEED', 'PRE_A', 'A', 'B', 'C', 'D_PLUS', 'BRIDGE', 'PRE_IPO', 'STRATEGIC', 'MA', 'OTHER'] as const;
@@ -320,28 +323,37 @@ export async function extractDeals(opts: { days?: number; limit?: number; dryRun
   const byVerdict: Record<string, number> = {};
   const samples: unknown[] = [];
   const started = Date.now();
-  for (const a of candidates) {
+  let done = 0;
+  for (let i = 0; i < candidates.length; i += JUDGE_CONCURRENCY) {
     // 크론 300초 한도 — 시간이 모자라면 남은 건 다음 실행으로 넘긴다(표시 안 했으니 다시 후보가 된다).
     if (opts.budgetMs && Date.now() - started > opts.budgetMs) break;
-    const text = `${a.title}\n${a.bodyText ?? ''}`;
-    let verdict: Verdict = 'ERROR';
-    try {
-      const j = await judgeArticle(a);
-      verdict = j.verdict;
-      if ((verdict === 'DEAL' || verdict === 'FUND') && !opts.dryRun) {
-        const ok = verdict === 'DEAL' ? await saveDeal(a.id, a.pubDate, j.out, text) : await saveFund(a.id, a.pubDate, j.out, text);
-        if (!ok) verdict = 'UNVERIFIED';
+    const batch = candidates.slice(i, i + JUDGE_CONCURRENCY);
+    const judged = await Promise.allSettled(batch.map(a => judgeArticle(a)));
+    // 저장은 한 건씩 차례로 — 같은 딜·펀드·투자사를 찾아 합치는 방식이라 동시에 넣으면 중복 행이 생긴다.
+    for (const [k, a] of batch.entries()) {
+      const text = `${a.title}\n${a.bodyText ?? ''}`;
+      let verdict: Verdict = 'ERROR';
+      try {
+        const r = judged[k];
+        if (r.status === 'rejected') throw r.reason;
+        const j = r.value;
+        verdict = j.verdict;
+        if ((verdict === 'DEAL' || verdict === 'FUND') && !opts.dryRun) {
+          const ok = verdict === 'DEAL' ? await saveDeal(a.id, a.pubDate, j.out, text) : await saveFund(a.id, a.pubDate, j.out, text);
+          if (!ok) verdict = 'UNVERIFIED';
+        }
+        if (opts.dryRun) samples.push({ title: a.title, verdict, out: j.out });
+      } catch (e) {
+        console.error('[deal-extract] 실패:', a.id, e);
       }
-      if (opts.dryRun) samples.push({ title: a.title, verdict, out: j.out });
-    } catch (e) {
-      console.error('[deal-extract] 실패:', a.id, e);
-    }
-    byVerdict[verdict] = (byVerdict[verdict] ?? 0) + 1;
-    // ERROR는 표시하지 않는다 — 다음 실행에서 다시 본다.
-    if (!opts.dryRun && verdict !== 'ERROR') {
-      await prisma.article.update({ where: { id: a.id }, data: { dealCheckedAt: new Date(), dealVerdict: verdict } });
+      byVerdict[verdict] = (byVerdict[verdict] ?? 0) + 1;
+      // ERROR는 표시하지 않는다 — 다음 실행에서 다시 본다.
+      if (!opts.dryRun && verdict !== 'ERROR') {
+        await prisma.article.update({ where: { id: a.id }, data: { dealCheckedAt: new Date(), dealVerdict: verdict } });
+      }
+      done++;
     }
   }
-  console.log(`[deal-extract] 후보 ${candidates.length}건`, byVerdict);
+  console.log(`[deal-extract] 후보 ${candidates.length}건 · 처리 ${done}건 · 다음으로 넘김 ${candidates.length - done}건`, byVerdict);
   return { checked: candidates.length, byVerdict, ...(opts.dryRun ? { samples } : {}) };
 }

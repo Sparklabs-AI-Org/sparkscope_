@@ -14,6 +14,11 @@ import { getMatchStats } from './match-stats';
 const KIND = 'deal_insight';
 const KEY = 'latest';
 const MODEL = 'claude-opus-5-5';
+/** 포지션·할 일을 쓸 펀드 수. 90일치 펀드 전부를 쓰게 했더니 펀드가 늘면서 답이 한도를 넘겨 이틀 연속 실패했다(2026-12-21·22). */
+const MAX_FUND_PLAYS = 12;
+/** 생각(thinking)까지 포함한 출력 한도. 실측 초당 약 125토큰이라 28,000이면 약 225초 — 함수 한도 300초 안에 끝난다. */
+const MAX_TOKENS = 28_000;
+const PLAY_STAGE_ORDER: Record<string, number> = { CLOSED: 0, GP_SELECTED: 1, ANNOUNCED: 2 };
 
 export type InsightLinkKind = 'sector' | 'stage' | 'house' | 'fundSector' | 'match' | 'newFunds';
 export interface InsightLink { kind: InsightLinkKind; value?: string }
@@ -52,6 +57,10 @@ async function buildFacts() {
       LP: r.lps, LP재원: [...new Set(r.lps.map(l => lpGroup(l).label))], GP: r.gps, 분야: r.sectors,
       분야맞는우리포폴수: fit.length, 분야맞는우리포폴: fit.slice(0, 15).map(c => `${c.name}(${c.sector ?? c.bucket})`) };
   });
+  // 화면 카드와 같은 순서(결성 완료 → GP 선정 → 출자 공고, 최신순)로 앞에서부터 고른다.
+  const playFunds = [...new Set([...fund.rows]
+    .sort((a, b) => (PLAY_STAGE_ORDER[a.stage] ?? 9) - (PLAY_STAGE_ORDER[b.stage] ?? 9) || b.date.localeCompare(a.date))
+    .map(r => r.name))].slice(0, MAX_FUND_PLAYS);
   const dealFlows = deal.rows.slice(0, 40).map(r => ({ 회사: r.company, 분야: r.sector, 단계: stageLabel(r.stage), 금액억: r.amountKrw ? Math.round(r.amountKrw / 1e8) : null,
     리드: r.investors.filter(i => i.role === 'LEAD').map(i => i.name), 참여: r.investors.map(i => i.name) }));
 
@@ -103,6 +112,7 @@ async function buildFacts() {
     },
     우리포폴: match.buckets.map(b => ({ 분야: b.id, 포폴수: b.companies, 최근90일딜: b.deals, 그분야펀드: b.funds })),
     매칭진행: pipeCounts,
+    포지션쓸펀드: playFunds,
     펀드별_LP에서GP로: fundFlows,
     돈의이동_딜: dealFlows,
     관련뉴스: news,
@@ -132,7 +142,7 @@ const PROMPT = `너는 벤처캐피털(스파크랩) 투자팀의 시니어 애�
   sector(투자유치.분야별의 분야) / stage(SEED·PRE_A·A·B·C+·ETC) / house(하우스·GP 이름) / fundSector(펀드결성.분야 이름) / match(우리포폴의 분야) / newFunds(value 없음).
 
 JSON으로만:
-{"fundPlays": [펀드별_LP에서GP로의 모든 펀드(결성 완료 → GP 선정 → 출자 공고 순) {
+{"fundPlays": ['포지션쓸펀드'에 있는 펀드만, 그 순서대로 하나씩 {
    "fund": 펀드 이름(사실 묶음의 '펀드' 값 글자 그대로),
    "what": 무엇을 위한 펀드인지 한 줄(분야·성격, 블라인드면 블라인드라고, 정책·공제회 자금이면 그 성격까지),
    "position": 이 펀드 결성으로 스파크랩이 취할 포지션 1~2문장(우리 포폴 다음 라운드 소개처인지, 분야가 안 맞으면 어떻게 접근할지, 공동투자·출자 가능성 등),
@@ -154,16 +164,18 @@ export async function computeAndStoreDealInsight(): Promise<DealInsight | null> 
   if (basis.deals + basis.funds === 0) return null;
   if (!process.env.ANTHROPIC_API_KEY) throw new Error('ANTHROPIC_API_KEY가 설정되지 않았습니다.');
   const client = new Anthropic();
+  const started = Date.now();
   // 생각(thinking)까지 출력 토큰으로 나가므로 넉넉히 + 스트리밍(긴 응답 타임아웃 방지).
   // 안전 분류기가 거절하면 서버가 다른 모델로 이어 받게 한다(fallbacks: default).
   const msg = await client.beta.messages.stream({
     model: MODEL,
-    max_tokens: 16000,
+    max_tokens: MAX_TOKENS,
     betas: ['server-side-fallback-2026-07-01'],
     fallbacks: 'default',
     system: `${PROMPT}\n\n반드시 JSON 객체 하나만 출력한다(코드블록·설명 없이).`,
     messages: [{ role: 'user', content: `사실 묶음:\n${JSON.stringify(facts)}` }],
   } as any).finalMessage();
+  console.log(`[deal-insight] 펀드 ${basis.funds}개 · 입력 ${msg.usage.input_tokens} · 출력 ${msg.usage.output_tokens}/${MAX_TOKENS}토큰 · ${((Date.now() - started) / 1000).toFixed(0)}초 · ${msg.stop_reason}`);
   if (msg.stop_reason === 'refusal') throw new Error('모델이 분석을 거절했습니다.');
   if (msg.stop_reason === 'max_tokens') throw new Error('응답이 길이 제한에 걸려 잘렸습니다.');
   const text = msg.content.map((b: any) => (b.type === 'text' ? b.text : '')).join('');
@@ -175,7 +187,7 @@ export async function computeAndStoreDealInsight(): Promise<DealInsight | null> 
     insights: (Array.isArray(out.insights) ? out.insights : []).slice(0, 4)
       .map((x: any) => ({ title: str(x?.title, 120), detail: str(x?.detail, 300), link: cleanLink(x?.link, allowed) })).filter((x: any) => x.title),
     // 펀드 이름이 실제 펀드와 같을 때만, 소개 대상은 그 펀드 분야에 맞는 우리 포폴일 때만 남긴다.
-    fundPlays: (Array.isArray(out.fundPlays) ? out.fundPlays : []).slice(0, 12)
+    fundPlays: (Array.isArray(out.fundPlays) ? out.fundPlays : []).slice(0, MAX_FUND_PLAYS)
       .filter((x: any) => typeof x?.fund === 'string' && fundTargets.has(x.fund))
       .map((x: any) => ({ fund: x.fund, what: str(x?.what, 200), position: str(x?.position, 400), action: str(x?.action, 200),
         targets: (Array.isArray(x?.targets) ? x.targets : []).map(String).filter((n: string) => fundTargets.get(x.fund)!.includes(n)).slice(0, 5) })),
