@@ -7,7 +7,7 @@ import { computeAndStoreDealInsight } from '@/lib/sparkscope/deal-insight';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export const preferredRegion = 'icn1';
-export const maxDuration = 180;
+export const maxDuration = 300;
 
 export async function POST() {
   const auth = await requireInternal();
